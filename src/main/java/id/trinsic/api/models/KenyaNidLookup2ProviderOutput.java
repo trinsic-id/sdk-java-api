@@ -39,6 +39,8 @@ import id.trinsic.ApiClient;
  * Exposed properties for the &#x60;kenya-nid-lookup-2&#x60; Provider which do not directly map to the normalized IdentityData model.
  */
 @JsonPropertyOrder({
+  KenyaNidLookup2ProviderOutput.JSON_PROPERTY_ISSUING_COUNTRY,
+  KenyaNidLookup2ProviderOutput.JSON_PROPERTY_FULL_NAME,
   KenyaNidLookup2ProviderOutput.JSON_PROPERTY_FIRST_NAME,
   KenyaNidLookup2ProviderOutput.JSON_PROPERTY_SURNAME,
   KenyaNidLookup2ProviderOutput.JSON_PROPERTY_OTHER_NAME,
@@ -51,8 +53,14 @@ import id.trinsic.ApiClient;
   KenyaNidLookup2ProviderOutput.JSON_PROPERTY_PLACE_OF_BIRTH,
   KenyaNidLookup2ProviderOutput.JSON_PROPERTY_PLACE_OF_RESIDENCE
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class KenyaNidLookup2ProviderOutput {
+  public static final String JSON_PROPERTY_ISSUING_COUNTRY = "issuingCountry";
+  private JsonNullable<String> issuingCountry = JsonNullable.<String>undefined();
+
+  public static final String JSON_PROPERTY_FULL_NAME = "fullName";
+  private JsonNullable<String> fullName = JsonNullable.<String>undefined();
+
   public static final String JSON_PROPERTY_FIRST_NAME = "firstName";
   private JsonNullable<String> firstName = JsonNullable.<String>undefined();
 
@@ -88,6 +96,70 @@ public class KenyaNidLookup2ProviderOutput {
 
   public KenyaNidLookup2ProviderOutput() { 
   }
+
+  public KenyaNidLookup2ProviderOutput issuingCountry(@javax.annotation.Nullable String issuingCountry) {
+    this.issuingCountry = JsonNullable.<String>of(issuingCountry);
+    return this;
+  }
+
+  /**
+   * Country of the identity registry, as an ISO 3166-1 alpha-2 code.
+   * @return issuingCountry
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public String getIssuingCountry() {
+        return issuingCountry.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_ISSUING_COUNTRY, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<String> getIssuingCountry_JsonNullable() {
+    return issuingCountry;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_ISSUING_COUNTRY)
+  public void setIssuingCountry_JsonNullable(JsonNullable<String> issuingCountry) {
+    this.issuingCountry = issuingCountry;
+  }
+
+  public void setIssuingCountry(@javax.annotation.Nullable String issuingCountry) {
+    this.issuingCountry = JsonNullable.<String>of(issuingCountry);
+  }
+
+
+  public KenyaNidLookup2ProviderOutput fullName(@javax.annotation.Nullable String fullName) {
+    this.fullName = JsonNullable.<String>of(fullName);
+    return this;
+  }
+
+  /**
+   * Full name returned by the identity registry.
+   * @return fullName
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public String getFullName() {
+        return fullName.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_FULL_NAME, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<String> getFullName_JsonNullable() {
+    return fullName;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_FULL_NAME)
+  public void setFullName_JsonNullable(JsonNullable<String> fullName) {
+    this.fullName = fullName;
+  }
+
+  public void setFullName(@javax.annotation.Nullable String fullName) {
+    this.fullName = JsonNullable.<String>of(fullName);
+  }
+
 
   public KenyaNidLookup2ProviderOutput firstName(@javax.annotation.Nullable String firstName) {
     this.firstName = JsonNullable.<String>of(firstName);
@@ -453,7 +525,9 @@ public class KenyaNidLookup2ProviderOutput {
       return false;
     }
     KenyaNidLookup2ProviderOutput kenyaNidLookup2ProviderOutput = (KenyaNidLookup2ProviderOutput) o;
-    return equalsNullable(this.firstName, kenyaNidLookup2ProviderOutput.firstName) &&
+    return equalsNullable(this.issuingCountry, kenyaNidLookup2ProviderOutput.issuingCountry) &&
+        equalsNullable(this.fullName, kenyaNidLookup2ProviderOutput.fullName) &&
+        equalsNullable(this.firstName, kenyaNidLookup2ProviderOutput.firstName) &&
         equalsNullable(this.surname, kenyaNidLookup2ProviderOutput.surname) &&
         equalsNullable(this.otherName, kenyaNidLookup2ProviderOutput.otherName) &&
         equalsNullable(this.sex, kenyaNidLookup2ProviderOutput.sex) &&
@@ -472,7 +546,7 @@ public class KenyaNidLookup2ProviderOutput {
 
   @Override
   public int hashCode() {
-    return Objects.hash(hashCodeNullable(firstName), hashCodeNullable(surname), hashCodeNullable(otherName), hashCodeNullable(sex), hashCodeNullable(dateOfBirth), hashCodeNullable(citizenship), hashCodeNullable(idNumber), hashCodeNullable(serialNumber), hashCodeNullable(dateOfIssue), hashCodeNullable(placeOfBirth), hashCodeNullable(placeOfResidence));
+    return Objects.hash(hashCodeNullable(issuingCountry), hashCodeNullable(fullName), hashCodeNullable(firstName), hashCodeNullable(surname), hashCodeNullable(otherName), hashCodeNullable(sex), hashCodeNullable(dateOfBirth), hashCodeNullable(citizenship), hashCodeNullable(idNumber), hashCodeNullable(serialNumber), hashCodeNullable(dateOfIssue), hashCodeNullable(placeOfBirth), hashCodeNullable(placeOfResidence));
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -486,6 +560,8 @@ public class KenyaNidLookup2ProviderOutput {
   public String toString() {
     StringBuilder sb = new StringBuilder();
     sb.append("class KenyaNidLookup2ProviderOutput {\n");
+    sb.append("    issuingCountry: ").append(toIndentedString(issuingCountry)).append("\n");
+    sb.append("    fullName: ").append(toIndentedString(fullName)).append("\n");
     sb.append("    firstName: ").append(toIndentedString(firstName)).append("\n");
     sb.append("    surname: ").append(toIndentedString(surname)).append("\n");
     sb.append("    otherName: ").append(toIndentedString(otherName)).append("\n");
@@ -540,6 +616,16 @@ public class KenyaNidLookup2ProviderOutput {
     }
 
     StringJoiner joiner = new StringJoiner("&");
+
+    // add `issuingCountry` to the URL query string
+    if (getIssuingCountry() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%sissuingCountry%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getIssuingCountry()))));
+    }
+
+    // add `fullName` to the URL query string
+    if (getFullName() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%sfullName%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getFullName()))));
+    }
 
     // add `firstName` to the URL query string
     if (getFirstName() != null) {

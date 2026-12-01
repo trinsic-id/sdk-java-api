@@ -38,6 +38,8 @@ import id.trinsic.ApiClient;
  * Exposed properties for the &#x60;poland-mobywatel-match&#x60; Provider which do not directly map to the normalized IdentityData model.
  */
 @JsonPropertyOrder({
+  PolandMobywatelMatchProviderOutput.JSON_PROPERTY_IS_MATCH_FOR_UPLOADED_SELFIE,
+  PolandMobywatelMatchProviderOutput.JSON_PROPERTY_IMAGE_AUTHENTICITY,
   PolandMobywatelMatchProviderOutput.JSON_PROPERTY_GIVEN_NAME,
   PolandMobywatelMatchProviderOutput.JSON_PROPERTY_FAMILY_NAME,
   PolandMobywatelMatchProviderOutput.JSON_PROPERTY_NATIONALITY,
@@ -59,8 +61,14 @@ import id.trinsic.ApiClient;
   PolandMobywatelMatchProviderOutput.JSON_PROPERTY_AGE_ESTIMATION_THRESHOLD,
   PolandMobywatelMatchProviderOutput.JSON_PROPERTY_ESTIMATED_AGE_FROM_SELFIE
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class PolandMobywatelMatchProviderOutput {
+  public static final String JSON_PROPERTY_IS_MATCH_FOR_UPLOADED_SELFIE = "isMatchForUploadedSelfie";
+  private JsonNullable<Boolean> isMatchForUploadedSelfie = JsonNullable.<Boolean>undefined();
+
+  public static final String JSON_PROPERTY_IMAGE_AUTHENTICITY = "imageAuthenticity";
+  private JsonNullable<Boolean> imageAuthenticity = JsonNullable.<Boolean>undefined();
+
   public static final String JSON_PROPERTY_GIVEN_NAME = "givenName";
   private JsonNullable<String> givenName = JsonNullable.<String>undefined();
 
@@ -123,6 +131,70 @@ public class PolandMobywatelMatchProviderOutput {
 
   public PolandMobywatelMatchProviderOutput() { 
   }
+
+  public PolandMobywatelMatchProviderOutput isMatchForUploadedSelfie(@javax.annotation.Nullable Boolean isMatchForUploadedSelfie) {
+    this.isMatchForUploadedSelfie = JsonNullable.<Boolean>of(isMatchForUploadedSelfie);
+    return this;
+  }
+
+  /**
+   * Whether the uploaded selfie matches the wallet portrait.
+   * @return isMatchForUploadedSelfie
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public Boolean getIsMatchForUploadedSelfie() {
+        return isMatchForUploadedSelfie.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_IS_MATCH_FOR_UPLOADED_SELFIE, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<Boolean> getIsMatchForUploadedSelfie_JsonNullable() {
+    return isMatchForUploadedSelfie;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_IS_MATCH_FOR_UPLOADED_SELFIE)
+  public void setIsMatchForUploadedSelfie_JsonNullable(JsonNullable<Boolean> isMatchForUploadedSelfie) {
+    this.isMatchForUploadedSelfie = isMatchForUploadedSelfie;
+  }
+
+  public void setIsMatchForUploadedSelfie(@javax.annotation.Nullable Boolean isMatchForUploadedSelfie) {
+    this.isMatchForUploadedSelfie = JsonNullable.<Boolean>of(isMatchForUploadedSelfie);
+  }
+
+
+  public PolandMobywatelMatchProviderOutput imageAuthenticity(@javax.annotation.Nullable Boolean imageAuthenticity) {
+    this.imageAuthenticity = JsonNullable.<Boolean>of(imageAuthenticity);
+    return this;
+  }
+
+  /**
+   * Combined result of the portrait similarity, forbidden-face, and single-face checks.
+   * @return imageAuthenticity
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public Boolean getImageAuthenticity() {
+        return imageAuthenticity.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_IMAGE_AUTHENTICITY, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<Boolean> getImageAuthenticity_JsonNullable() {
+    return imageAuthenticity;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_IMAGE_AUTHENTICITY)
+  public void setImageAuthenticity_JsonNullable(JsonNullable<Boolean> imageAuthenticity) {
+    this.imageAuthenticity = imageAuthenticity;
+  }
+
+  public void setImageAuthenticity(@javax.annotation.Nullable Boolean imageAuthenticity) {
+    this.imageAuthenticity = JsonNullable.<Boolean>of(imageAuthenticity);
+  }
+
 
   public PolandMobywatelMatchProviderOutput givenName(@javax.annotation.Nullable String givenName) {
     this.givenName = JsonNullable.<String>of(givenName);
@@ -776,7 +848,9 @@ public class PolandMobywatelMatchProviderOutput {
       return false;
     }
     PolandMobywatelMatchProviderOutput polandMobywatelMatchProviderOutput = (PolandMobywatelMatchProviderOutput) o;
-    return equalsNullable(this.givenName, polandMobywatelMatchProviderOutput.givenName) &&
+    return equalsNullable(this.isMatchForUploadedSelfie, polandMobywatelMatchProviderOutput.isMatchForUploadedSelfie) &&
+        equalsNullable(this.imageAuthenticity, polandMobywatelMatchProviderOutput.imageAuthenticity) &&
+        equalsNullable(this.givenName, polandMobywatelMatchProviderOutput.givenName) &&
         equalsNullable(this.familyName, polandMobywatelMatchProviderOutput.familyName) &&
         equalsNullable(this.nationality, polandMobywatelMatchProviderOutput.nationality) &&
         equalsNullable(this.dateOfBirth, polandMobywatelMatchProviderOutput.dateOfBirth) &&
@@ -804,7 +878,7 @@ public class PolandMobywatelMatchProviderOutput {
 
   @Override
   public int hashCode() {
-    return Objects.hash(hashCodeNullable(givenName), hashCodeNullable(familyName), hashCodeNullable(nationality), hashCodeNullable(dateOfBirth), hashCodeNullable(personalNumber), hashCodeNullable(expirationDate), hashCodeNullable(isMatchForGivenNames), hashCodeNullable(isMatchForFamilyName), hashCodeNullable(isMatchForExpirationDate), hashCodeNullable(isMatchForPersonalNumber), hashCodeNullable(isMatchForNationality), hashCodeNullable(isMatchForBirthDate), hashCodeNullable(isMatchForSelfie), hashCodeNullable(isNotTooSimilarToDocumentPortrait), hashCodeNullable(isNotDifferentFace), hashCodeNullable(isSingleFace), hashCodeNullable(isOverAge), hashCodeNullable(isAgeEstimationMatchForSelfie), hashCodeNullable(ageEstimationThreshold), hashCodeNullable(estimatedAgeFromSelfie));
+    return Objects.hash(hashCodeNullable(isMatchForUploadedSelfie), hashCodeNullable(imageAuthenticity), hashCodeNullable(givenName), hashCodeNullable(familyName), hashCodeNullable(nationality), hashCodeNullable(dateOfBirth), hashCodeNullable(personalNumber), hashCodeNullable(expirationDate), hashCodeNullable(isMatchForGivenNames), hashCodeNullable(isMatchForFamilyName), hashCodeNullable(isMatchForExpirationDate), hashCodeNullable(isMatchForPersonalNumber), hashCodeNullable(isMatchForNationality), hashCodeNullable(isMatchForBirthDate), hashCodeNullable(isMatchForSelfie), hashCodeNullable(isNotTooSimilarToDocumentPortrait), hashCodeNullable(isNotDifferentFace), hashCodeNullable(isSingleFace), hashCodeNullable(isOverAge), hashCodeNullable(isAgeEstimationMatchForSelfie), hashCodeNullable(ageEstimationThreshold), hashCodeNullable(estimatedAgeFromSelfie));
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -818,6 +892,8 @@ public class PolandMobywatelMatchProviderOutput {
   public String toString() {
     StringBuilder sb = new StringBuilder();
     sb.append("class PolandMobywatelMatchProviderOutput {\n");
+    sb.append("    isMatchForUploadedSelfie: ").append(toIndentedString(isMatchForUploadedSelfie)).append("\n");
+    sb.append("    imageAuthenticity: ").append(toIndentedString(imageAuthenticity)).append("\n");
     sb.append("    givenName: ").append(toIndentedString(givenName)).append("\n");
     sb.append("    familyName: ").append(toIndentedString(familyName)).append("\n");
     sb.append("    nationality: ").append(toIndentedString(nationality)).append("\n");
@@ -881,6 +957,16 @@ public class PolandMobywatelMatchProviderOutput {
     }
 
     StringJoiner joiner = new StringJoiner("&");
+
+    // add `isMatchForUploadedSelfie` to the URL query string
+    if (getIsMatchForUploadedSelfie() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%sisMatchForUploadedSelfie%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getIsMatchForUploadedSelfie()))));
+    }
+
+    // add `imageAuthenticity` to the URL query string
+    if (getImageAuthenticity() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%simageAuthenticity%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getImageAuthenticity()))));
+    }
 
     // add `givenName` to the URL query string
     if (getGivenName() != null) {

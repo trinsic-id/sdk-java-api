@@ -8,6 +8,8 @@ Exposed properties for the `cote-divoire-nid-lookup-2` Provider which do not dir
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
+|**issuingCountry** | **String** | Country of the identity registry, as an ISO 3166-1 alpha-2 code. |  [optional] |
+|**lookupIdNumber** | **String** | Primary identifier returned for the lookup; may identify the person or the document. |  [optional] |
 |**fullName** | **String** | Full name as returned by ONECI (National Civil Registry and Identification Office). |  [optional] |
 |**givenName** | **String** | Given name of the ID holder as returned by ONECI (National Civil Registry and Identification Office). |  [optional] |
 |**familyName** | **String** | Family name of the ID holder as returned by ONECI (National Civil Registry and Identification Office). |  [optional] |

@@ -42,20 +42,16 @@ import id.trinsic.api.models.IndiaPanLookupInput;
 import id.trinsic.api.models.IndonesiaDukcapilMatchInput;
 import id.trinsic.api.models.IndonesiaNikInput;
 import id.trinsic.api.models.JordanSanadInput;
-import id.trinsic.api.models.KenyaNidInput;
 import id.trinsic.api.models.KenyaNidLookup2Input;
 import id.trinsic.api.models.KenyaNidLookup3Input;
-import id.trinsic.api.models.KenyaNidMatch2Input;
 import id.trinsic.api.models.KoreaTelcoMatchInput;
 import id.trinsic.api.models.MexicoCurpInput;
 import id.trinsic.api.models.MobileIdInput;
 import id.trinsic.api.models.MockOutputProviderInput;
 import id.trinsic.api.models.MoldovaEvoWalletInput;
 import id.trinsic.api.models.NetherlandsEudiSandboxInput;
-import id.trinsic.api.models.NigeriaNinInput;
 import id.trinsic.api.models.NigeriaNinLookup2Input;
 import id.trinsic.api.models.NigeriaNinLookup3Input;
-import id.trinsic.api.models.NigeriaNinMatch2Input;
 import id.trinsic.api.models.PanamaCedulaLookupInput;
 import id.trinsic.api.models.PeruDniLookupInput;
 import id.trinsic.api.models.PhilippineMatchInput;
@@ -63,9 +59,7 @@ import id.trinsic.api.models.PhilippineQRInput;
 import id.trinsic.api.models.PolandMobywatelMatchInput;
 import id.trinsic.api.models.SamsungWalletInput;
 import id.trinsic.api.models.SmartIdInput;
-import id.trinsic.api.models.SouthAfricaNidInput;
 import id.trinsic.api.models.SouthAfricaNidLookup2Input;
-import id.trinsic.api.models.SouthAfricaNidMatch2Input;
 import id.trinsic.api.models.SpidInput;
 import id.trinsic.api.models.TrinsicTestDatabaseLookupInput;
 import id.trinsic.api.models.TrinsicTestSubProvidersInput;
@@ -146,30 +140,6 @@ class ProviderInputTest {
     }
 
     /**
-     * Test the property 'southAfricaNidLookup'
-     */
-    @Test
-    void southAfricaNidLookupTest() {
-        // TODO: test southAfricaNidLookup
-    }
-
-    /**
-     * Test the property 'kenyaNidLookup'
-     */
-    @Test
-    void kenyaNidLookupTest() {
-        // TODO: test kenyaNidLookup
-    }
-
-    /**
-     * Test the property 'kenyaNidMatch2'
-     */
-    @Test
-    void kenyaNidMatch2Test() {
-        // TODO: test kenyaNidMatch2
-    }
-
-    /**
      * Test the property 'kenyaNidLookup2'
      */
     @Test
@@ -183,14 +153,6 @@ class ProviderInputTest {
     @Test
     void southAfricaNidLookup2Test() {
         // TODO: test southAfricaNidLookup2
-    }
-
-    /**
-     * Test the property 'southAfricaNidMatch2'
-     */
-    @Test
-    void southAfricaNidMatch2Test() {
-        // TODO: test southAfricaNidMatch2
     }
 
     /**
@@ -234,27 +196,11 @@ class ProviderInputTest {
     }
 
     /**
-     * Test the property 'nigeriaNinMatch2'
-     */
-    @Test
-    void nigeriaNinMatch2Test() {
-        // TODO: test nigeriaNinMatch2
-    }
-
-    /**
      * Test the property 'ugandaNidMatch2'
      */
     @Test
     void ugandaNidMatch2Test() {
         // TODO: test ugandaNidMatch2
-    }
-
-    /**
-     * Test the property 'nigeriaNinLookup'
-     */
-    @Test
-    void nigeriaNinLookupTest() {
-        // TODO: test nigeriaNinLookup
     }
 
     /**

@@ -10,7 +10,9 @@
 |**id** | **String** | The unique identifier of the provider |  |
 |**name** | **String** | The display name of the provider |  |
 |**localizedDisplayNames** | **Map&lt;String, String&gt;** | Localized display names for the Provider, if any, keyed by lowercase BCP 47 language codes (eg \&quot;fr\&quot;).              If a particular language code is not present, fall back to &#x60;name&#x60;.              This should not be confused for the list of languages the Provider officially supports. |  [optional] |
-|**logoUrl** | **String** | The URL of the provider&#39;s logo |  |
+|**appLogoUrl** | **URI** | The URL of the provider&#39;s app logo. The filename extension identifies the image format. |  |
+|**lightLogoUrl** | **URI** | The URL of the provider&#39;s logo for light surfaces. The filename extension identifies the image format. |  |
+|**darkLogoUrl** | **URI** | The URL of the provider&#39;s logo for dark surfaces. The filename extension identifies the image format. |  |
 |**subtext** | **String** | The Provider&#39;s subtext recommended to be shown next to the name.              This is flavor text, not a full, human-readable description of the provider. |  |
 |**regions** | **List&lt;String&gt;** | Specific regions supported by this provider |  |
 |**countries** | **List&lt;String&gt;** | The countries where this Provider is available (as alpha-2 ISO codes). |  |

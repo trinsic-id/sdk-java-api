@@ -51,6 +51,14 @@ class ChinaResidentIdMatchOutputTest {
     }
 
     /**
+     * Test the property 'fullNameMatch'
+     */
+    @Test
+    void fullNameMatchTest() {
+        // TODO: test fullNameMatch
+    }
+
+    /**
      * Test the property 'dateOfBirth'
      */
     @Test
@@ -59,11 +67,27 @@ class ChinaResidentIdMatchOutputTest {
     }
 
     /**
+     * Test the property 'dateOfBirthMatch'
+     */
+    @Test
+    void dateOfBirthMatchTest() {
+        // TODO: test dateOfBirthMatch
+    }
+
+    /**
      * Test the property 'residentIdNumber'
      */
     @Test
     void residentIdNumberTest() {
         // TODO: test residentIdNumber
+    }
+
+    /**
+     * Test the property 'residentIdNumberMatch'
+     */
+    @Test
+    void residentIdNumberMatchTest() {
+        // TODO: test residentIdNumberMatch
     }
 
 }

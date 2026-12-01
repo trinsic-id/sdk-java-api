@@ -25,6 +25,7 @@ import com.fasterxml.jackson.annotation.JsonCreator;
 import com.fasterxml.jackson.annotation.JsonTypeName;
 import com.fasterxml.jackson.annotation.JsonValue;
 import id.trinsic.api.models.AadhaarClaims;
+import id.trinsic.api.models.AadhaarDocumentOutput;
 import id.trinsic.api.models.AadhaarLocalizedClaims;
 import java.time.OffsetDateTime;
 import java.util.Arrays;
@@ -40,16 +41,21 @@ import id.trinsic.ApiClient;
  * Exposed properties for the &#x60;india-digilocker-aadhaar&#x60; Provider which do not directly map to the normalized IdentityData model.
  */
 @JsonPropertyOrder({
+  DigilockerAadhaarProviderOutput.JSON_PROPERTY_DOCUMENT,
   DigilockerAadhaarProviderOutput.JSON_PROPERTY_DOCUMENT_TYPE,
   DigilockerAadhaarProviderOutput.JSON_PROPERTY_TIMESTAMP,
   DigilockerAadhaarProviderOutput.JSON_PROPERTY_TIME_TO_LIVE,
   DigilockerAadhaarProviderOutput.JSON_PROPERTY_AADHAAR_NUMBER_LAST_FOUR,
   DigilockerAadhaarProviderOutput.JSON_PROPERTY_CLAIMS,
   DigilockerAadhaarProviderOutput.JSON_PROPERTY_LOCALIZED_CLAIMS,
-  DigilockerAadhaarProviderOutput.JSON_PROPERTY_DOCUMENT_SIGNATURE_VALIDATED
+  DigilockerAadhaarProviderOutput.JSON_PROPERTY_DOCUMENT_SIGNATURE_VALIDATED,
+  DigilockerAadhaarProviderOutput.JSON_PROPERTY_GENDER
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class DigilockerAadhaarProviderOutput {
+  public static final String JSON_PROPERTY_DOCUMENT = "document";
+  private JsonNullable<AadhaarDocumentOutput> document = JsonNullable.<AadhaarDocumentOutput>undefined();
+
   public static final String JSON_PROPERTY_DOCUMENT_TYPE = "documentType";
   private JsonNullable<String> documentType = JsonNullable.<String>undefined();
 
@@ -71,8 +77,43 @@ public class DigilockerAadhaarProviderOutput {
   public static final String JSON_PROPERTY_DOCUMENT_SIGNATURE_VALIDATED = "documentSignatureValidated";
   private JsonNullable<Boolean> documentSignatureValidated = JsonNullable.<Boolean>undefined();
 
+  public static final String JSON_PROPERTY_GENDER = "gender";
+  private JsonNullable<String> gender = JsonNullable.<String>undefined();
+
   public DigilockerAadhaarProviderOutput() { 
   }
+
+  public DigilockerAadhaarProviderOutput document(@javax.annotation.Nullable AadhaarDocumentOutput document) {
+    this.document = JsonNullable.<AadhaarDocumentOutput>of(document);
+    return this;
+  }
+
+  /**
+   * The identity details extracted from the Aadhaar document.
+   * @return document
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public AadhaarDocumentOutput getDocument() {
+        return document.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_DOCUMENT, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<AadhaarDocumentOutput> getDocument_JsonNullable() {
+    return document;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_DOCUMENT)
+  public void setDocument_JsonNullable(JsonNullable<AadhaarDocumentOutput> document) {
+    this.document = document;
+  }
+
+  public void setDocument(@javax.annotation.Nullable AadhaarDocumentOutput document) {
+    this.document = JsonNullable.<AadhaarDocumentOutput>of(document);
+  }
+
 
   public DigilockerAadhaarProviderOutput documentType(@javax.annotation.Nullable String documentType) {
     this.documentType = JsonNullable.<String>of(documentType);
@@ -298,6 +339,38 @@ public class DigilockerAadhaarProviderOutput {
   }
 
 
+  public DigilockerAadhaarProviderOutput gender(@javax.annotation.Nullable String gender) {
+    this.gender = JsonNullable.<String>of(gender);
+    return this;
+  }
+
+  /**
+   * The gender value returned by IDfy.
+   * @return gender
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public String getGender() {
+        return gender.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_GENDER, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<String> getGender_JsonNullable() {
+    return gender;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_GENDER)
+  public void setGender_JsonNullable(JsonNullable<String> gender) {
+    this.gender = gender;
+  }
+
+  public void setGender(@javax.annotation.Nullable String gender) {
+    this.gender = JsonNullable.<String>of(gender);
+  }
+
+
   /**
    * Return true if this DigilockerAadhaarProviderOutput object is equal to o.
    */
@@ -310,13 +383,15 @@ public class DigilockerAadhaarProviderOutput {
       return false;
     }
     DigilockerAadhaarProviderOutput digilockerAadhaarProviderOutput = (DigilockerAadhaarProviderOutput) o;
-    return equalsNullable(this.documentType, digilockerAadhaarProviderOutput.documentType) &&
+    return equalsNullable(this.document, digilockerAadhaarProviderOutput.document) &&
+        equalsNullable(this.documentType, digilockerAadhaarProviderOutput.documentType) &&
         equalsNullable(this.timestamp, digilockerAadhaarProviderOutput.timestamp) &&
         equalsNullable(this.timeToLive, digilockerAadhaarProviderOutput.timeToLive) &&
         equalsNullable(this.aadhaarNumberLastFour, digilockerAadhaarProviderOutput.aadhaarNumberLastFour) &&
         equalsNullable(this.claims, digilockerAadhaarProviderOutput.claims) &&
         equalsNullable(this.localizedClaims, digilockerAadhaarProviderOutput.localizedClaims) &&
-        equalsNullable(this.documentSignatureValidated, digilockerAadhaarProviderOutput.documentSignatureValidated);
+        equalsNullable(this.documentSignatureValidated, digilockerAadhaarProviderOutput.documentSignatureValidated) &&
+        equalsNullable(this.gender, digilockerAadhaarProviderOutput.gender);
   }
 
   private static <T> boolean equalsNullable(JsonNullable<T> a, JsonNullable<T> b) {
@@ -325,7 +400,7 @@ public class DigilockerAadhaarProviderOutput {
 
   @Override
   public int hashCode() {
-    return Objects.hash(hashCodeNullable(documentType), hashCodeNullable(timestamp), hashCodeNullable(timeToLive), hashCodeNullable(aadhaarNumberLastFour), hashCodeNullable(claims), hashCodeNullable(localizedClaims), hashCodeNullable(documentSignatureValidated));
+    return Objects.hash(hashCodeNullable(document), hashCodeNullable(documentType), hashCodeNullable(timestamp), hashCodeNullable(timeToLive), hashCodeNullable(aadhaarNumberLastFour), hashCodeNullable(claims), hashCodeNullable(localizedClaims), hashCodeNullable(documentSignatureValidated), hashCodeNullable(gender));
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -339,6 +414,7 @@ public class DigilockerAadhaarProviderOutput {
   public String toString() {
     StringBuilder sb = new StringBuilder();
     sb.append("class DigilockerAadhaarProviderOutput {\n");
+    sb.append("    document: ").append(toIndentedString(document)).append("\n");
     sb.append("    documentType: ").append(toIndentedString(documentType)).append("\n");
     sb.append("    timestamp: ").append(toIndentedString(timestamp)).append("\n");
     sb.append("    timeToLive: ").append(toIndentedString(timeToLive)).append("\n");
@@ -346,6 +422,7 @@ public class DigilockerAadhaarProviderOutput {
     sb.append("    claims: ").append(toIndentedString(claims)).append("\n");
     sb.append("    localizedClaims: ").append(toIndentedString(localizedClaims)).append("\n");
     sb.append("    documentSignatureValidated: ").append(toIndentedString(documentSignatureValidated)).append("\n");
+    sb.append("    gender: ").append(toIndentedString(gender)).append("\n");
     sb.append("}");
     return sb.toString();
   }
@@ -390,6 +467,11 @@ public class DigilockerAadhaarProviderOutput {
 
     StringJoiner joiner = new StringJoiner("&");
 
+    // add `document` to the URL query string
+    if (getDocument() != null) {
+      joiner.add(getDocument().toUrlQueryString(prefix + "document" + suffix));
+    }
+
     // add `documentType` to the URL query string
     if (getDocumentType() != null) {
       joiner.add(String.format(java.util.Locale.ROOT, "%sdocumentType%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getDocumentType()))));
@@ -423,6 +505,11 @@ public class DigilockerAadhaarProviderOutput {
     // add `documentSignatureValidated` to the URL query string
     if (getDocumentSignatureValidated() != null) {
       joiner.add(String.format(java.util.Locale.ROOT, "%sdocumentSignatureValidated%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getDocumentSignatureValidated()))));
+    }
+
+    // add `gender` to the URL query string
+    if (getGender() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%sgender%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getGender()))));
     }
 
     return joiner.toString();

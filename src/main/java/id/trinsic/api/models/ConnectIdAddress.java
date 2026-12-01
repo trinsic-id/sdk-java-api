@@ -43,7 +43,7 @@ import id.trinsic.ApiClient;
   ConnectIdAddress.JSON_PROPERTY_COUNTRY,
   ConnectIdAddress.JSON_PROPERTY_POSTAL_CODE
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class ConnectIdAddress {
   public static final String JSON_PROPERTY_STREET_ADDRESS = "streetAddress";
   private JsonNullable<String> streetAddress = JsonNullable.<String>undefined();

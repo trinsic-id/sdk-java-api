@@ -38,6 +38,8 @@ import id.trinsic.ApiClient;
  * Exposed properties for the &#x60;cote-divoire-nid-lookup-2&#x60; Provider which do not directly map to the normalized IdentityData model.
  */
 @JsonPropertyOrder({
+  CoteDIvoireNidLookup2ProviderOutput.JSON_PROPERTY_ISSUING_COUNTRY,
+  CoteDIvoireNidLookup2ProviderOutput.JSON_PROPERTY_LOOKUP_ID_NUMBER,
   CoteDIvoireNidLookup2ProviderOutput.JSON_PROPERTY_FULL_NAME,
   CoteDIvoireNidLookup2ProviderOutput.JSON_PROPERTY_GIVEN_NAME,
   CoteDIvoireNidLookup2ProviderOutput.JSON_PROPERTY_FAMILY_NAME,
@@ -48,8 +50,14 @@ import id.trinsic.ApiClient;
   CoteDIvoireNidLookup2ProviderOutput.JSON_PROPERTY_DOCUMENT_NUMBER,
   CoteDIvoireNidLookup2ProviderOutput.JSON_PROPERTY_NATIONAL_ID_NUMBER
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class CoteDIvoireNidLookup2ProviderOutput {
+  public static final String JSON_PROPERTY_ISSUING_COUNTRY = "issuingCountry";
+  private JsonNullable<String> issuingCountry = JsonNullable.<String>undefined();
+
+  public static final String JSON_PROPERTY_LOOKUP_ID_NUMBER = "lookupIdNumber";
+  private JsonNullable<String> lookupIdNumber = JsonNullable.<String>undefined();
+
   public static final String JSON_PROPERTY_FULL_NAME = "fullName";
   private JsonNullable<String> fullName = JsonNullable.<String>undefined();
 
@@ -79,6 +87,70 @@ public class CoteDIvoireNidLookup2ProviderOutput {
 
   public CoteDIvoireNidLookup2ProviderOutput() { 
   }
+
+  public CoteDIvoireNidLookup2ProviderOutput issuingCountry(@javax.annotation.Nullable String issuingCountry) {
+    this.issuingCountry = JsonNullable.<String>of(issuingCountry);
+    return this;
+  }
+
+  /**
+   * Country of the identity registry, as an ISO 3166-1 alpha-2 code.
+   * @return issuingCountry
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public String getIssuingCountry() {
+        return issuingCountry.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_ISSUING_COUNTRY, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<String> getIssuingCountry_JsonNullable() {
+    return issuingCountry;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_ISSUING_COUNTRY)
+  public void setIssuingCountry_JsonNullable(JsonNullable<String> issuingCountry) {
+    this.issuingCountry = issuingCountry;
+  }
+
+  public void setIssuingCountry(@javax.annotation.Nullable String issuingCountry) {
+    this.issuingCountry = JsonNullable.<String>of(issuingCountry);
+  }
+
+
+  public CoteDIvoireNidLookup2ProviderOutput lookupIdNumber(@javax.annotation.Nullable String lookupIdNumber) {
+    this.lookupIdNumber = JsonNullable.<String>of(lookupIdNumber);
+    return this;
+  }
+
+  /**
+   * Primary identifier returned for the lookup; may identify the person or the document.
+   * @return lookupIdNumber
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public String getLookupIdNumber() {
+        return lookupIdNumber.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_LOOKUP_ID_NUMBER, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<String> getLookupIdNumber_JsonNullable() {
+    return lookupIdNumber;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_LOOKUP_ID_NUMBER)
+  public void setLookupIdNumber_JsonNullable(JsonNullable<String> lookupIdNumber) {
+    this.lookupIdNumber = lookupIdNumber;
+  }
+
+  public void setLookupIdNumber(@javax.annotation.Nullable String lookupIdNumber) {
+    this.lookupIdNumber = JsonNullable.<String>of(lookupIdNumber);
+  }
+
 
   public CoteDIvoireNidLookup2ProviderOutput fullName(@javax.annotation.Nullable String fullName) {
     this.fullName = JsonNullable.<String>of(fullName);
@@ -380,7 +452,9 @@ public class CoteDIvoireNidLookup2ProviderOutput {
       return false;
     }
     CoteDIvoireNidLookup2ProviderOutput coteDIvoireNidLookup2ProviderOutput = (CoteDIvoireNidLookup2ProviderOutput) o;
-    return equalsNullable(this.fullName, coteDIvoireNidLookup2ProviderOutput.fullName) &&
+    return equalsNullable(this.issuingCountry, coteDIvoireNidLookup2ProviderOutput.issuingCountry) &&
+        equalsNullable(this.lookupIdNumber, coteDIvoireNidLookup2ProviderOutput.lookupIdNumber) &&
+        equalsNullable(this.fullName, coteDIvoireNidLookup2ProviderOutput.fullName) &&
         equalsNullable(this.givenName, coteDIvoireNidLookup2ProviderOutput.givenName) &&
         equalsNullable(this.familyName, coteDIvoireNidLookup2ProviderOutput.familyName) &&
         equalsNullable(this.dateOfBirth, coteDIvoireNidLookup2ProviderOutput.dateOfBirth) &&
@@ -397,7 +471,7 @@ public class CoteDIvoireNidLookup2ProviderOutput {
 
   @Override
   public int hashCode() {
-    return Objects.hash(hashCodeNullable(fullName), hashCodeNullable(givenName), hashCodeNullable(familyName), hashCodeNullable(dateOfBirth), hashCodeNullable(sex), hashCodeNullable(nationality), hashCodeNullable(address), hashCodeNullable(documentNumber), hashCodeNullable(nationalIdNumber));
+    return Objects.hash(hashCodeNullable(issuingCountry), hashCodeNullable(lookupIdNumber), hashCodeNullable(fullName), hashCodeNullable(givenName), hashCodeNullable(familyName), hashCodeNullable(dateOfBirth), hashCodeNullable(sex), hashCodeNullable(nationality), hashCodeNullable(address), hashCodeNullable(documentNumber), hashCodeNullable(nationalIdNumber));
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -411,6 +485,8 @@ public class CoteDIvoireNidLookup2ProviderOutput {
   public String toString() {
     StringBuilder sb = new StringBuilder();
     sb.append("class CoteDIvoireNidLookup2ProviderOutput {\n");
+    sb.append("    issuingCountry: ").append(toIndentedString(issuingCountry)).append("\n");
+    sb.append("    lookupIdNumber: ").append(toIndentedString(lookupIdNumber)).append("\n");
     sb.append("    fullName: ").append(toIndentedString(fullName)).append("\n");
     sb.append("    givenName: ").append(toIndentedString(givenName)).append("\n");
     sb.append("    familyName: ").append(toIndentedString(familyName)).append("\n");
@@ -463,6 +539,16 @@ public class CoteDIvoireNidLookup2ProviderOutput {
     }
 
     StringJoiner joiner = new StringJoiner("&");
+
+    // add `issuingCountry` to the URL query string
+    if (getIssuingCountry() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%sissuingCountry%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getIssuingCountry()))));
+    }
+
+    // add `lookupIdNumber` to the URL query string
+    if (getLookupIdNumber() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%slookupIdNumber%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getLookupIdNumber()))));
+    }
 
     // add `fullName` to the URL query string
     if (getFullName() != null) {

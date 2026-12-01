@@ -56,7 +56,7 @@ import java.util.Map;
 import java.util.Set;
 import java.util.function.Consumer;
 
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class VerificationProfilesApi {
   /**
    * Utility class for extending HttpRequest.Builder functionality.
@@ -307,7 +307,7 @@ public class VerificationProfilesApi {
     }
 
     HttpRequest.Builder localVarRequestBuilder = HttpRequest.newBuilder();
-    localVarRequestBuilder.header("X-Trinsic-SDK", "java/3.3.0-alpha4");
+    localVarRequestBuilder.header("X-Trinsic-SDK", "java/3.3.0");
 
     String localVarPath = "/api/valpha/verification-profiles";
 
@@ -489,7 +489,7 @@ public class VerificationProfilesApi {
     }
 
     HttpRequest.Builder localVarRequestBuilder = HttpRequest.newBuilder();
-    localVarRequestBuilder.header("X-Trinsic-SDK", "java/3.3.0-alpha4");
+    localVarRequestBuilder.header("X-Trinsic-SDK", "java/3.3.0");
 
     String localVarPath = "/api/valpha/verification-profiles/external-ids/{externalId}"
         .replace("{externalId}", ApiClient.urlEncode(externalId.toString()));
@@ -608,7 +608,7 @@ public class VerificationProfilesApi {
     }
 
     HttpRequest.Builder localVarRequestBuilder = HttpRequest.newBuilder();
-    localVarRequestBuilder.header("X-Trinsic-SDK", "java/3.3.0-alpha4");
+    localVarRequestBuilder.header("X-Trinsic-SDK", "java/3.3.0");
 
     String localVarPath = "/api/valpha/verification-profiles/{id}"
         .replace("{id}", ApiClient.urlEncode(id.toString()));
@@ -731,7 +731,7 @@ public class VerificationProfilesApi {
   private HttpRequest.Builder listVerificationProfilesRequestBuilder(@javax.annotation.Nullable Integer page, @javax.annotation.Nullable Integer pageSize, @javax.annotation.Nullable String geography, Map<String, String> headers) throws ApiException {
 
     HttpRequest.Builder localVarRequestBuilder = HttpRequest.newBuilder();
-    localVarRequestBuilder.header("X-Trinsic-SDK", "java/3.3.0-alpha4");
+    localVarRequestBuilder.header("X-Trinsic-SDK", "java/3.3.0");
 
     String localVarPath = "/api/valpha/verification-profiles";
 

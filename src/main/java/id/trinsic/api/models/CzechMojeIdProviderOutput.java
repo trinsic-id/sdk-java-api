@@ -39,6 +39,7 @@ import id.trinsic.ApiClient;
  * Exposed properties for the &#x60;czech-moje-id&#x60; Provider which do not directly map to the normalized IdentityData model.
  */
 @JsonPropertyOrder({
+  CzechMojeIdProviderOutput.JSON_PROPERTY_MAILING_ADDRESS,
   CzechMojeIdProviderOutput.JSON_PROPERTY_SUBJECT_IDENTIFIER,
   CzechMojeIdProviderOutput.JSON_PROPERTY_NAME,
   CzechMojeIdProviderOutput.JSON_PROPERTY_GIVEN_NAME,
@@ -65,8 +66,11 @@ import id.trinsic.ApiClient;
   CzechMojeIdProviderOutput.JSON_PROPERTY_BILLING_ADDRESS,
   CzechMojeIdProviderOutput.JSON_PROPERTY_SHIPPING_ADDRESS
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class CzechMojeIdProviderOutput {
+  public static final String JSON_PROPERTY_MAILING_ADDRESS = "mailingAddress";
+  private JsonNullable<CzechMojeIdAddressOutput> mailingAddress = JsonNullable.<CzechMojeIdAddressOutput>undefined();
+
   public static final String JSON_PROPERTY_SUBJECT_IDENTIFIER = "subjectIdentifier";
   private JsonNullable<String> subjectIdentifier = JsonNullable.<String>undefined();
 
@@ -144,6 +148,38 @@ public class CzechMojeIdProviderOutput {
 
   public CzechMojeIdProviderOutput() { 
   }
+
+  public CzechMojeIdProviderOutput mailingAddress(@javax.annotation.Nullable CzechMojeIdAddressOutput mailingAddress) {
+    this.mailingAddress = JsonNullable.<CzechMojeIdAddressOutput>of(mailingAddress);
+    return this;
+  }
+
+  /**
+   * The mailing address returned in the address claim.
+   * @return mailingAddress
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public CzechMojeIdAddressOutput getMailingAddress() {
+        return mailingAddress.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_MAILING_ADDRESS, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<CzechMojeIdAddressOutput> getMailingAddress_JsonNullable() {
+    return mailingAddress;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_MAILING_ADDRESS)
+  public void setMailingAddress_JsonNullable(JsonNullable<CzechMojeIdAddressOutput> mailingAddress) {
+    this.mailingAddress = mailingAddress;
+  }
+
+  public void setMailingAddress(@javax.annotation.Nullable CzechMojeIdAddressOutput mailingAddress) {
+    this.mailingAddress = JsonNullable.<CzechMojeIdAddressOutput>of(mailingAddress);
+  }
+
 
   public CzechMojeIdProviderOutput subjectIdentifier(@javax.annotation.Nullable String subjectIdentifier) {
     this.subjectIdentifier = JsonNullable.<String>of(subjectIdentifier);
@@ -957,7 +993,8 @@ public class CzechMojeIdProviderOutput {
       return false;
     }
     CzechMojeIdProviderOutput czechMojeIdProviderOutput = (CzechMojeIdProviderOutput) o;
-    return equalsNullable(this.subjectIdentifier, czechMojeIdProviderOutput.subjectIdentifier) &&
+    return equalsNullable(this.mailingAddress, czechMojeIdProviderOutput.mailingAddress) &&
+        equalsNullable(this.subjectIdentifier, czechMojeIdProviderOutput.subjectIdentifier) &&
         equalsNullable(this.name, czechMojeIdProviderOutput.name) &&
         equalsNullable(this.givenName, czechMojeIdProviderOutput.givenName) &&
         equalsNullable(this.familyName, czechMojeIdProviderOutput.familyName) &&
@@ -990,7 +1027,7 @@ public class CzechMojeIdProviderOutput {
 
   @Override
   public int hashCode() {
-    return Objects.hash(hashCodeNullable(subjectIdentifier), hashCodeNullable(name), hashCodeNullable(givenName), hashCodeNullable(familyName), hashCodeNullable(nickname), hashCodeNullable(email), hashCodeNullable(emailVerified), hashCodeNullable(phoneNumber), hashCodeNullable(phoneNumberVerified), hashCodeNullable(dateOfBirth), hashCodeNullable(gender), hashCodeNullable(idCardNumber), hashCodeNullable(passportNumber), hashCodeNullable(socialSecurityNumber), hashCodeNullable(isAdult), hashCodeNullable(accountValidated), hashCodeNullable(isdsId), hashCodeNullable(isStudent), hashCodeNullable(companyRegistrationNumber), hashCodeNullable(taxIdentificationNumber), hashCodeNullable(niaVerified), hashCodeNullable(transactionId), hashCodeNullable(homeAddress), hashCodeNullable(billingAddress), hashCodeNullable(shippingAddress));
+    return Objects.hash(hashCodeNullable(mailingAddress), hashCodeNullable(subjectIdentifier), hashCodeNullable(name), hashCodeNullable(givenName), hashCodeNullable(familyName), hashCodeNullable(nickname), hashCodeNullable(email), hashCodeNullable(emailVerified), hashCodeNullable(phoneNumber), hashCodeNullable(phoneNumberVerified), hashCodeNullable(dateOfBirth), hashCodeNullable(gender), hashCodeNullable(idCardNumber), hashCodeNullable(passportNumber), hashCodeNullable(socialSecurityNumber), hashCodeNullable(isAdult), hashCodeNullable(accountValidated), hashCodeNullable(isdsId), hashCodeNullable(isStudent), hashCodeNullable(companyRegistrationNumber), hashCodeNullable(taxIdentificationNumber), hashCodeNullable(niaVerified), hashCodeNullable(transactionId), hashCodeNullable(homeAddress), hashCodeNullable(billingAddress), hashCodeNullable(shippingAddress));
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -1004,6 +1041,7 @@ public class CzechMojeIdProviderOutput {
   public String toString() {
     StringBuilder sb = new StringBuilder();
     sb.append("class CzechMojeIdProviderOutput {\n");
+    sb.append("    mailingAddress: ").append(toIndentedString(mailingAddress)).append("\n");
     sb.append("    subjectIdentifier: ").append(toIndentedString(subjectIdentifier)).append("\n");
     sb.append("    name: ").append(toIndentedString(name)).append("\n");
     sb.append("    givenName: ").append(toIndentedString(givenName)).append("\n");
@@ -1072,6 +1110,11 @@ public class CzechMojeIdProviderOutput {
     }
 
     StringJoiner joiner = new StringJoiner("&");
+
+    // add `mailingAddress` to the URL query string
+    if (getMailingAddress() != null) {
+      joiner.add(getMailingAddress().toUrlQueryString(prefix + "mailingAddress" + suffix));
+    }
 
     // add `subjectIdentifier` to the URL query string
     if (getSubjectIdentifier() != null) {

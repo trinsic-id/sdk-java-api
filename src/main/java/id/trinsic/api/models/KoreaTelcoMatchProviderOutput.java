@@ -24,6 +24,7 @@ import com.fasterxml.jackson.annotation.JsonProperty;
 import com.fasterxml.jackson.annotation.JsonCreator;
 import com.fasterxml.jackson.annotation.JsonTypeName;
 import com.fasterxml.jackson.annotation.JsonValue;
+import java.time.LocalDate;
 import java.util.Arrays;
 import org.openapitools.jackson.nullable.JsonNullable;
 import com.fasterxml.jackson.annotation.JsonIgnore;
@@ -37,12 +38,24 @@ import id.trinsic.ApiClient;
  * Exposed properties for the &#x60;korea-telco-match&#x60; Provider which do not directly map to the normalized IdentityData model.
  */
 @JsonPropertyOrder({
+  KoreaTelcoMatchProviderOutput.JSON_PROPERTY_FULL_NAME,
+  KoreaTelcoMatchProviderOutput.JSON_PROPERTY_DATE_OF_BIRTH,
+  KoreaTelcoMatchProviderOutput.JSON_PROPERTY_SEX,
   KoreaTelcoMatchProviderOutput.JSON_PROPERTY_PHONE_NUMBER,
   KoreaTelcoMatchProviderOutput.JSON_PROPERTY_TELE_TYPE,
   KoreaTelcoMatchProviderOutput.JSON_PROPERTY_RESULT_CODE
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class KoreaTelcoMatchProviderOutput {
+  public static final String JSON_PROPERTY_FULL_NAME = "fullName";
+  private JsonNullable<String> fullName = JsonNullable.<String>undefined();
+
+  public static final String JSON_PROPERTY_DATE_OF_BIRTH = "dateOfBirth";
+  private JsonNullable<LocalDate> dateOfBirth = JsonNullable.<LocalDate>undefined();
+
+  public static final String JSON_PROPERTY_SEX = "sex";
+  private JsonNullable<String> sex = JsonNullable.<String>undefined();
+
   public static final String JSON_PROPERTY_PHONE_NUMBER = "phoneNumber";
   private JsonNullable<String> phoneNumber = JsonNullable.<String>undefined();
 
@@ -54,6 +67,102 @@ public class KoreaTelcoMatchProviderOutput {
 
   public KoreaTelcoMatchProviderOutput() { 
   }
+
+  public KoreaTelcoMatchProviderOutput fullName(@javax.annotation.Nullable String fullName) {
+    this.fullName = JsonNullable.<String>of(fullName);
+    return this;
+  }
+
+  /**
+   * The full legal name submitted for the successful carrier match.
+   * @return fullName
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public String getFullName() {
+        return fullName.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_FULL_NAME, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<String> getFullName_JsonNullable() {
+    return fullName;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_FULL_NAME)
+  public void setFullName_JsonNullable(JsonNullable<String> fullName) {
+    this.fullName = fullName;
+  }
+
+  public void setFullName(@javax.annotation.Nullable String fullName) {
+    this.fullName = JsonNullable.<String>of(fullName);
+  }
+
+
+  public KoreaTelcoMatchProviderOutput dateOfBirth(@javax.annotation.Nullable LocalDate dateOfBirth) {
+    this.dateOfBirth = JsonNullable.<LocalDate>of(dateOfBirth);
+    return this;
+  }
+
+  /**
+   * The date of birth submitted for the successful carrier match, in YYYY-MM-DD format.
+   * @return dateOfBirth
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public LocalDate getDateOfBirth() {
+        return dateOfBirth.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_DATE_OF_BIRTH, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<LocalDate> getDateOfBirth_JsonNullable() {
+    return dateOfBirth;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_DATE_OF_BIRTH)
+  public void setDateOfBirth_JsonNullable(JsonNullable<LocalDate> dateOfBirth) {
+    this.dateOfBirth = dateOfBirth;
+  }
+
+  public void setDateOfBirth(@javax.annotation.Nullable LocalDate dateOfBirth) {
+    this.dateOfBirth = JsonNullable.<LocalDate>of(dateOfBirth);
+  }
+
+
+  public KoreaTelcoMatchProviderOutput sex(@javax.annotation.Nullable String sex) {
+    this.sex = JsonNullable.<String>of(sex);
+    return this;
+  }
+
+  /**
+   * The sex submitted for the successful carrier match.              Known values: Male, Female.
+   * @return sex
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public String getSex() {
+        return sex.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_SEX, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<String> getSex_JsonNullable() {
+    return sex;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_SEX)
+  public void setSex_JsonNullable(JsonNullable<String> sex) {
+    this.sex = sex;
+  }
+
+  public void setSex(@javax.annotation.Nullable String sex) {
+    this.sex = JsonNullable.<String>of(sex);
+  }
+
 
   public KoreaTelcoMatchProviderOutput phoneNumber(@javax.annotation.Nullable String phoneNumber) {
     this.phoneNumber = JsonNullable.<String>of(phoneNumber);
@@ -163,7 +272,10 @@ public class KoreaTelcoMatchProviderOutput {
       return false;
     }
     KoreaTelcoMatchProviderOutput koreaTelcoMatchProviderOutput = (KoreaTelcoMatchProviderOutput) o;
-    return equalsNullable(this.phoneNumber, koreaTelcoMatchProviderOutput.phoneNumber) &&
+    return equalsNullable(this.fullName, koreaTelcoMatchProviderOutput.fullName) &&
+        equalsNullable(this.dateOfBirth, koreaTelcoMatchProviderOutput.dateOfBirth) &&
+        equalsNullable(this.sex, koreaTelcoMatchProviderOutput.sex) &&
+        equalsNullable(this.phoneNumber, koreaTelcoMatchProviderOutput.phoneNumber) &&
         equalsNullable(this.teleType, koreaTelcoMatchProviderOutput.teleType) &&
         equalsNullable(this.resultCode, koreaTelcoMatchProviderOutput.resultCode);
   }
@@ -174,7 +286,7 @@ public class KoreaTelcoMatchProviderOutput {
 
   @Override
   public int hashCode() {
-    return Objects.hash(hashCodeNullable(phoneNumber), hashCodeNullable(teleType), hashCodeNullable(resultCode));
+    return Objects.hash(hashCodeNullable(fullName), hashCodeNullable(dateOfBirth), hashCodeNullable(sex), hashCodeNullable(phoneNumber), hashCodeNullable(teleType), hashCodeNullable(resultCode));
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -188,6 +300,9 @@ public class KoreaTelcoMatchProviderOutput {
   public String toString() {
     StringBuilder sb = new StringBuilder();
     sb.append("class KoreaTelcoMatchProviderOutput {\n");
+    sb.append("    fullName: ").append(toIndentedString(fullName)).append("\n");
+    sb.append("    dateOfBirth: ").append(toIndentedString(dateOfBirth)).append("\n");
+    sb.append("    sex: ").append(toIndentedString(sex)).append("\n");
     sb.append("    phoneNumber: ").append(toIndentedString(phoneNumber)).append("\n");
     sb.append("    teleType: ").append(toIndentedString(teleType)).append("\n");
     sb.append("    resultCode: ").append(toIndentedString(resultCode)).append("\n");
@@ -234,6 +349,21 @@ public class KoreaTelcoMatchProviderOutput {
     }
 
     StringJoiner joiner = new StringJoiner("&");
+
+    // add `fullName` to the URL query string
+    if (getFullName() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%sfullName%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getFullName()))));
+    }
+
+    // add `dateOfBirth` to the URL query string
+    if (getDateOfBirth() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%sdateOfBirth%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getDateOfBirth()))));
+    }
+
+    // add `sex` to the URL query string
+    if (getSex() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%ssex%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getSex()))));
+    }
 
     // add `phoneNumber` to the URL query string
     if (getPhoneNumber() != null) {

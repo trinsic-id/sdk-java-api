@@ -46,7 +46,7 @@ import id.trinsic.ApiClient;
   Iso180135DrivingPrivilege.JSON_PROPERTY_EXPIRY_DATE,
   Iso180135DrivingPrivilege.JSON_PROPERTY_CODES
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class Iso180135DrivingPrivilege {
   public static final String JSON_PROPERTY_VEHICLE_CATEGORY_CODE = "vehicleCategoryCode";
   private JsonNullable<String> vehicleCategoryCode = JsonNullable.<String>undefined();

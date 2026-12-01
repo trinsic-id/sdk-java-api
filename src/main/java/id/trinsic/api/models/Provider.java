@@ -31,6 +31,7 @@ import id.trinsic.api.models.ProviderHealth;
 import id.trinsic.api.models.ProviderSupportedLanguage;
 import id.trinsic.api.models.ResultCollectionMethod;
 import id.trinsic.api.models.SubProviderMetadata;
+import java.net.URI;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
@@ -51,7 +52,9 @@ import id.trinsic.ApiClient;
   Provider.JSON_PROPERTY_ID,
   Provider.JSON_PROPERTY_NAME,
   Provider.JSON_PROPERTY_LOCALIZED_DISPLAY_NAMES,
-  Provider.JSON_PROPERTY_LOGO_URL,
+  Provider.JSON_PROPERTY_APP_LOGO_URL,
+  Provider.JSON_PROPERTY_LIGHT_LOGO_URL,
+  Provider.JSON_PROPERTY_DARK_LOGO_URL,
   Provider.JSON_PROPERTY_SUBTEXT,
   Provider.JSON_PROPERTY_REGIONS,
   Provider.JSON_PROPERTY_COUNTRIES,
@@ -71,7 +74,7 @@ import id.trinsic.ApiClient;
   Provider.JSON_PROPERTY_LIVE_HEALTH,
   Provider.JSON_PROPERTY_TEST_HEALTH
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class Provider {
   public static final String JSON_PROPERTY_ID = "id";
   @javax.annotation.Nonnull
@@ -84,9 +87,17 @@ public class Provider {
   public static final String JSON_PROPERTY_LOCALIZED_DISPLAY_NAMES = "localizedDisplayNames";
   private JsonNullable<Map<String, String>> localizedDisplayNames = JsonNullable.<Map<String, String>>undefined();
 
-  public static final String JSON_PROPERTY_LOGO_URL = "logoUrl";
+  public static final String JSON_PROPERTY_APP_LOGO_URL = "appLogoUrl";
   @javax.annotation.Nonnull
-  private String logoUrl;
+  private URI appLogoUrl;
+
+  public static final String JSON_PROPERTY_LIGHT_LOGO_URL = "lightLogoUrl";
+  @javax.annotation.Nonnull
+  private URI lightLogoUrl;
+
+  public static final String JSON_PROPERTY_DARK_LOGO_URL = "darkLogoUrl";
+  @javax.annotation.Nonnull
+  private URI darkLogoUrl;
 
   public static final String JSON_PROPERTY_SUBTEXT = "subtext";
   @javax.annotation.Nonnull
@@ -251,27 +262,75 @@ public class Provider {
   }
 
 
-  public Provider logoUrl(@javax.annotation.Nonnull String logoUrl) {
-    this.logoUrl = logoUrl;
+  public Provider appLogoUrl(@javax.annotation.Nonnull URI appLogoUrl) {
+    this.appLogoUrl = appLogoUrl;
     return this;
   }
 
   /**
-   * The URL of the provider&#39;s logo
-   * @return logoUrl
+   * The URL of the provider&#39;s app logo. The filename extension identifies the image format.
+   * @return appLogoUrl
    */
   @javax.annotation.Nonnull
-  @JsonProperty(value = JSON_PROPERTY_LOGO_URL, required = true)
+  @JsonProperty(value = JSON_PROPERTY_APP_LOGO_URL, required = true)
   @JsonInclude(value = JsonInclude.Include.ALWAYS)
-  public String getLogoUrl() {
-    return logoUrl;
+  public URI getAppLogoUrl() {
+    return appLogoUrl;
   }
 
 
-  @JsonProperty(value = JSON_PROPERTY_LOGO_URL, required = true)
+  @JsonProperty(value = JSON_PROPERTY_APP_LOGO_URL, required = true)
   @JsonInclude(value = JsonInclude.Include.ALWAYS)
-  public void setLogoUrl(@javax.annotation.Nonnull String logoUrl) {
-    this.logoUrl = logoUrl;
+  public void setAppLogoUrl(@javax.annotation.Nonnull URI appLogoUrl) {
+    this.appLogoUrl = appLogoUrl;
+  }
+
+
+  public Provider lightLogoUrl(@javax.annotation.Nonnull URI lightLogoUrl) {
+    this.lightLogoUrl = lightLogoUrl;
+    return this;
+  }
+
+  /**
+   * The URL of the provider&#39;s logo for light surfaces. The filename extension identifies the image format.
+   * @return lightLogoUrl
+   */
+  @javax.annotation.Nonnull
+  @JsonProperty(value = JSON_PROPERTY_LIGHT_LOGO_URL, required = true)
+  @JsonInclude(value = JsonInclude.Include.ALWAYS)
+  public URI getLightLogoUrl() {
+    return lightLogoUrl;
+  }
+
+
+  @JsonProperty(value = JSON_PROPERTY_LIGHT_LOGO_URL, required = true)
+  @JsonInclude(value = JsonInclude.Include.ALWAYS)
+  public void setLightLogoUrl(@javax.annotation.Nonnull URI lightLogoUrl) {
+    this.lightLogoUrl = lightLogoUrl;
+  }
+
+
+  public Provider darkLogoUrl(@javax.annotation.Nonnull URI darkLogoUrl) {
+    this.darkLogoUrl = darkLogoUrl;
+    return this;
+  }
+
+  /**
+   * The URL of the provider&#39;s logo for dark surfaces. The filename extension identifies the image format.
+   * @return darkLogoUrl
+   */
+  @javax.annotation.Nonnull
+  @JsonProperty(value = JSON_PROPERTY_DARK_LOGO_URL, required = true)
+  @JsonInclude(value = JsonInclude.Include.ALWAYS)
+  public URI getDarkLogoUrl() {
+    return darkLogoUrl;
+  }
+
+
+  @JsonProperty(value = JSON_PROPERTY_DARK_LOGO_URL, required = true)
+  @JsonInclude(value = JsonInclude.Include.ALWAYS)
+  public void setDarkLogoUrl(@javax.annotation.Nonnull URI darkLogoUrl) {
+    this.darkLogoUrl = darkLogoUrl;
   }
 
 
@@ -826,7 +885,9 @@ public class Provider {
     return Objects.equals(this.id, provider.id) &&
         Objects.equals(this.name, provider.name) &&
         equalsNullable(this.localizedDisplayNames, provider.localizedDisplayNames) &&
-        Objects.equals(this.logoUrl, provider.logoUrl) &&
+        Objects.equals(this.appLogoUrl, provider.appLogoUrl) &&
+        Objects.equals(this.lightLogoUrl, provider.lightLogoUrl) &&
+        Objects.equals(this.darkLogoUrl, provider.darkLogoUrl) &&
         Objects.equals(this.subtext, provider.subtext) &&
         Objects.equals(this.regions, provider.regions) &&
         Objects.equals(this.countries, provider.countries) &&
@@ -853,7 +914,7 @@ public class Provider {
 
   @Override
   public int hashCode() {
-    return Objects.hash(id, name, hashCodeNullable(localizedDisplayNames), logoUrl, subtext, regions, countries, subdivisions, licensed, launchMethod, collectionMethod, resultsMayBeDelayedAfterRedirect, hasRefreshableContent, requiresInput, hasTrinsicInterface, supportsDirectProviderSessions, hashCodeNullable(supportedLanguages), hashCodeNullable(availableAttributes), hashCodeNullable(availableAttachments), hashCodeNullable(subProviders), liveHealth, testHealth);
+    return Objects.hash(id, name, hashCodeNullable(localizedDisplayNames), appLogoUrl, lightLogoUrl, darkLogoUrl, subtext, regions, countries, subdivisions, licensed, launchMethod, collectionMethod, resultsMayBeDelayedAfterRedirect, hasRefreshableContent, requiresInput, hasTrinsicInterface, supportsDirectProviderSessions, hashCodeNullable(supportedLanguages), hashCodeNullable(availableAttributes), hashCodeNullable(availableAttachments), hashCodeNullable(subProviders), liveHealth, testHealth);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -870,7 +931,9 @@ public class Provider {
     sb.append("    id: ").append(toIndentedString(id)).append("\n");
     sb.append("    name: ").append(toIndentedString(name)).append("\n");
     sb.append("    localizedDisplayNames: ").append(toIndentedString(localizedDisplayNames)).append("\n");
-    sb.append("    logoUrl: ").append(toIndentedString(logoUrl)).append("\n");
+    sb.append("    appLogoUrl: ").append(toIndentedString(appLogoUrl)).append("\n");
+    sb.append("    lightLogoUrl: ").append(toIndentedString(lightLogoUrl)).append("\n");
+    sb.append("    darkLogoUrl: ").append(toIndentedString(darkLogoUrl)).append("\n");
     sb.append("    subtext: ").append(toIndentedString(subtext)).append("\n");
     sb.append("    regions: ").append(toIndentedString(regions)).append("\n");
     sb.append("    countries: ").append(toIndentedString(countries)).append("\n");
@@ -952,9 +1015,19 @@ public class Provider {
       }
     }
 
-    // add `logoUrl` to the URL query string
-    if (getLogoUrl() != null) {
-      joiner.add(String.format(java.util.Locale.ROOT, "%slogoUrl%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getLogoUrl()))));
+    // add `appLogoUrl` to the URL query string
+    if (getAppLogoUrl() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%sappLogoUrl%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getAppLogoUrl()))));
+    }
+
+    // add `lightLogoUrl` to the URL query string
+    if (getLightLogoUrl() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%slightLogoUrl%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getLightLogoUrl()))));
+    }
+
+    // add `darkLogoUrl` to the URL query string
+    if (getDarkLogoUrl() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%sdarkLogoUrl%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getDarkLogoUrl()))));
     }
 
     // add `subtext` to the URL query string

@@ -8,6 +8,8 @@ Exposed properties for the `kenya-nid-lookup-2` Provider which do not directly m
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
+|**issuingCountry** | **String** | Country of the identity registry, as an ISO 3166-1 alpha-2 code. |  [optional] |
+|**fullName** | **String** | Full name returned by the identity registry. |  [optional] |
 |**firstName** | **String** | The first name (given name) of the ID holder as recorded in IPRS. |  [optional] |
 |**surname** | **String** | The surname (family name) of the ID holder as recorded in IPRS. |  [optional] |
 |**otherName** | **String** | The other name (middle name) of the ID holder as recorded in IPRS. |  [optional] |

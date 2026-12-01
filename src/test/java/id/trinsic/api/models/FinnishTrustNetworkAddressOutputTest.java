@@ -65,4 +65,12 @@ class FinnishTrustNetworkAddressOutputTest {
         // TODO: test streetAddress
     }
 
+    /**
+     * Test the property 'country'
+     */
+    @Test
+    void countryTest() {
+        // TODO: test country
+    }
+
 }

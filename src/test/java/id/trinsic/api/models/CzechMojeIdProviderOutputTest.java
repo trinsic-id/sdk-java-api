@@ -44,6 +44,14 @@ class CzechMojeIdProviderOutputTest {
     }
 
     /**
+     * Test the property 'mailingAddress'
+     */
+    @Test
+    void mailingAddressTest() {
+        // TODO: test mailingAddress
+    }
+
+    /**
      * Test the property 'subjectIdentifier'
      */
     @Test

@@ -29,7 +29,6 @@ import id.trinsic.api.models.AppleWalletProviderOutput;
 import id.trinsic.api.models.AudkenniProviderOutput;
 import id.trinsic.api.models.AustriaHandySignaturProviderOutput;
 import id.trinsic.api.models.AustriaValeraEudiSandboxProviderOutput;
-import id.trinsic.api.models.BelgiumIdCardProviderOutput;
 import id.trinsic.api.models.BoliviaCiProviderOutput;
 import id.trinsic.api.models.BrazilCnhProviderOutput;
 import id.trinsic.api.models.BrazilCpfProviderOutput;
@@ -40,25 +39,23 @@ import id.trinsic.api.models.ConnectIdProviderOutput;
 import id.trinsic.api.models.CoteDIvoireNidLookup2ProviderOutput;
 import id.trinsic.api.models.CzechBankIdProviderOutput;
 import id.trinsic.api.models.CzechMojeIdProviderOutput;
-import id.trinsic.api.models.CzechiaMojeIdProviderOutput;
 import id.trinsic.api.models.DenmarkAltIdProviderOutput;
+import id.trinsic.api.models.DigidentityProviderOutput;
 import id.trinsic.api.models.DigilockerAadhaarProviderOutput;
 import id.trinsic.api.models.DiiaProviderOutput;
 import id.trinsic.api.models.ElSalvadorDuiProviderOutput;
-import id.trinsic.api.models.EstoniaIdCardProviderOutput;
 import id.trinsic.api.models.EudiReferenceWalletProviderOutput;
 import id.trinsic.api.models.EvrotrustProviderOutput;
 import id.trinsic.api.models.FaydaProviderOutput;
-import id.trinsic.api.models.FinlandIdCardProviderOutput;
 import id.trinsic.api.models.FinnishTrustNetworkProviderOutput;
 import id.trinsic.api.models.FranceIdentiteProviderOutput;
-import id.trinsic.api.models.FrejaIndirectProviderOutput;
 import id.trinsic.api.models.FrejaProviderOutput;
 import id.trinsic.api.models.FrenchNumeriqueProviderOutput;
 import id.trinsic.api.models.GermanyEudiSandboxProviderOutput;
 import id.trinsic.api.models.GoogleWalletProviderOutput;
 import id.trinsic.api.models.GuatemalaCuiProviderOutput;
 import id.trinsic.api.models.IdemiaMobileIdProviderOutput;
+import id.trinsic.api.models.IndiaDigilockerAadhaarFetchProviderOutput;
 import id.trinsic.api.models.IndiaDigilockerAadhaarMatchProviderOutput;
 import id.trinsic.api.models.IndiaPanLookupProviderOutput;
 import id.trinsic.api.models.IndonesiaDukcapilMatchProviderOutput;
@@ -69,13 +66,9 @@ import id.trinsic.api.models.ItsmeProviderOutput;
 import id.trinsic.api.models.JapanMyNumberProviderOutput;
 import id.trinsic.api.models.KenyaNidLookup2ProviderOutput;
 import id.trinsic.api.models.KenyaNidLookup3ProviderOutput;
-import id.trinsic.api.models.KenyaNidMatch2ProviderOutput;
 import id.trinsic.api.models.KoreaTelcoMatchProviderOutput;
 import id.trinsic.api.models.LaWalletProviderOutput;
 import id.trinsic.api.models.LatviaEparakstsMobileProviderOutput;
-import id.trinsic.api.models.LatviaEparakstsProviderOutput;
-import id.trinsic.api.models.LithuaniaIdCardProviderOutput;
-import id.trinsic.api.models.LloydsSmartIdProviderOutput;
 import id.trinsic.api.models.MexicoCurpProviderOutput;
 import id.trinsic.api.models.MitIdProviderOutput;
 import id.trinsic.api.models.MobileIdProviderOutput;
@@ -84,7 +77,6 @@ import id.trinsic.api.models.NetherlandsEudiSandboxProviderOutput;
 import id.trinsic.api.models.NetherlandsIdinProviderOutput;
 import id.trinsic.api.models.NigeriaNinLookup2ProviderOutput;
 import id.trinsic.api.models.NigeriaNinLookup3ProviderOutput;
-import id.trinsic.api.models.NigeriaNinMatch2ProviderOutput;
 import id.trinsic.api.models.NorwegianBankIdProviderOutput;
 import id.trinsic.api.models.OneIdProviderOutput;
 import id.trinsic.api.models.PanamaCedulaProviderOutput;
@@ -95,25 +87,20 @@ import id.trinsic.api.models.PhilippinesPhysicalNidProviderOutput;
 import id.trinsic.api.models.PolandEdoAppProviderOutput;
 import id.trinsic.api.models.PolandMobywatelMatchProviderOutput;
 import id.trinsic.api.models.PolandMojeIdProviderOutput;
-import id.trinsic.api.models.PortugalIdCardProviderOutput;
 import id.trinsic.api.models.PostOfficeEasyIdProviderOutput;
 import id.trinsic.api.models.RevolutProviderOutput;
 import id.trinsic.api.models.SamsungWalletProviderOutput;
 import id.trinsic.api.models.SanadProviderOutput;
 import id.trinsic.api.models.SaudiArabiaNafathProviderOutput;
-import id.trinsic.api.models.SerbiaIdCardProviderOutput;
-import id.trinsic.api.models.SignzyIndiaAadhaarFetchProviderOutput;
 import id.trinsic.api.models.SingpassLoginProviderOutput;
 import id.trinsic.api.models.SingpassMyInfoProviderOutput;
 import id.trinsic.api.models.SmartIdProviderOutput;
 import id.trinsic.api.models.SouthAfricaNidLookup2ProviderOutput;
-import id.trinsic.api.models.SouthAfricaNidMatch2ProviderOutput;
 import id.trinsic.api.models.SpidProviderOutput;
 import id.trinsic.api.models.SwedenBankIdProviderOutput;
 import id.trinsic.api.models.UAEPassProviderOutput;
 import id.trinsic.api.models.UgandaNidMatch2ProviderOutput;
 import id.trinsic.api.models.UnitedKingdomEvisaProviderOutput;
-import id.trinsic.api.models.YotiDeeplinkProviderOutput;
 import id.trinsic.api.models.YotiProviderOutput;
 import id.trinsic.api.models.ZimbabweNidLookup2ProviderOutput;
 import java.util.Arrays;
@@ -130,19 +117,10 @@ import id.trinsic.ApiClient;
  */
 @JsonPropertyOrder({
   ProviderOutput.JSON_PROPERTY_A_AT_HANDY_SIGNATUR_LOGIN,
-  ProviderOutput.JSON_PROPERTY_A_BE_ID_LOGIN,
   ProviderOutput.JSON_PROPERTY_A_EDOAPP_EID_LOGIN,
-  ProviderOutput.JSON_PROPERTY_A_EE_WEB_EID_LOGIN,
-  ProviderOutput.JSON_PROPERTY_A_FI_ID_LOGIN,
-  ProviderOutput.JSON_PROPERTY_A_FREJA_EID_LOGIN,
   ProviderOutput.JSON_PROPERTY_A_ITSME_LOGIN,
-  ProviderOutput.JSON_PROPERTY_A_LT_ID_LOGIN,
-  ProviderOutput.JSON_PROPERTY_A_LV_EPARAKSTS_ID_LOGIN,
   ProviderOutput.JSON_PROPERTY_A_LV_EPARAKSTS_MOBILE_LOGIN,
-  ProviderOutput.JSON_PROPERTY_A_MOJEID,
   ProviderOutput.JSON_PROPERTY_A_PL_MOJEID_LOGIN,
-  ProviderOutput.JSON_PROPERTY_A_PT_ID_LOGIN,
-  ProviderOutput.JSON_PROPERTY_A_RS_ID_LOGIN,
   ProviderOutput.JSON_PROPERTY_APPLE_WALLET,
   ProviderOutput.JSON_PROPERTY_AUDKENNI,
   ProviderOutput.JSON_PROPERTY_AUSTRALIA_CONNECT_ID,
@@ -155,6 +133,7 @@ import id.trinsic.ApiClient;
   ProviderOutput.JSON_PROPERTY_COLOMBIA_CC_LOOKUP,
   ProviderOutput.JSON_PROPERTY_COTE_DIVOIRE_NID_LOOKUP2,
   ProviderOutput.JSON_PROPERTY_DENMARK_ALTID,
+  ProviderOutput.JSON_PROPERTY_DIGIDENTITY,
   ProviderOutput.JSON_PROPERTY_EL_SALVADOR_DUI_LOOKUP,
   ProviderOutput.JSON_PROPERTY_CZECH_BANK_ID,
   ProviderOutput.JSON_PROPERTY_CZECH_REPUBLIC_MOJEID,
@@ -183,16 +162,13 @@ import id.trinsic.ApiClient;
   ProviderOutput.JSON_PROPERTY_JORDAN_SANAD,
   ProviderOutput.JSON_PROPERTY_KENYA_NID_LOOKUP2,
   ProviderOutput.JSON_PROPERTY_KENYA_NID_LOOKUP3,
-  ProviderOutput.JSON_PROPERTY_KENYA_NID_MATCH2,
   ProviderOutput.JSON_PROPERTY_KOREA_TELCO_MATCH,
-  ProviderOutput.JSON_PROPERTY_LLOYDS_SMART_ID,
   ProviderOutput.JSON_PROPERTY_MEXICO_CURP_LOOKUP,
   ProviderOutput.JSON_PROPERTY_MOBILE_ID,
   ProviderOutput.JSON_PROPERTY_MOLDOVA_EVO_WALLET,
   ProviderOutput.JSON_PROPERTY_NETHERLANDS_EUDI_SANDBOX,
   ProviderOutput.JSON_PROPERTY_NIGERIA_NIN_LOOKUP2,
   ProviderOutput.JSON_PROPERTY_NIGERIA_NIN_LOOKUP3,
-  ProviderOutput.JSON_PROPERTY_NIGERIA_NIN_MATCH2,
   ProviderOutput.JSON_PROPERTY_ONEID,
   ProviderOutput.JSON_PROPERTY_REVOLUT,
   ProviderOutput.JSON_PROPERTY_PERU_DNI_LOOKUP,
@@ -208,63 +184,37 @@ import id.trinsic.ApiClient;
   ProviderOutput.JSON_PROPERTY_SINGPASS_MYINFO,
   ProviderOutput.JSON_PROPERTY_SMART_ID,
   ProviderOutput.JSON_PROPERTY_SOUTH_AFRICA_NID_LOOKUP2,
-  ProviderOutput.JSON_PROPERTY_SOUTH_AFRICA_NID_MATCH2,
   ProviderOutput.JSON_PROPERTY_UAE_PASS,
   ProviderOutput.JSON_PROPERTY_UGANDA_NID_MATCH2,
   ProviderOutput.JSON_PROPERTY_UK_EVISA_LOOKUP,
   ProviderOutput.JSON_PROPERTY_SWEDEN_BANKID,
   ProviderOutput.JSON_PROPERTY_UKRAINE_DIIA,
   ProviderOutput.JSON_PROPERTY_USA_ALASKA_MOBILE_ID,
+  ProviderOutput.JSON_PROPERTY_USA_ARKANSAS_MOBILE_ID,
+  ProviderOutput.JSON_PROPERTY_USA_KENTUCKY_MOBILE_ID,
   ProviderOutput.JSON_PROPERTY_USA_LOUISIANA_WALLET,
   ProviderOutput.JSON_PROPERTY_USA_NEW_YORK_MOBILE_ID,
+  ProviderOutput.JSON_PROPERTY_USA_WEST_VIRGINIA_MOBILE_ID,
   ProviderOutput.JSON_PROPERTY_NETHERLANDS_IDIN,
   ProviderOutput.JSON_PROPERTY_YOTI,
-  ProviderOutput.JSON_PROPERTY_YOTI_DEEPLINK,
   ProviderOutput.JSON_PROPERTY_ZIMBABWE_NID_LOOKUP2
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class ProviderOutput {
   public static final String JSON_PROPERTY_A_AT_HANDY_SIGNATUR_LOGIN = "a-at-handy-signatur-login";
   private JsonNullable<AustriaHandySignaturProviderOutput> aAtHandySignaturLogin = JsonNullable.<AustriaHandySignaturProviderOutput>undefined();
 
-  public static final String JSON_PROPERTY_A_BE_ID_LOGIN = "a-be-id-login";
-  private JsonNullable<BelgiumIdCardProviderOutput> aBeIdLogin = JsonNullable.<BelgiumIdCardProviderOutput>undefined();
-
   public static final String JSON_PROPERTY_A_EDOAPP_EID_LOGIN = "a-edoapp-eid-login";
   private JsonNullable<PolandEdoAppProviderOutput> aEdoappEidLogin = JsonNullable.<PolandEdoAppProviderOutput>undefined();
-
-  public static final String JSON_PROPERTY_A_EE_WEB_EID_LOGIN = "a-ee-web-eid-login";
-  private JsonNullable<EstoniaIdCardProviderOutput> aEeWebEidLogin = JsonNullable.<EstoniaIdCardProviderOutput>undefined();
-
-  public static final String JSON_PROPERTY_A_FI_ID_LOGIN = "a-fi-id-login";
-  private JsonNullable<FinlandIdCardProviderOutput> aFiIdLogin = JsonNullable.<FinlandIdCardProviderOutput>undefined();
-
-  public static final String JSON_PROPERTY_A_FREJA_EID_LOGIN = "a-freja-eid-login";
-  private JsonNullable<FrejaIndirectProviderOutput> aFrejaEidLogin = JsonNullable.<FrejaIndirectProviderOutput>undefined();
 
   public static final String JSON_PROPERTY_A_ITSME_LOGIN = "a-itsme-login";
   private JsonNullable<ItsmeLoginProviderOutput> aItsmeLogin = JsonNullable.<ItsmeLoginProviderOutput>undefined();
 
-  public static final String JSON_PROPERTY_A_LT_ID_LOGIN = "a-lt-id-login";
-  private JsonNullable<LithuaniaIdCardProviderOutput> aLtIdLogin = JsonNullable.<LithuaniaIdCardProviderOutput>undefined();
-
-  public static final String JSON_PROPERTY_A_LV_EPARAKSTS_ID_LOGIN = "a-lv-eparaksts-id-login";
-  private JsonNullable<LatviaEparakstsProviderOutput> aLvEparakstsIdLogin = JsonNullable.<LatviaEparakstsProviderOutput>undefined();
-
   public static final String JSON_PROPERTY_A_LV_EPARAKSTS_MOBILE_LOGIN = "a-lv-eparaksts-mobile-login";
   private JsonNullable<LatviaEparakstsMobileProviderOutput> aLvEparakstsMobileLogin = JsonNullable.<LatviaEparakstsMobileProviderOutput>undefined();
 
-  public static final String JSON_PROPERTY_A_MOJEID = "a-mojeid";
-  private JsonNullable<CzechiaMojeIdProviderOutput> aMojeid = JsonNullable.<CzechiaMojeIdProviderOutput>undefined();
-
   public static final String JSON_PROPERTY_A_PL_MOJEID_LOGIN = "a-pl-mojeid-login";
   private JsonNullable<PolandMojeIdProviderOutput> aPlMojeidLogin = JsonNullable.<PolandMojeIdProviderOutput>undefined();
-
-  public static final String JSON_PROPERTY_A_PT_ID_LOGIN = "a-pt-id-login";
-  private JsonNullable<PortugalIdCardProviderOutput> aPtIdLogin = JsonNullable.<PortugalIdCardProviderOutput>undefined();
-
-  public static final String JSON_PROPERTY_A_RS_ID_LOGIN = "a-rs-id-login";
-  private JsonNullable<SerbiaIdCardProviderOutput> aRsIdLogin = JsonNullable.<SerbiaIdCardProviderOutput>undefined();
 
   public static final String JSON_PROPERTY_APPLE_WALLET = "apple-wallet";
   private JsonNullable<AppleWalletProviderOutput> appleWallet = JsonNullable.<AppleWalletProviderOutput>undefined();
@@ -301,6 +251,9 @@ public class ProviderOutput {
 
   public static final String JSON_PROPERTY_DENMARK_ALTID = "denmark-altid";
   private JsonNullable<DenmarkAltIdProviderOutput> denmarkAltid = JsonNullable.<DenmarkAltIdProviderOutput>undefined();
+
+  public static final String JSON_PROPERTY_DIGIDENTITY = "digidentity";
+  private JsonNullable<DigidentityProviderOutput> digidentity = JsonNullable.<DigidentityProviderOutput>undefined();
 
   public static final String JSON_PROPERTY_EL_SALVADOR_DUI_LOOKUP = "el-salvador-dui-lookup";
   private JsonNullable<ElSalvadorDuiProviderOutput> elSalvadorDuiLookup = JsonNullable.<ElSalvadorDuiProviderOutput>undefined();
@@ -351,7 +304,7 @@ public class ProviderOutput {
   private JsonNullable<DigilockerAadhaarProviderOutput> indiaDigilockerAadhaar = JsonNullable.<DigilockerAadhaarProviderOutput>undefined();
 
   public static final String JSON_PROPERTY_INDIA_DIGILOCKER_AADHAAR_FETCH = "india-digilocker-aadhaar-fetch";
-  private JsonNullable<SignzyIndiaAadhaarFetchProviderOutput> indiaDigilockerAadhaarFetch = JsonNullable.<SignzyIndiaAadhaarFetchProviderOutput>undefined();
+  private JsonNullable<IndiaDigilockerAadhaarFetchProviderOutput> indiaDigilockerAadhaarFetch = JsonNullable.<IndiaDigilockerAadhaarFetchProviderOutput>undefined();
 
   public static final String JSON_PROPERTY_INDIA_DIGILOCKER_AADHAAR_MATCH = "india-digilocker-aadhaar-match";
   private JsonNullable<IndiaDigilockerAadhaarMatchProviderOutput> indiaDigilockerAadhaarMatch = JsonNullable.<IndiaDigilockerAadhaarMatchProviderOutput>undefined();
@@ -386,14 +339,8 @@ public class ProviderOutput {
   public static final String JSON_PROPERTY_KENYA_NID_LOOKUP3 = "kenya-nid-lookup-3";
   private JsonNullable<KenyaNidLookup3ProviderOutput> kenyaNidLookup3 = JsonNullable.<KenyaNidLookup3ProviderOutput>undefined();
 
-  public static final String JSON_PROPERTY_KENYA_NID_MATCH2 = "kenya-nid-match-2";
-  private JsonNullable<KenyaNidMatch2ProviderOutput> kenyaNidMatch2 = JsonNullable.<KenyaNidMatch2ProviderOutput>undefined();
-
   public static final String JSON_PROPERTY_KOREA_TELCO_MATCH = "korea-telco-match";
   private JsonNullable<KoreaTelcoMatchProviderOutput> koreaTelcoMatch = JsonNullable.<KoreaTelcoMatchProviderOutput>undefined();
-
-  public static final String JSON_PROPERTY_LLOYDS_SMART_ID = "lloyds-smart-id";
-  private JsonNullable<LloydsSmartIdProviderOutput> lloydsSmartId = JsonNullable.<LloydsSmartIdProviderOutput>undefined();
 
   public static final String JSON_PROPERTY_MEXICO_CURP_LOOKUP = "mexico-curp-lookup";
   private JsonNullable<MexicoCurpProviderOutput> mexicoCurpLookup = JsonNullable.<MexicoCurpProviderOutput>undefined();
@@ -412,9 +359,6 @@ public class ProviderOutput {
 
   public static final String JSON_PROPERTY_NIGERIA_NIN_LOOKUP3 = "nigeria-nin-lookup-3";
   private JsonNullable<NigeriaNinLookup3ProviderOutput> nigeriaNinLookup3 = JsonNullable.<NigeriaNinLookup3ProviderOutput>undefined();
-
-  public static final String JSON_PROPERTY_NIGERIA_NIN_MATCH2 = "nigeria-nin-match-2";
-  private JsonNullable<NigeriaNinMatch2ProviderOutput> nigeriaNinMatch2 = JsonNullable.<NigeriaNinMatch2ProviderOutput>undefined();
 
   public static final String JSON_PROPERTY_ONEID = "oneid";
   private JsonNullable<OneIdProviderOutput> oneid = JsonNullable.<OneIdProviderOutput>undefined();
@@ -461,9 +405,6 @@ public class ProviderOutput {
   public static final String JSON_PROPERTY_SOUTH_AFRICA_NID_LOOKUP2 = "south-africa-nid-lookup-2";
   private JsonNullable<SouthAfricaNidLookup2ProviderOutput> southAfricaNidLookup2 = JsonNullable.<SouthAfricaNidLookup2ProviderOutput>undefined();
 
-  public static final String JSON_PROPERTY_SOUTH_AFRICA_NID_MATCH2 = "south-africa-nid-match-2";
-  private JsonNullable<SouthAfricaNidMatch2ProviderOutput> southAfricaNidMatch2 = JsonNullable.<SouthAfricaNidMatch2ProviderOutput>undefined();
-
   public static final String JSON_PROPERTY_UAE_PASS = "uae-pass";
   private JsonNullable<UAEPassProviderOutput> uaePass = JsonNullable.<UAEPassProviderOutput>undefined();
 
@@ -482,20 +423,26 @@ public class ProviderOutput {
   public static final String JSON_PROPERTY_USA_ALASKA_MOBILE_ID = "usa-alaska-mobile-id";
   private JsonNullable<AlaskaMobileIdProviderOutput> usaAlaskaMobileId = JsonNullable.<AlaskaMobileIdProviderOutput>undefined();
 
+  public static final String JSON_PROPERTY_USA_ARKANSAS_MOBILE_ID = "usa-arkansas-mobile-id";
+  private JsonNullable<IdemiaMobileIdProviderOutput> usaArkansasMobileId = JsonNullable.<IdemiaMobileIdProviderOutput>undefined();
+
+  public static final String JSON_PROPERTY_USA_KENTUCKY_MOBILE_ID = "usa-kentucky-mobile-id";
+  private JsonNullable<IdemiaMobileIdProviderOutput> usaKentuckyMobileId = JsonNullable.<IdemiaMobileIdProviderOutput>undefined();
+
   public static final String JSON_PROPERTY_USA_LOUISIANA_WALLET = "usa-louisiana-wallet";
   private JsonNullable<LaWalletProviderOutput> usaLouisianaWallet = JsonNullable.<LaWalletProviderOutput>undefined();
 
   public static final String JSON_PROPERTY_USA_NEW_YORK_MOBILE_ID = "usa-new-york-mobile-id";
   private JsonNullable<IdemiaMobileIdProviderOutput> usaNewYorkMobileId = JsonNullable.<IdemiaMobileIdProviderOutput>undefined();
 
+  public static final String JSON_PROPERTY_USA_WEST_VIRGINIA_MOBILE_ID = "usa-west-virginia-mobile-id";
+  private JsonNullable<IdemiaMobileIdProviderOutput> usaWestVirginiaMobileId = JsonNullable.<IdemiaMobileIdProviderOutput>undefined();
+
   public static final String JSON_PROPERTY_NETHERLANDS_IDIN = "netherlands-idin";
   private JsonNullable<NetherlandsIdinProviderOutput> netherlandsIdin = JsonNullable.<NetherlandsIdinProviderOutput>undefined();
 
   public static final String JSON_PROPERTY_YOTI = "yoti";
   private JsonNullable<YotiProviderOutput> yoti = JsonNullable.<YotiProviderOutput>undefined();
-
-  public static final String JSON_PROPERTY_YOTI_DEEPLINK = "yoti-deeplink";
-  private JsonNullable<YotiDeeplinkProviderOutput> yotiDeeplink = JsonNullable.<YotiDeeplinkProviderOutput>undefined();
 
   public static final String JSON_PROPERTY_ZIMBABWE_NID_LOOKUP2 = "zimbabwe-nid-lookup-2";
   private JsonNullable<ZimbabweNidLookup2ProviderOutput> zimbabweNidLookup2 = JsonNullable.<ZimbabweNidLookup2ProviderOutput>undefined();
@@ -535,38 +482,6 @@ public class ProviderOutput {
   }
 
 
-  public ProviderOutput aBeIdLogin(@javax.annotation.Nullable BelgiumIdCardProviderOutput aBeIdLogin) {
-    this.aBeIdLogin = JsonNullable.<BelgiumIdCardProviderOutput>of(aBeIdLogin);
-    return this;
-  }
-
-  /**
-   * Exposed properties for the &#x60;a-be-id-login&#x60; Provider which do not directly map to the normalized IdentityData model.
-   * @return aBeIdLogin
-   */
-  @javax.annotation.Nullable
-  @JsonIgnore
-  public BelgiumIdCardProviderOutput getaBeIdLogin() {
-        return aBeIdLogin.orElse(null);
-  }
-
-  @JsonProperty(value = JSON_PROPERTY_A_BE_ID_LOGIN, required = false)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public JsonNullable<BelgiumIdCardProviderOutput> getaBeIdLogin_JsonNullable() {
-    return aBeIdLogin;
-  }
-  
-  @JsonProperty(JSON_PROPERTY_A_BE_ID_LOGIN)
-  public void setaBeIdLogin_JsonNullable(JsonNullable<BelgiumIdCardProviderOutput> aBeIdLogin) {
-    this.aBeIdLogin = aBeIdLogin;
-  }
-
-  public void setaBeIdLogin(@javax.annotation.Nullable BelgiumIdCardProviderOutput aBeIdLogin) {
-    this.aBeIdLogin = JsonNullable.<BelgiumIdCardProviderOutput>of(aBeIdLogin);
-  }
-
-
   public ProviderOutput aEdoappEidLogin(@javax.annotation.Nullable PolandEdoAppProviderOutput aEdoappEidLogin) {
     this.aEdoappEidLogin = JsonNullable.<PolandEdoAppProviderOutput>of(aEdoappEidLogin);
     return this;
@@ -596,102 +511,6 @@ public class ProviderOutput {
 
   public void setaEdoappEidLogin(@javax.annotation.Nullable PolandEdoAppProviderOutput aEdoappEidLogin) {
     this.aEdoappEidLogin = JsonNullable.<PolandEdoAppProviderOutput>of(aEdoappEidLogin);
-  }
-
-
-  public ProviderOutput aEeWebEidLogin(@javax.annotation.Nullable EstoniaIdCardProviderOutput aEeWebEidLogin) {
-    this.aEeWebEidLogin = JsonNullable.<EstoniaIdCardProviderOutput>of(aEeWebEidLogin);
-    return this;
-  }
-
-  /**
-   * Exposed properties for the &#x60;a-ee-web-eid-login&#x60; Provider which do not directly map to the normalized IdentityData model.
-   * @return aEeWebEidLogin
-   */
-  @javax.annotation.Nullable
-  @JsonIgnore
-  public EstoniaIdCardProviderOutput getaEeWebEidLogin() {
-        return aEeWebEidLogin.orElse(null);
-  }
-
-  @JsonProperty(value = JSON_PROPERTY_A_EE_WEB_EID_LOGIN, required = false)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public JsonNullable<EstoniaIdCardProviderOutput> getaEeWebEidLogin_JsonNullable() {
-    return aEeWebEidLogin;
-  }
-  
-  @JsonProperty(JSON_PROPERTY_A_EE_WEB_EID_LOGIN)
-  public void setaEeWebEidLogin_JsonNullable(JsonNullable<EstoniaIdCardProviderOutput> aEeWebEidLogin) {
-    this.aEeWebEidLogin = aEeWebEidLogin;
-  }
-
-  public void setaEeWebEidLogin(@javax.annotation.Nullable EstoniaIdCardProviderOutput aEeWebEidLogin) {
-    this.aEeWebEidLogin = JsonNullable.<EstoniaIdCardProviderOutput>of(aEeWebEidLogin);
-  }
-
-
-  public ProviderOutput aFiIdLogin(@javax.annotation.Nullable FinlandIdCardProviderOutput aFiIdLogin) {
-    this.aFiIdLogin = JsonNullable.<FinlandIdCardProviderOutput>of(aFiIdLogin);
-    return this;
-  }
-
-  /**
-   * Exposed properties for the &#x60;a-fi-id-login&#x60; Provider which do not directly map to the normalized IdentityData model.
-   * @return aFiIdLogin
-   */
-  @javax.annotation.Nullable
-  @JsonIgnore
-  public FinlandIdCardProviderOutput getaFiIdLogin() {
-        return aFiIdLogin.orElse(null);
-  }
-
-  @JsonProperty(value = JSON_PROPERTY_A_FI_ID_LOGIN, required = false)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public JsonNullable<FinlandIdCardProviderOutput> getaFiIdLogin_JsonNullable() {
-    return aFiIdLogin;
-  }
-  
-  @JsonProperty(JSON_PROPERTY_A_FI_ID_LOGIN)
-  public void setaFiIdLogin_JsonNullable(JsonNullable<FinlandIdCardProviderOutput> aFiIdLogin) {
-    this.aFiIdLogin = aFiIdLogin;
-  }
-
-  public void setaFiIdLogin(@javax.annotation.Nullable FinlandIdCardProviderOutput aFiIdLogin) {
-    this.aFiIdLogin = JsonNullable.<FinlandIdCardProviderOutput>of(aFiIdLogin);
-  }
-
-
-  public ProviderOutput aFrejaEidLogin(@javax.annotation.Nullable FrejaIndirectProviderOutput aFrejaEidLogin) {
-    this.aFrejaEidLogin = JsonNullable.<FrejaIndirectProviderOutput>of(aFrejaEidLogin);
-    return this;
-  }
-
-  /**
-   * Exposed properties for the &#x60;a-freja-eid-login&#x60; Provider which do not directly map to the normalized IdentityData model.
-   * @return aFrejaEidLogin
-   */
-  @javax.annotation.Nullable
-  @JsonIgnore
-  public FrejaIndirectProviderOutput getaFrejaEidLogin() {
-        return aFrejaEidLogin.orElse(null);
-  }
-
-  @JsonProperty(value = JSON_PROPERTY_A_FREJA_EID_LOGIN, required = false)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public JsonNullable<FrejaIndirectProviderOutput> getaFrejaEidLogin_JsonNullable() {
-    return aFrejaEidLogin;
-  }
-  
-  @JsonProperty(JSON_PROPERTY_A_FREJA_EID_LOGIN)
-  public void setaFrejaEidLogin_JsonNullable(JsonNullable<FrejaIndirectProviderOutput> aFrejaEidLogin) {
-    this.aFrejaEidLogin = aFrejaEidLogin;
-  }
-
-  public void setaFrejaEidLogin(@javax.annotation.Nullable FrejaIndirectProviderOutput aFrejaEidLogin) {
-    this.aFrejaEidLogin = JsonNullable.<FrejaIndirectProviderOutput>of(aFrejaEidLogin);
   }
 
 
@@ -727,70 +546,6 @@ public class ProviderOutput {
   }
 
 
-  public ProviderOutput aLtIdLogin(@javax.annotation.Nullable LithuaniaIdCardProviderOutput aLtIdLogin) {
-    this.aLtIdLogin = JsonNullable.<LithuaniaIdCardProviderOutput>of(aLtIdLogin);
-    return this;
-  }
-
-  /**
-   * Exposed properties for the &#x60;a-lt-id-login&#x60; Provider which do not directly map to the normalized IdentityData model.
-   * @return aLtIdLogin
-   */
-  @javax.annotation.Nullable
-  @JsonIgnore
-  public LithuaniaIdCardProviderOutput getaLtIdLogin() {
-        return aLtIdLogin.orElse(null);
-  }
-
-  @JsonProperty(value = JSON_PROPERTY_A_LT_ID_LOGIN, required = false)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public JsonNullable<LithuaniaIdCardProviderOutput> getaLtIdLogin_JsonNullable() {
-    return aLtIdLogin;
-  }
-  
-  @JsonProperty(JSON_PROPERTY_A_LT_ID_LOGIN)
-  public void setaLtIdLogin_JsonNullable(JsonNullable<LithuaniaIdCardProviderOutput> aLtIdLogin) {
-    this.aLtIdLogin = aLtIdLogin;
-  }
-
-  public void setaLtIdLogin(@javax.annotation.Nullable LithuaniaIdCardProviderOutput aLtIdLogin) {
-    this.aLtIdLogin = JsonNullable.<LithuaniaIdCardProviderOutput>of(aLtIdLogin);
-  }
-
-
-  public ProviderOutput aLvEparakstsIdLogin(@javax.annotation.Nullable LatviaEparakstsProviderOutput aLvEparakstsIdLogin) {
-    this.aLvEparakstsIdLogin = JsonNullable.<LatviaEparakstsProviderOutput>of(aLvEparakstsIdLogin);
-    return this;
-  }
-
-  /**
-   * Exposed properties for the &#x60;a-lv-eparaksts-id-login&#x60; Provider which do not directly map to the normalized IdentityData model.
-   * @return aLvEparakstsIdLogin
-   */
-  @javax.annotation.Nullable
-  @JsonIgnore
-  public LatviaEparakstsProviderOutput getaLvEparakstsIdLogin() {
-        return aLvEparakstsIdLogin.orElse(null);
-  }
-
-  @JsonProperty(value = JSON_PROPERTY_A_LV_EPARAKSTS_ID_LOGIN, required = false)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public JsonNullable<LatviaEparakstsProviderOutput> getaLvEparakstsIdLogin_JsonNullable() {
-    return aLvEparakstsIdLogin;
-  }
-  
-  @JsonProperty(JSON_PROPERTY_A_LV_EPARAKSTS_ID_LOGIN)
-  public void setaLvEparakstsIdLogin_JsonNullable(JsonNullable<LatviaEparakstsProviderOutput> aLvEparakstsIdLogin) {
-    this.aLvEparakstsIdLogin = aLvEparakstsIdLogin;
-  }
-
-  public void setaLvEparakstsIdLogin(@javax.annotation.Nullable LatviaEparakstsProviderOutput aLvEparakstsIdLogin) {
-    this.aLvEparakstsIdLogin = JsonNullable.<LatviaEparakstsProviderOutput>of(aLvEparakstsIdLogin);
-  }
-
-
   public ProviderOutput aLvEparakstsMobileLogin(@javax.annotation.Nullable LatviaEparakstsMobileProviderOutput aLvEparakstsMobileLogin) {
     this.aLvEparakstsMobileLogin = JsonNullable.<LatviaEparakstsMobileProviderOutput>of(aLvEparakstsMobileLogin);
     return this;
@@ -823,38 +578,6 @@ public class ProviderOutput {
   }
 
 
-  public ProviderOutput aMojeid(@javax.annotation.Nullable CzechiaMojeIdProviderOutput aMojeid) {
-    this.aMojeid = JsonNullable.<CzechiaMojeIdProviderOutput>of(aMojeid);
-    return this;
-  }
-
-  /**
-   * Exposed properties for the &#x60;a-mojeid&#x60; Provider which do not directly map to the normalized IdentityData model.
-   * @return aMojeid
-   */
-  @javax.annotation.Nullable
-  @JsonIgnore
-  public CzechiaMojeIdProviderOutput getaMojeid() {
-        return aMojeid.orElse(null);
-  }
-
-  @JsonProperty(value = JSON_PROPERTY_A_MOJEID, required = false)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public JsonNullable<CzechiaMojeIdProviderOutput> getaMojeid_JsonNullable() {
-    return aMojeid;
-  }
-  
-  @JsonProperty(JSON_PROPERTY_A_MOJEID)
-  public void setaMojeid_JsonNullable(JsonNullable<CzechiaMojeIdProviderOutput> aMojeid) {
-    this.aMojeid = aMojeid;
-  }
-
-  public void setaMojeid(@javax.annotation.Nullable CzechiaMojeIdProviderOutput aMojeid) {
-    this.aMojeid = JsonNullable.<CzechiaMojeIdProviderOutput>of(aMojeid);
-  }
-
-
   public ProviderOutput aPlMojeidLogin(@javax.annotation.Nullable PolandMojeIdProviderOutput aPlMojeidLogin) {
     this.aPlMojeidLogin = JsonNullable.<PolandMojeIdProviderOutput>of(aPlMojeidLogin);
     return this;
@@ -884,70 +607,6 @@ public class ProviderOutput {
 
   public void setaPlMojeidLogin(@javax.annotation.Nullable PolandMojeIdProviderOutput aPlMojeidLogin) {
     this.aPlMojeidLogin = JsonNullable.<PolandMojeIdProviderOutput>of(aPlMojeidLogin);
-  }
-
-
-  public ProviderOutput aPtIdLogin(@javax.annotation.Nullable PortugalIdCardProviderOutput aPtIdLogin) {
-    this.aPtIdLogin = JsonNullable.<PortugalIdCardProviderOutput>of(aPtIdLogin);
-    return this;
-  }
-
-  /**
-   * Exposed properties for the &#x60;a-pt-id-login&#x60; Provider which do not directly map to the normalized IdentityData model.
-   * @return aPtIdLogin
-   */
-  @javax.annotation.Nullable
-  @JsonIgnore
-  public PortugalIdCardProviderOutput getaPtIdLogin() {
-        return aPtIdLogin.orElse(null);
-  }
-
-  @JsonProperty(value = JSON_PROPERTY_A_PT_ID_LOGIN, required = false)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public JsonNullable<PortugalIdCardProviderOutput> getaPtIdLogin_JsonNullable() {
-    return aPtIdLogin;
-  }
-  
-  @JsonProperty(JSON_PROPERTY_A_PT_ID_LOGIN)
-  public void setaPtIdLogin_JsonNullable(JsonNullable<PortugalIdCardProviderOutput> aPtIdLogin) {
-    this.aPtIdLogin = aPtIdLogin;
-  }
-
-  public void setaPtIdLogin(@javax.annotation.Nullable PortugalIdCardProviderOutput aPtIdLogin) {
-    this.aPtIdLogin = JsonNullable.<PortugalIdCardProviderOutput>of(aPtIdLogin);
-  }
-
-
-  public ProviderOutput aRsIdLogin(@javax.annotation.Nullable SerbiaIdCardProviderOutput aRsIdLogin) {
-    this.aRsIdLogin = JsonNullable.<SerbiaIdCardProviderOutput>of(aRsIdLogin);
-    return this;
-  }
-
-  /**
-   * Exposed properties for the &#x60;a-rs-id-login&#x60; Provider which do not directly map to the normalized IdentityData model.
-   * @return aRsIdLogin
-   */
-  @javax.annotation.Nullable
-  @JsonIgnore
-  public SerbiaIdCardProviderOutput getaRsIdLogin() {
-        return aRsIdLogin.orElse(null);
-  }
-
-  @JsonProperty(value = JSON_PROPERTY_A_RS_ID_LOGIN, required = false)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public JsonNullable<SerbiaIdCardProviderOutput> getaRsIdLogin_JsonNullable() {
-    return aRsIdLogin;
-  }
-  
-  @JsonProperty(JSON_PROPERTY_A_RS_ID_LOGIN)
-  public void setaRsIdLogin_JsonNullable(JsonNullable<SerbiaIdCardProviderOutput> aRsIdLogin) {
-    this.aRsIdLogin = aRsIdLogin;
-  }
-
-  public void setaRsIdLogin(@javax.annotation.Nullable SerbiaIdCardProviderOutput aRsIdLogin) {
-    this.aRsIdLogin = JsonNullable.<SerbiaIdCardProviderOutput>of(aRsIdLogin);
   }
 
 
@@ -1332,6 +991,38 @@ public class ProviderOutput {
 
   public void setDenmarkAltid(@javax.annotation.Nullable DenmarkAltIdProviderOutput denmarkAltid) {
     this.denmarkAltid = JsonNullable.<DenmarkAltIdProviderOutput>of(denmarkAltid);
+  }
+
+
+  public ProviderOutput digidentity(@javax.annotation.Nullable DigidentityProviderOutput digidentity) {
+    this.digidentity = JsonNullable.<DigidentityProviderOutput>of(digidentity);
+    return this;
+  }
+
+  /**
+   * Identity values and verification results returned for the digidentity provider.
+   * @return digidentity
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public DigidentityProviderOutput getDigidentity() {
+        return digidentity.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_DIGIDENTITY, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<DigidentityProviderOutput> getDigidentity_JsonNullable() {
+    return digidentity;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_DIGIDENTITY)
+  public void setDigidentity_JsonNullable(JsonNullable<DigidentityProviderOutput> digidentity) {
+    this.digidentity = digidentity;
+  }
+
+  public void setDigidentity(@javax.annotation.Nullable DigidentityProviderOutput digidentity) {
+    this.digidentity = JsonNullable.<DigidentityProviderOutput>of(digidentity);
   }
 
 
@@ -1847,8 +1538,8 @@ public class ProviderOutput {
   }
 
 
-  public ProviderOutput indiaDigilockerAadhaarFetch(@javax.annotation.Nullable SignzyIndiaAadhaarFetchProviderOutput indiaDigilockerAadhaarFetch) {
-    this.indiaDigilockerAadhaarFetch = JsonNullable.<SignzyIndiaAadhaarFetchProviderOutput>of(indiaDigilockerAadhaarFetch);
+  public ProviderOutput indiaDigilockerAadhaarFetch(@javax.annotation.Nullable IndiaDigilockerAadhaarFetchProviderOutput indiaDigilockerAadhaarFetch) {
+    this.indiaDigilockerAadhaarFetch = JsonNullable.<IndiaDigilockerAadhaarFetchProviderOutput>of(indiaDigilockerAadhaarFetch);
     return this;
   }
 
@@ -1858,24 +1549,24 @@ public class ProviderOutput {
    */
   @javax.annotation.Nullable
   @JsonIgnore
-  public SignzyIndiaAadhaarFetchProviderOutput getIndiaDigilockerAadhaarFetch() {
+  public IndiaDigilockerAadhaarFetchProviderOutput getIndiaDigilockerAadhaarFetch() {
         return indiaDigilockerAadhaarFetch.orElse(null);
   }
 
   @JsonProperty(value = JSON_PROPERTY_INDIA_DIGILOCKER_AADHAAR_FETCH, required = false)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
 
-  public JsonNullable<SignzyIndiaAadhaarFetchProviderOutput> getIndiaDigilockerAadhaarFetch_JsonNullable() {
+  public JsonNullable<IndiaDigilockerAadhaarFetchProviderOutput> getIndiaDigilockerAadhaarFetch_JsonNullable() {
     return indiaDigilockerAadhaarFetch;
   }
   
   @JsonProperty(JSON_PROPERTY_INDIA_DIGILOCKER_AADHAAR_FETCH)
-  public void setIndiaDigilockerAadhaarFetch_JsonNullable(JsonNullable<SignzyIndiaAadhaarFetchProviderOutput> indiaDigilockerAadhaarFetch) {
+  public void setIndiaDigilockerAadhaarFetch_JsonNullable(JsonNullable<IndiaDigilockerAadhaarFetchProviderOutput> indiaDigilockerAadhaarFetch) {
     this.indiaDigilockerAadhaarFetch = indiaDigilockerAadhaarFetch;
   }
 
-  public void setIndiaDigilockerAadhaarFetch(@javax.annotation.Nullable SignzyIndiaAadhaarFetchProviderOutput indiaDigilockerAadhaarFetch) {
-    this.indiaDigilockerAadhaarFetch = JsonNullable.<SignzyIndiaAadhaarFetchProviderOutput>of(indiaDigilockerAadhaarFetch);
+  public void setIndiaDigilockerAadhaarFetch(@javax.annotation.Nullable IndiaDigilockerAadhaarFetchProviderOutput indiaDigilockerAadhaarFetch) {
+    this.indiaDigilockerAadhaarFetch = JsonNullable.<IndiaDigilockerAadhaarFetchProviderOutput>of(indiaDigilockerAadhaarFetch);
   }
 
 
@@ -2231,38 +1922,6 @@ public class ProviderOutput {
   }
 
 
-  public ProviderOutput kenyaNidMatch2(@javax.annotation.Nullable KenyaNidMatch2ProviderOutput kenyaNidMatch2) {
-    this.kenyaNidMatch2 = JsonNullable.<KenyaNidMatch2ProviderOutput>of(kenyaNidMatch2);
-    return this;
-  }
-
-  /**
-   * Exposed properties for the &#x60;kenya-nid-match-2&#x60; Provider which do not directly map to the normalized IdentityData model.
-   * @return kenyaNidMatch2
-   */
-  @javax.annotation.Nullable
-  @JsonIgnore
-  public KenyaNidMatch2ProviderOutput getKenyaNidMatch2() {
-        return kenyaNidMatch2.orElse(null);
-  }
-
-  @JsonProperty(value = JSON_PROPERTY_KENYA_NID_MATCH2, required = false)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public JsonNullable<KenyaNidMatch2ProviderOutput> getKenyaNidMatch2_JsonNullable() {
-    return kenyaNidMatch2;
-  }
-  
-  @JsonProperty(JSON_PROPERTY_KENYA_NID_MATCH2)
-  public void setKenyaNidMatch2_JsonNullable(JsonNullable<KenyaNidMatch2ProviderOutput> kenyaNidMatch2) {
-    this.kenyaNidMatch2 = kenyaNidMatch2;
-  }
-
-  public void setKenyaNidMatch2(@javax.annotation.Nullable KenyaNidMatch2ProviderOutput kenyaNidMatch2) {
-    this.kenyaNidMatch2 = JsonNullable.<KenyaNidMatch2ProviderOutput>of(kenyaNidMatch2);
-  }
-
-
   public ProviderOutput koreaTelcoMatch(@javax.annotation.Nullable KoreaTelcoMatchProviderOutput koreaTelcoMatch) {
     this.koreaTelcoMatch = JsonNullable.<KoreaTelcoMatchProviderOutput>of(koreaTelcoMatch);
     return this;
@@ -2292,38 +1951,6 @@ public class ProviderOutput {
 
   public void setKoreaTelcoMatch(@javax.annotation.Nullable KoreaTelcoMatchProviderOutput koreaTelcoMatch) {
     this.koreaTelcoMatch = JsonNullable.<KoreaTelcoMatchProviderOutput>of(koreaTelcoMatch);
-  }
-
-
-  public ProviderOutput lloydsSmartId(@javax.annotation.Nullable LloydsSmartIdProviderOutput lloydsSmartId) {
-    this.lloydsSmartId = JsonNullable.<LloydsSmartIdProviderOutput>of(lloydsSmartId);
-    return this;
-  }
-
-  /**
-   * Exposed properties for the &#x60;lloyds-smart-id&#x60; Provider which do not directly map to the normalized IdentityData model.
-   * @return lloydsSmartId
-   */
-  @javax.annotation.Nullable
-  @JsonIgnore
-  public LloydsSmartIdProviderOutput getLloydsSmartId() {
-        return lloydsSmartId.orElse(null);
-  }
-
-  @JsonProperty(value = JSON_PROPERTY_LLOYDS_SMART_ID, required = false)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public JsonNullable<LloydsSmartIdProviderOutput> getLloydsSmartId_JsonNullable() {
-    return lloydsSmartId;
-  }
-  
-  @JsonProperty(JSON_PROPERTY_LLOYDS_SMART_ID)
-  public void setLloydsSmartId_JsonNullable(JsonNullable<LloydsSmartIdProviderOutput> lloydsSmartId) {
-    this.lloydsSmartId = lloydsSmartId;
-  }
-
-  public void setLloydsSmartId(@javax.annotation.Nullable LloydsSmartIdProviderOutput lloydsSmartId) {
-    this.lloydsSmartId = JsonNullable.<LloydsSmartIdProviderOutput>of(lloydsSmartId);
   }
 
 
@@ -2516,38 +2143,6 @@ public class ProviderOutput {
 
   public void setNigeriaNinLookup3(@javax.annotation.Nullable NigeriaNinLookup3ProviderOutput nigeriaNinLookup3) {
     this.nigeriaNinLookup3 = JsonNullable.<NigeriaNinLookup3ProviderOutput>of(nigeriaNinLookup3);
-  }
-
-
-  public ProviderOutput nigeriaNinMatch2(@javax.annotation.Nullable NigeriaNinMatch2ProviderOutput nigeriaNinMatch2) {
-    this.nigeriaNinMatch2 = JsonNullable.<NigeriaNinMatch2ProviderOutput>of(nigeriaNinMatch2);
-    return this;
-  }
-
-  /**
-   * Exposed properties for the &#x60;nigeria-nin-match-2&#x60; Provider which do not directly map to the normalized IdentityData model.
-   * @return nigeriaNinMatch2
-   */
-  @javax.annotation.Nullable
-  @JsonIgnore
-  public NigeriaNinMatch2ProviderOutput getNigeriaNinMatch2() {
-        return nigeriaNinMatch2.orElse(null);
-  }
-
-  @JsonProperty(value = JSON_PROPERTY_NIGERIA_NIN_MATCH2, required = false)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public JsonNullable<NigeriaNinMatch2ProviderOutput> getNigeriaNinMatch2_JsonNullable() {
-    return nigeriaNinMatch2;
-  }
-  
-  @JsonProperty(JSON_PROPERTY_NIGERIA_NIN_MATCH2)
-  public void setNigeriaNinMatch2_JsonNullable(JsonNullable<NigeriaNinMatch2ProviderOutput> nigeriaNinMatch2) {
-    this.nigeriaNinMatch2 = nigeriaNinMatch2;
-  }
-
-  public void setNigeriaNinMatch2(@javax.annotation.Nullable NigeriaNinMatch2ProviderOutput nigeriaNinMatch2) {
-    this.nigeriaNinMatch2 = JsonNullable.<NigeriaNinMatch2ProviderOutput>of(nigeriaNinMatch2);
   }
 
 
@@ -3031,38 +2626,6 @@ public class ProviderOutput {
   }
 
 
-  public ProviderOutput southAfricaNidMatch2(@javax.annotation.Nullable SouthAfricaNidMatch2ProviderOutput southAfricaNidMatch2) {
-    this.southAfricaNidMatch2 = JsonNullable.<SouthAfricaNidMatch2ProviderOutput>of(southAfricaNidMatch2);
-    return this;
-  }
-
-  /**
-   * Exposed properties for the &#x60;south-africa-nid-match-2&#x60; Provider which do not directly map to the normalized IdentityData model.
-   * @return southAfricaNidMatch2
-   */
-  @javax.annotation.Nullable
-  @JsonIgnore
-  public SouthAfricaNidMatch2ProviderOutput getSouthAfricaNidMatch2() {
-        return southAfricaNidMatch2.orElse(null);
-  }
-
-  @JsonProperty(value = JSON_PROPERTY_SOUTH_AFRICA_NID_MATCH2, required = false)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public JsonNullable<SouthAfricaNidMatch2ProviderOutput> getSouthAfricaNidMatch2_JsonNullable() {
-    return southAfricaNidMatch2;
-  }
-  
-  @JsonProperty(JSON_PROPERTY_SOUTH_AFRICA_NID_MATCH2)
-  public void setSouthAfricaNidMatch2_JsonNullable(JsonNullable<SouthAfricaNidMatch2ProviderOutput> southAfricaNidMatch2) {
-    this.southAfricaNidMatch2 = southAfricaNidMatch2;
-  }
-
-  public void setSouthAfricaNidMatch2(@javax.annotation.Nullable SouthAfricaNidMatch2ProviderOutput southAfricaNidMatch2) {
-    this.southAfricaNidMatch2 = JsonNullable.<SouthAfricaNidMatch2ProviderOutput>of(southAfricaNidMatch2);
-  }
-
-
   public ProviderOutput uaePass(@javax.annotation.Nullable UAEPassProviderOutput uaePass) {
     this.uaePass = JsonNullable.<UAEPassProviderOutput>of(uaePass);
     return this;
@@ -3255,6 +2818,70 @@ public class ProviderOutput {
   }
 
 
+  public ProviderOutput usaArkansasMobileId(@javax.annotation.Nullable IdemiaMobileIdProviderOutput usaArkansasMobileId) {
+    this.usaArkansasMobileId = JsonNullable.<IdemiaMobileIdProviderOutput>of(usaArkansasMobileId);
+    return this;
+  }
+
+  /**
+   * Exposed properties for the &#x60;usa-arkansas-mobile-id&#x60; Provider which do not directly map to the normalized IdentityData model.
+   * @return usaArkansasMobileId
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public IdemiaMobileIdProviderOutput getUsaArkansasMobileId() {
+        return usaArkansasMobileId.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_USA_ARKANSAS_MOBILE_ID, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<IdemiaMobileIdProviderOutput> getUsaArkansasMobileId_JsonNullable() {
+    return usaArkansasMobileId;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_USA_ARKANSAS_MOBILE_ID)
+  public void setUsaArkansasMobileId_JsonNullable(JsonNullable<IdemiaMobileIdProviderOutput> usaArkansasMobileId) {
+    this.usaArkansasMobileId = usaArkansasMobileId;
+  }
+
+  public void setUsaArkansasMobileId(@javax.annotation.Nullable IdemiaMobileIdProviderOutput usaArkansasMobileId) {
+    this.usaArkansasMobileId = JsonNullable.<IdemiaMobileIdProviderOutput>of(usaArkansasMobileId);
+  }
+
+
+  public ProviderOutput usaKentuckyMobileId(@javax.annotation.Nullable IdemiaMobileIdProviderOutput usaKentuckyMobileId) {
+    this.usaKentuckyMobileId = JsonNullable.<IdemiaMobileIdProviderOutput>of(usaKentuckyMobileId);
+    return this;
+  }
+
+  /**
+   * Exposed properties for the &#x60;usa-kentucky-mobile-id&#x60; Provider which do not directly map to the normalized IdentityData model.
+   * @return usaKentuckyMobileId
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public IdemiaMobileIdProviderOutput getUsaKentuckyMobileId() {
+        return usaKentuckyMobileId.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_USA_KENTUCKY_MOBILE_ID, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<IdemiaMobileIdProviderOutput> getUsaKentuckyMobileId_JsonNullable() {
+    return usaKentuckyMobileId;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_USA_KENTUCKY_MOBILE_ID)
+  public void setUsaKentuckyMobileId_JsonNullable(JsonNullable<IdemiaMobileIdProviderOutput> usaKentuckyMobileId) {
+    this.usaKentuckyMobileId = usaKentuckyMobileId;
+  }
+
+  public void setUsaKentuckyMobileId(@javax.annotation.Nullable IdemiaMobileIdProviderOutput usaKentuckyMobileId) {
+    this.usaKentuckyMobileId = JsonNullable.<IdemiaMobileIdProviderOutput>of(usaKentuckyMobileId);
+  }
+
+
   public ProviderOutput usaLouisianaWallet(@javax.annotation.Nullable LaWalletProviderOutput usaLouisianaWallet) {
     this.usaLouisianaWallet = JsonNullable.<LaWalletProviderOutput>of(usaLouisianaWallet);
     return this;
@@ -3316,6 +2943,38 @@ public class ProviderOutput {
 
   public void setUsaNewYorkMobileId(@javax.annotation.Nullable IdemiaMobileIdProviderOutput usaNewYorkMobileId) {
     this.usaNewYorkMobileId = JsonNullable.<IdemiaMobileIdProviderOutput>of(usaNewYorkMobileId);
+  }
+
+
+  public ProviderOutput usaWestVirginiaMobileId(@javax.annotation.Nullable IdemiaMobileIdProviderOutput usaWestVirginiaMobileId) {
+    this.usaWestVirginiaMobileId = JsonNullable.<IdemiaMobileIdProviderOutput>of(usaWestVirginiaMobileId);
+    return this;
+  }
+
+  /**
+   * Exposed properties for the &#x60;usa-west-virginia-mobile-id&#x60; Provider which do not directly map to the normalized IdentityData model.
+   * @return usaWestVirginiaMobileId
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public IdemiaMobileIdProviderOutput getUsaWestVirginiaMobileId() {
+        return usaWestVirginiaMobileId.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_USA_WEST_VIRGINIA_MOBILE_ID, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<IdemiaMobileIdProviderOutput> getUsaWestVirginiaMobileId_JsonNullable() {
+    return usaWestVirginiaMobileId;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_USA_WEST_VIRGINIA_MOBILE_ID)
+  public void setUsaWestVirginiaMobileId_JsonNullable(JsonNullable<IdemiaMobileIdProviderOutput> usaWestVirginiaMobileId) {
+    this.usaWestVirginiaMobileId = usaWestVirginiaMobileId;
+  }
+
+  public void setUsaWestVirginiaMobileId(@javax.annotation.Nullable IdemiaMobileIdProviderOutput usaWestVirginiaMobileId) {
+    this.usaWestVirginiaMobileId = JsonNullable.<IdemiaMobileIdProviderOutput>of(usaWestVirginiaMobileId);
   }
 
 
@@ -3383,38 +3042,6 @@ public class ProviderOutput {
   }
 
 
-  public ProviderOutput yotiDeeplink(@javax.annotation.Nullable YotiDeeplinkProviderOutput yotiDeeplink) {
-    this.yotiDeeplink = JsonNullable.<YotiDeeplinkProviderOutput>of(yotiDeeplink);
-    return this;
-  }
-
-  /**
-   * Exposed properties for the &#x60;yoti-deeplink&#x60; Provider which do not directly map to the normalized IdentityData model.
-   * @return yotiDeeplink
-   */
-  @javax.annotation.Nullable
-  @JsonIgnore
-  public YotiDeeplinkProviderOutput getYotiDeeplink() {
-        return yotiDeeplink.orElse(null);
-  }
-
-  @JsonProperty(value = JSON_PROPERTY_YOTI_DEEPLINK, required = false)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public JsonNullable<YotiDeeplinkProviderOutput> getYotiDeeplink_JsonNullable() {
-    return yotiDeeplink;
-  }
-  
-  @JsonProperty(JSON_PROPERTY_YOTI_DEEPLINK)
-  public void setYotiDeeplink_JsonNullable(JsonNullable<YotiDeeplinkProviderOutput> yotiDeeplink) {
-    this.yotiDeeplink = yotiDeeplink;
-  }
-
-  public void setYotiDeeplink(@javax.annotation.Nullable YotiDeeplinkProviderOutput yotiDeeplink) {
-    this.yotiDeeplink = JsonNullable.<YotiDeeplinkProviderOutput>of(yotiDeeplink);
-  }
-
-
   public ProviderOutput zimbabweNidLookup2(@javax.annotation.Nullable ZimbabweNidLookup2ProviderOutput zimbabweNidLookup2) {
     this.zimbabweNidLookup2 = JsonNullable.<ZimbabweNidLookup2ProviderOutput>of(zimbabweNidLookup2);
     return this;
@@ -3460,19 +3087,10 @@ public class ProviderOutput {
     }
     ProviderOutput providerOutput = (ProviderOutput) o;
     return equalsNullable(this.aAtHandySignaturLogin, providerOutput.aAtHandySignaturLogin) &&
-        equalsNullable(this.aBeIdLogin, providerOutput.aBeIdLogin) &&
         equalsNullable(this.aEdoappEidLogin, providerOutput.aEdoappEidLogin) &&
-        equalsNullable(this.aEeWebEidLogin, providerOutput.aEeWebEidLogin) &&
-        equalsNullable(this.aFiIdLogin, providerOutput.aFiIdLogin) &&
-        equalsNullable(this.aFrejaEidLogin, providerOutput.aFrejaEidLogin) &&
         equalsNullable(this.aItsmeLogin, providerOutput.aItsmeLogin) &&
-        equalsNullable(this.aLtIdLogin, providerOutput.aLtIdLogin) &&
-        equalsNullable(this.aLvEparakstsIdLogin, providerOutput.aLvEparakstsIdLogin) &&
         equalsNullable(this.aLvEparakstsMobileLogin, providerOutput.aLvEparakstsMobileLogin) &&
-        equalsNullable(this.aMojeid, providerOutput.aMojeid) &&
         equalsNullable(this.aPlMojeidLogin, providerOutput.aPlMojeidLogin) &&
-        equalsNullable(this.aPtIdLogin, providerOutput.aPtIdLogin) &&
-        equalsNullable(this.aRsIdLogin, providerOutput.aRsIdLogin) &&
         equalsNullable(this.appleWallet, providerOutput.appleWallet) &&
         equalsNullable(this.audkenni, providerOutput.audkenni) &&
         equalsNullable(this.australiaConnectId, providerOutput.australiaConnectId) &&
@@ -3485,6 +3103,7 @@ public class ProviderOutput {
         equalsNullable(this.colombiaCcLookup, providerOutput.colombiaCcLookup) &&
         equalsNullable(this.coteDivoireNidLookup2, providerOutput.coteDivoireNidLookup2) &&
         equalsNullable(this.denmarkAltid, providerOutput.denmarkAltid) &&
+        equalsNullable(this.digidentity, providerOutput.digidentity) &&
         equalsNullable(this.elSalvadorDuiLookup, providerOutput.elSalvadorDuiLookup) &&
         equalsNullable(this.czechBankId, providerOutput.czechBankId) &&
         equalsNullable(this.czechRepublicMojeid, providerOutput.czechRepublicMojeid) &&
@@ -3513,16 +3132,13 @@ public class ProviderOutput {
         equalsNullable(this.jordanSanad, providerOutput.jordanSanad) &&
         equalsNullable(this.kenyaNidLookup2, providerOutput.kenyaNidLookup2) &&
         equalsNullable(this.kenyaNidLookup3, providerOutput.kenyaNidLookup3) &&
-        equalsNullable(this.kenyaNidMatch2, providerOutput.kenyaNidMatch2) &&
         equalsNullable(this.koreaTelcoMatch, providerOutput.koreaTelcoMatch) &&
-        equalsNullable(this.lloydsSmartId, providerOutput.lloydsSmartId) &&
         equalsNullable(this.mexicoCurpLookup, providerOutput.mexicoCurpLookup) &&
         equalsNullable(this.mobileId, providerOutput.mobileId) &&
         equalsNullable(this.moldovaEvoWallet, providerOutput.moldovaEvoWallet) &&
         equalsNullable(this.netherlandsEudiSandbox, providerOutput.netherlandsEudiSandbox) &&
         equalsNullable(this.nigeriaNinLookup2, providerOutput.nigeriaNinLookup2) &&
         equalsNullable(this.nigeriaNinLookup3, providerOutput.nigeriaNinLookup3) &&
-        equalsNullable(this.nigeriaNinMatch2, providerOutput.nigeriaNinMatch2) &&
         equalsNullable(this.oneid, providerOutput.oneid) &&
         equalsNullable(this.revolut, providerOutput.revolut) &&
         equalsNullable(this.peruDniLookup, providerOutput.peruDniLookup) &&
@@ -3538,18 +3154,19 @@ public class ProviderOutput {
         equalsNullable(this.singpassMyinfo, providerOutput.singpassMyinfo) &&
         equalsNullable(this.smartId, providerOutput.smartId) &&
         equalsNullable(this.southAfricaNidLookup2, providerOutput.southAfricaNidLookup2) &&
-        equalsNullable(this.southAfricaNidMatch2, providerOutput.southAfricaNidMatch2) &&
         equalsNullable(this.uaePass, providerOutput.uaePass) &&
         equalsNullable(this.ugandaNidMatch2, providerOutput.ugandaNidMatch2) &&
         equalsNullable(this.ukEvisaLookup, providerOutput.ukEvisaLookup) &&
         equalsNullable(this.swedenBankid, providerOutput.swedenBankid) &&
         equalsNullable(this.ukraineDiia, providerOutput.ukraineDiia) &&
         equalsNullable(this.usaAlaskaMobileId, providerOutput.usaAlaskaMobileId) &&
+        equalsNullable(this.usaArkansasMobileId, providerOutput.usaArkansasMobileId) &&
+        equalsNullable(this.usaKentuckyMobileId, providerOutput.usaKentuckyMobileId) &&
         equalsNullable(this.usaLouisianaWallet, providerOutput.usaLouisianaWallet) &&
         equalsNullable(this.usaNewYorkMobileId, providerOutput.usaNewYorkMobileId) &&
+        equalsNullable(this.usaWestVirginiaMobileId, providerOutput.usaWestVirginiaMobileId) &&
         equalsNullable(this.netherlandsIdin, providerOutput.netherlandsIdin) &&
         equalsNullable(this.yoti, providerOutput.yoti) &&
-        equalsNullable(this.yotiDeeplink, providerOutput.yotiDeeplink) &&
         equalsNullable(this.zimbabweNidLookup2, providerOutput.zimbabweNidLookup2);
   }
 
@@ -3559,7 +3176,7 @@ public class ProviderOutput {
 
   @Override
   public int hashCode() {
-    return Objects.hash(hashCodeNullable(aAtHandySignaturLogin), hashCodeNullable(aBeIdLogin), hashCodeNullable(aEdoappEidLogin), hashCodeNullable(aEeWebEidLogin), hashCodeNullable(aFiIdLogin), hashCodeNullable(aFrejaEidLogin), hashCodeNullable(aItsmeLogin), hashCodeNullable(aLtIdLogin), hashCodeNullable(aLvEparakstsIdLogin), hashCodeNullable(aLvEparakstsMobileLogin), hashCodeNullable(aMojeid), hashCodeNullable(aPlMojeidLogin), hashCodeNullable(aPtIdLogin), hashCodeNullable(aRsIdLogin), hashCodeNullable(appleWallet), hashCodeNullable(audkenni), hashCodeNullable(australiaConnectId), hashCodeNullable(austriaValeraEudiSandbox), hashCodeNullable(boliviaCiLookup), hashCodeNullable(brazilCpfLookup), hashCodeNullable(brazilDigitalCnh), hashCodeNullable(canadaInterac), hashCodeNullable(clear), hashCodeNullable(colombiaCcLookup), hashCodeNullable(coteDivoireNidLookup2), hashCodeNullable(denmarkAltid), hashCodeNullable(elSalvadorDuiLookup), hashCodeNullable(czechBankId), hashCodeNullable(czechRepublicMojeid), hashCodeNullable(denmarkMitid), hashCodeNullable(ethiopiaFayda), hashCodeNullable(evrotrust), hashCodeNullable(finnishTrustNetwork), hashCodeNullable(eudiReferenceWallet), hashCodeNullable(franceIdentite), hashCodeNullable(franceIdentiteNumerique), hashCodeNullable(freja), hashCodeNullable(germanyEudiSandbox), hashCodeNullable(googleWallet), hashCodeNullable(guatemalaCuiLookup), hashCodeNullable(panamaCedulaLookup), hashCodeNullable(indiaDigilockerAadhaar), hashCodeNullable(indiaDigilockerAadhaarFetch), hashCodeNullable(indiaDigilockerAadhaarMatch), hashCodeNullable(indiaPanLookup), hashCodeNullable(indonesiaDukcapilMatch), hashCodeNullable(indonesiaNikLookup), hashCodeNullable(chinaResidentIdMatch), hashCodeNullable(italySpid), hashCodeNullable(itsme), hashCodeNullable(japanMynumber), hashCodeNullable(jordanSanad), hashCodeNullable(kenyaNidLookup2), hashCodeNullable(kenyaNidLookup3), hashCodeNullable(kenyaNidMatch2), hashCodeNullable(koreaTelcoMatch), hashCodeNullable(lloydsSmartId), hashCodeNullable(mexicoCurpLookup), hashCodeNullable(mobileId), hashCodeNullable(moldovaEvoWallet), hashCodeNullable(netherlandsEudiSandbox), hashCodeNullable(nigeriaNinLookup2), hashCodeNullable(nigeriaNinLookup3), hashCodeNullable(nigeriaNinMatch2), hashCodeNullable(oneid), hashCodeNullable(revolut), hashCodeNullable(peruDniLookup), hashCodeNullable(norwayBankid), hashCodeNullable(philippinesDigitalNationalIdQr), hashCodeNullable(philippinesPhilsysMatch), hashCodeNullable(philippinesPhysicalNationalIdQr), hashCodeNullable(polandMobywatelMatch), hashCodeNullable(postOfficeEasyid), hashCodeNullable(samsungWallet), hashCodeNullable(saudiArabiaNafath), hashCodeNullable(singpassLogin), hashCodeNullable(singpassMyinfo), hashCodeNullable(smartId), hashCodeNullable(southAfricaNidLookup2), hashCodeNullable(southAfricaNidMatch2), hashCodeNullable(uaePass), hashCodeNullable(ugandaNidMatch2), hashCodeNullable(ukEvisaLookup), hashCodeNullable(swedenBankid), hashCodeNullable(ukraineDiia), hashCodeNullable(usaAlaskaMobileId), hashCodeNullable(usaLouisianaWallet), hashCodeNullable(usaNewYorkMobileId), hashCodeNullable(netherlandsIdin), hashCodeNullable(yoti), hashCodeNullable(yotiDeeplink), hashCodeNullable(zimbabweNidLookup2));
+    return Objects.hash(hashCodeNullable(aAtHandySignaturLogin), hashCodeNullable(aEdoappEidLogin), hashCodeNullable(aItsmeLogin), hashCodeNullable(aLvEparakstsMobileLogin), hashCodeNullable(aPlMojeidLogin), hashCodeNullable(appleWallet), hashCodeNullable(audkenni), hashCodeNullable(australiaConnectId), hashCodeNullable(austriaValeraEudiSandbox), hashCodeNullable(boliviaCiLookup), hashCodeNullable(brazilCpfLookup), hashCodeNullable(brazilDigitalCnh), hashCodeNullable(canadaInterac), hashCodeNullable(clear), hashCodeNullable(colombiaCcLookup), hashCodeNullable(coteDivoireNidLookup2), hashCodeNullable(denmarkAltid), hashCodeNullable(digidentity), hashCodeNullable(elSalvadorDuiLookup), hashCodeNullable(czechBankId), hashCodeNullable(czechRepublicMojeid), hashCodeNullable(denmarkMitid), hashCodeNullable(ethiopiaFayda), hashCodeNullable(evrotrust), hashCodeNullable(finnishTrustNetwork), hashCodeNullable(eudiReferenceWallet), hashCodeNullable(franceIdentite), hashCodeNullable(franceIdentiteNumerique), hashCodeNullable(freja), hashCodeNullable(germanyEudiSandbox), hashCodeNullable(googleWallet), hashCodeNullable(guatemalaCuiLookup), hashCodeNullable(panamaCedulaLookup), hashCodeNullable(indiaDigilockerAadhaar), hashCodeNullable(indiaDigilockerAadhaarFetch), hashCodeNullable(indiaDigilockerAadhaarMatch), hashCodeNullable(indiaPanLookup), hashCodeNullable(indonesiaDukcapilMatch), hashCodeNullable(indonesiaNikLookup), hashCodeNullable(chinaResidentIdMatch), hashCodeNullable(italySpid), hashCodeNullable(itsme), hashCodeNullable(japanMynumber), hashCodeNullable(jordanSanad), hashCodeNullable(kenyaNidLookup2), hashCodeNullable(kenyaNidLookup3), hashCodeNullable(koreaTelcoMatch), hashCodeNullable(mexicoCurpLookup), hashCodeNullable(mobileId), hashCodeNullable(moldovaEvoWallet), hashCodeNullable(netherlandsEudiSandbox), hashCodeNullable(nigeriaNinLookup2), hashCodeNullable(nigeriaNinLookup3), hashCodeNullable(oneid), hashCodeNullable(revolut), hashCodeNullable(peruDniLookup), hashCodeNullable(norwayBankid), hashCodeNullable(philippinesDigitalNationalIdQr), hashCodeNullable(philippinesPhilsysMatch), hashCodeNullable(philippinesPhysicalNationalIdQr), hashCodeNullable(polandMobywatelMatch), hashCodeNullable(postOfficeEasyid), hashCodeNullable(samsungWallet), hashCodeNullable(saudiArabiaNafath), hashCodeNullable(singpassLogin), hashCodeNullable(singpassMyinfo), hashCodeNullable(smartId), hashCodeNullable(southAfricaNidLookup2), hashCodeNullable(uaePass), hashCodeNullable(ugandaNidMatch2), hashCodeNullable(ukEvisaLookup), hashCodeNullable(swedenBankid), hashCodeNullable(ukraineDiia), hashCodeNullable(usaAlaskaMobileId), hashCodeNullable(usaArkansasMobileId), hashCodeNullable(usaKentuckyMobileId), hashCodeNullable(usaLouisianaWallet), hashCodeNullable(usaNewYorkMobileId), hashCodeNullable(usaWestVirginiaMobileId), hashCodeNullable(netherlandsIdin), hashCodeNullable(yoti), hashCodeNullable(zimbabweNidLookup2));
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -3574,19 +3191,10 @@ public class ProviderOutput {
     StringBuilder sb = new StringBuilder();
     sb.append("class ProviderOutput {\n");
     sb.append("    aAtHandySignaturLogin: ").append(toIndentedString(aAtHandySignaturLogin)).append("\n");
-    sb.append("    aBeIdLogin: ").append(toIndentedString(aBeIdLogin)).append("\n");
     sb.append("    aEdoappEidLogin: ").append(toIndentedString(aEdoappEidLogin)).append("\n");
-    sb.append("    aEeWebEidLogin: ").append(toIndentedString(aEeWebEidLogin)).append("\n");
-    sb.append("    aFiIdLogin: ").append(toIndentedString(aFiIdLogin)).append("\n");
-    sb.append("    aFrejaEidLogin: ").append(toIndentedString(aFrejaEidLogin)).append("\n");
     sb.append("    aItsmeLogin: ").append(toIndentedString(aItsmeLogin)).append("\n");
-    sb.append("    aLtIdLogin: ").append(toIndentedString(aLtIdLogin)).append("\n");
-    sb.append("    aLvEparakstsIdLogin: ").append(toIndentedString(aLvEparakstsIdLogin)).append("\n");
     sb.append("    aLvEparakstsMobileLogin: ").append(toIndentedString(aLvEparakstsMobileLogin)).append("\n");
-    sb.append("    aMojeid: ").append(toIndentedString(aMojeid)).append("\n");
     sb.append("    aPlMojeidLogin: ").append(toIndentedString(aPlMojeidLogin)).append("\n");
-    sb.append("    aPtIdLogin: ").append(toIndentedString(aPtIdLogin)).append("\n");
-    sb.append("    aRsIdLogin: ").append(toIndentedString(aRsIdLogin)).append("\n");
     sb.append("    appleWallet: ").append(toIndentedString(appleWallet)).append("\n");
     sb.append("    audkenni: ").append(toIndentedString(audkenni)).append("\n");
     sb.append("    australiaConnectId: ").append(toIndentedString(australiaConnectId)).append("\n");
@@ -3599,6 +3207,7 @@ public class ProviderOutput {
     sb.append("    colombiaCcLookup: ").append(toIndentedString(colombiaCcLookup)).append("\n");
     sb.append("    coteDivoireNidLookup2: ").append(toIndentedString(coteDivoireNidLookup2)).append("\n");
     sb.append("    denmarkAltid: ").append(toIndentedString(denmarkAltid)).append("\n");
+    sb.append("    digidentity: ").append(toIndentedString(digidentity)).append("\n");
     sb.append("    elSalvadorDuiLookup: ").append(toIndentedString(elSalvadorDuiLookup)).append("\n");
     sb.append("    czechBankId: ").append(toIndentedString(czechBankId)).append("\n");
     sb.append("    czechRepublicMojeid: ").append(toIndentedString(czechRepublicMojeid)).append("\n");
@@ -3627,16 +3236,13 @@ public class ProviderOutput {
     sb.append("    jordanSanad: ").append(toIndentedString(jordanSanad)).append("\n");
     sb.append("    kenyaNidLookup2: ").append(toIndentedString(kenyaNidLookup2)).append("\n");
     sb.append("    kenyaNidLookup3: ").append(toIndentedString(kenyaNidLookup3)).append("\n");
-    sb.append("    kenyaNidMatch2: ").append(toIndentedString(kenyaNidMatch2)).append("\n");
     sb.append("    koreaTelcoMatch: ").append(toIndentedString(koreaTelcoMatch)).append("\n");
-    sb.append("    lloydsSmartId: ").append(toIndentedString(lloydsSmartId)).append("\n");
     sb.append("    mexicoCurpLookup: ").append(toIndentedString(mexicoCurpLookup)).append("\n");
     sb.append("    mobileId: ").append(toIndentedString(mobileId)).append("\n");
     sb.append("    moldovaEvoWallet: ").append(toIndentedString(moldovaEvoWallet)).append("\n");
     sb.append("    netherlandsEudiSandbox: ").append(toIndentedString(netherlandsEudiSandbox)).append("\n");
     sb.append("    nigeriaNinLookup2: ").append(toIndentedString(nigeriaNinLookup2)).append("\n");
     sb.append("    nigeriaNinLookup3: ").append(toIndentedString(nigeriaNinLookup3)).append("\n");
-    sb.append("    nigeriaNinMatch2: ").append(toIndentedString(nigeriaNinMatch2)).append("\n");
     sb.append("    oneid: ").append(toIndentedString(oneid)).append("\n");
     sb.append("    revolut: ").append(toIndentedString(revolut)).append("\n");
     sb.append("    peruDniLookup: ").append(toIndentedString(peruDniLookup)).append("\n");
@@ -3652,18 +3258,19 @@ public class ProviderOutput {
     sb.append("    singpassMyinfo: ").append(toIndentedString(singpassMyinfo)).append("\n");
     sb.append("    smartId: ").append(toIndentedString(smartId)).append("\n");
     sb.append("    southAfricaNidLookup2: ").append(toIndentedString(southAfricaNidLookup2)).append("\n");
-    sb.append("    southAfricaNidMatch2: ").append(toIndentedString(southAfricaNidMatch2)).append("\n");
     sb.append("    uaePass: ").append(toIndentedString(uaePass)).append("\n");
     sb.append("    ugandaNidMatch2: ").append(toIndentedString(ugandaNidMatch2)).append("\n");
     sb.append("    ukEvisaLookup: ").append(toIndentedString(ukEvisaLookup)).append("\n");
     sb.append("    swedenBankid: ").append(toIndentedString(swedenBankid)).append("\n");
     sb.append("    ukraineDiia: ").append(toIndentedString(ukraineDiia)).append("\n");
     sb.append("    usaAlaskaMobileId: ").append(toIndentedString(usaAlaskaMobileId)).append("\n");
+    sb.append("    usaArkansasMobileId: ").append(toIndentedString(usaArkansasMobileId)).append("\n");
+    sb.append("    usaKentuckyMobileId: ").append(toIndentedString(usaKentuckyMobileId)).append("\n");
     sb.append("    usaLouisianaWallet: ").append(toIndentedString(usaLouisianaWallet)).append("\n");
     sb.append("    usaNewYorkMobileId: ").append(toIndentedString(usaNewYorkMobileId)).append("\n");
+    sb.append("    usaWestVirginiaMobileId: ").append(toIndentedString(usaWestVirginiaMobileId)).append("\n");
     sb.append("    netherlandsIdin: ").append(toIndentedString(netherlandsIdin)).append("\n");
     sb.append("    yoti: ").append(toIndentedString(yoti)).append("\n");
-    sb.append("    yotiDeeplink: ").append(toIndentedString(yotiDeeplink)).append("\n");
     sb.append("    zimbabweNidLookup2: ").append(toIndentedString(zimbabweNidLookup2)).append("\n");
     sb.append("}");
     return sb.toString();
@@ -3714,29 +3321,9 @@ public class ProviderOutput {
       joiner.add(getaAtHandySignaturLogin().toUrlQueryString(prefix + "a-at-handy-signatur-login" + suffix));
     }
 
-    // add `a-be-id-login` to the URL query string
-    if (getaBeIdLogin() != null) {
-      joiner.add(getaBeIdLogin().toUrlQueryString(prefix + "a-be-id-login" + suffix));
-    }
-
     // add `a-edoapp-eid-login` to the URL query string
     if (getaEdoappEidLogin() != null) {
       joiner.add(getaEdoappEidLogin().toUrlQueryString(prefix + "a-edoapp-eid-login" + suffix));
-    }
-
-    // add `a-ee-web-eid-login` to the URL query string
-    if (getaEeWebEidLogin() != null) {
-      joiner.add(getaEeWebEidLogin().toUrlQueryString(prefix + "a-ee-web-eid-login" + suffix));
-    }
-
-    // add `a-fi-id-login` to the URL query string
-    if (getaFiIdLogin() != null) {
-      joiner.add(getaFiIdLogin().toUrlQueryString(prefix + "a-fi-id-login" + suffix));
-    }
-
-    // add `a-freja-eid-login` to the URL query string
-    if (getaFrejaEidLogin() != null) {
-      joiner.add(getaFrejaEidLogin().toUrlQueryString(prefix + "a-freja-eid-login" + suffix));
     }
 
     // add `a-itsme-login` to the URL query string
@@ -3744,39 +3331,14 @@ public class ProviderOutput {
       joiner.add(getaItsmeLogin().toUrlQueryString(prefix + "a-itsme-login" + suffix));
     }
 
-    // add `a-lt-id-login` to the URL query string
-    if (getaLtIdLogin() != null) {
-      joiner.add(getaLtIdLogin().toUrlQueryString(prefix + "a-lt-id-login" + suffix));
-    }
-
-    // add `a-lv-eparaksts-id-login` to the URL query string
-    if (getaLvEparakstsIdLogin() != null) {
-      joiner.add(getaLvEparakstsIdLogin().toUrlQueryString(prefix + "a-lv-eparaksts-id-login" + suffix));
-    }
-
     // add `a-lv-eparaksts-mobile-login` to the URL query string
     if (getaLvEparakstsMobileLogin() != null) {
       joiner.add(getaLvEparakstsMobileLogin().toUrlQueryString(prefix + "a-lv-eparaksts-mobile-login" + suffix));
     }
 
-    // add `a-mojeid` to the URL query string
-    if (getaMojeid() != null) {
-      joiner.add(getaMojeid().toUrlQueryString(prefix + "a-mojeid" + suffix));
-    }
-
     // add `a-pl-mojeid-login` to the URL query string
     if (getaPlMojeidLogin() != null) {
       joiner.add(getaPlMojeidLogin().toUrlQueryString(prefix + "a-pl-mojeid-login" + suffix));
-    }
-
-    // add `a-pt-id-login` to the URL query string
-    if (getaPtIdLogin() != null) {
-      joiner.add(getaPtIdLogin().toUrlQueryString(prefix + "a-pt-id-login" + suffix));
-    }
-
-    // add `a-rs-id-login` to the URL query string
-    if (getaRsIdLogin() != null) {
-      joiner.add(getaRsIdLogin().toUrlQueryString(prefix + "a-rs-id-login" + suffix));
     }
 
     // add `apple-wallet` to the URL query string
@@ -3837,6 +3399,11 @@ public class ProviderOutput {
     // add `denmark-altid` to the URL query string
     if (getDenmarkAltid() != null) {
       joiner.add(getDenmarkAltid().toUrlQueryString(prefix + "denmark-altid" + suffix));
+    }
+
+    // add `digidentity` to the URL query string
+    if (getDigidentity() != null) {
+      joiner.add(getDigidentity().toUrlQueryString(prefix + "digidentity" + suffix));
     }
 
     // add `el-salvador-dui-lookup` to the URL query string
@@ -3979,19 +3546,9 @@ public class ProviderOutput {
       joiner.add(getKenyaNidLookup3().toUrlQueryString(prefix + "kenya-nid-lookup-3" + suffix));
     }
 
-    // add `kenya-nid-match-2` to the URL query string
-    if (getKenyaNidMatch2() != null) {
-      joiner.add(getKenyaNidMatch2().toUrlQueryString(prefix + "kenya-nid-match-2" + suffix));
-    }
-
     // add `korea-telco-match` to the URL query string
     if (getKoreaTelcoMatch() != null) {
       joiner.add(getKoreaTelcoMatch().toUrlQueryString(prefix + "korea-telco-match" + suffix));
-    }
-
-    // add `lloyds-smart-id` to the URL query string
-    if (getLloydsSmartId() != null) {
-      joiner.add(getLloydsSmartId().toUrlQueryString(prefix + "lloyds-smart-id" + suffix));
     }
 
     // add `mexico-curp-lookup` to the URL query string
@@ -4022,11 +3579,6 @@ public class ProviderOutput {
     // add `nigeria-nin-lookup-3` to the URL query string
     if (getNigeriaNinLookup3() != null) {
       joiner.add(getNigeriaNinLookup3().toUrlQueryString(prefix + "nigeria-nin-lookup-3" + suffix));
-    }
-
-    // add `nigeria-nin-match-2` to the URL query string
-    if (getNigeriaNinMatch2() != null) {
-      joiner.add(getNigeriaNinMatch2().toUrlQueryString(prefix + "nigeria-nin-match-2" + suffix));
     }
 
     // add `oneid` to the URL query string
@@ -4104,11 +3656,6 @@ public class ProviderOutput {
       joiner.add(getSouthAfricaNidLookup2().toUrlQueryString(prefix + "south-africa-nid-lookup-2" + suffix));
     }
 
-    // add `south-africa-nid-match-2` to the URL query string
-    if (getSouthAfricaNidMatch2() != null) {
-      joiner.add(getSouthAfricaNidMatch2().toUrlQueryString(prefix + "south-africa-nid-match-2" + suffix));
-    }
-
     // add `uae-pass` to the URL query string
     if (getUaePass() != null) {
       joiner.add(getUaePass().toUrlQueryString(prefix + "uae-pass" + suffix));
@@ -4139,6 +3686,16 @@ public class ProviderOutput {
       joiner.add(getUsaAlaskaMobileId().toUrlQueryString(prefix + "usa-alaska-mobile-id" + suffix));
     }
 
+    // add `usa-arkansas-mobile-id` to the URL query string
+    if (getUsaArkansasMobileId() != null) {
+      joiner.add(getUsaArkansasMobileId().toUrlQueryString(prefix + "usa-arkansas-mobile-id" + suffix));
+    }
+
+    // add `usa-kentucky-mobile-id` to the URL query string
+    if (getUsaKentuckyMobileId() != null) {
+      joiner.add(getUsaKentuckyMobileId().toUrlQueryString(prefix + "usa-kentucky-mobile-id" + suffix));
+    }
+
     // add `usa-louisiana-wallet` to the URL query string
     if (getUsaLouisianaWallet() != null) {
       joiner.add(getUsaLouisianaWallet().toUrlQueryString(prefix + "usa-louisiana-wallet" + suffix));
@@ -4149,6 +3706,11 @@ public class ProviderOutput {
       joiner.add(getUsaNewYorkMobileId().toUrlQueryString(prefix + "usa-new-york-mobile-id" + suffix));
     }
 
+    // add `usa-west-virginia-mobile-id` to the URL query string
+    if (getUsaWestVirginiaMobileId() != null) {
+      joiner.add(getUsaWestVirginiaMobileId().toUrlQueryString(prefix + "usa-west-virginia-mobile-id" + suffix));
+    }
+
     // add `netherlands-idin` to the URL query string
     if (getNetherlandsIdin() != null) {
       joiner.add(getNetherlandsIdin().toUrlQueryString(prefix + "netherlands-idin" + suffix));
@@ -4157,11 +3719,6 @@ public class ProviderOutput {
     // add `yoti` to the URL query string
     if (getYoti() != null) {
       joiner.add(getYoti().toUrlQueryString(prefix + "yoti" + suffix));
-    }
-
-    // add `yoti-deeplink` to the URL query string
-    if (getYotiDeeplink() != null) {
-      joiner.add(getYotiDeeplink().toUrlQueryString(prefix + "yoti-deeplink" + suffix));
     }
 
     // add `zimbabwe-nid-lookup-2` to the URL query string

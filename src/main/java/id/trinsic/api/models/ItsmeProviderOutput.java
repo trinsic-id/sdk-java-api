@@ -47,6 +47,7 @@ import id.trinsic.ApiClient;
   ItsmeProviderOutput.JSON_PROPERTY_DATE_OF_BIRTH,
   ItsmeProviderOutput.JSON_PROPERTY_EMAIL,
   ItsmeProviderOutput.JSON_PROPERTY_PHONE_NUMBER,
+  ItsmeProviderOutput.JSON_PROPERTY_DOCUMENT_EXPIRATION_DATE,
   ItsmeProviderOutput.JSON_PROPERTY_SUB,
   ItsmeProviderOutput.JSON_PROPERTY_FULL_NAME,
   ItsmeProviderOutput.JSON_PROPERTY_GIVEN_NAME,
@@ -65,7 +66,7 @@ import id.trinsic.ApiClient;
   ItsmeProviderOutput.JSON_PROPERTY_PLACE_OF_BIRTH,
   ItsmeProviderOutput.JSON_PROPERTY_DEVICE
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class ItsmeProviderOutput {
   public static final String JSON_PROPERTY_DATE_OF_BIRTH = "dateOfBirth";
   private JsonNullable<LocalDate> dateOfBirth = JsonNullable.<LocalDate>undefined();
@@ -75,6 +76,9 @@ public class ItsmeProviderOutput {
 
   public static final String JSON_PROPERTY_PHONE_NUMBER = "phoneNumber";
   private JsonNullable<String> phoneNumber = JsonNullable.<String>undefined();
+
+  public static final String JSON_PROPERTY_DOCUMENT_EXPIRATION_DATE = "documentExpirationDate";
+  private JsonNullable<LocalDate> documentExpirationDate = JsonNullable.<LocalDate>undefined();
 
   public static final String JSON_PROPERTY_SUB = "sub";
   private JsonNullable<String> sub = JsonNullable.<String>undefined();
@@ -223,6 +227,38 @@ public class ItsmeProviderOutput {
 
   public void setPhoneNumber(@javax.annotation.Nullable String phoneNumber) {
     this.phoneNumber = JsonNullable.<String>of(phoneNumber);
+  }
+
+
+  public ItsmeProviderOutput documentExpirationDate(@javax.annotation.Nullable LocalDate documentExpirationDate) {
+    this.documentExpirationDate = JsonNullable.<LocalDate>of(documentExpirationDate);
+    return this;
+  }
+
+  /**
+   * Document expiration date in YYYY-MM-DD format, preserving the source date interpretation.
+   * @return documentExpirationDate
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public LocalDate getDocumentExpirationDate() {
+        return documentExpirationDate.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_DOCUMENT_EXPIRATION_DATE, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<LocalDate> getDocumentExpirationDate_JsonNullable() {
+    return documentExpirationDate;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_DOCUMENT_EXPIRATION_DATE)
+  public void setDocumentExpirationDate_JsonNullable(JsonNullable<LocalDate> documentExpirationDate) {
+    this.documentExpirationDate = documentExpirationDate;
+  }
+
+  public void setDocumentExpirationDate(@javax.annotation.Nullable LocalDate documentExpirationDate) {
+    this.documentExpirationDate = JsonNullable.<LocalDate>of(documentExpirationDate);
   }
 
 
@@ -785,6 +821,7 @@ public class ItsmeProviderOutput {
     return equalsNullable(this.dateOfBirth, itsmeProviderOutput.dateOfBirth) &&
         equalsNullable(this.email, itsmeProviderOutput.email) &&
         equalsNullable(this.phoneNumber, itsmeProviderOutput.phoneNumber) &&
+        equalsNullable(this.documentExpirationDate, itsmeProviderOutput.documentExpirationDate) &&
         equalsNullable(this.sub, itsmeProviderOutput.sub) &&
         equalsNullable(this.fullName, itsmeProviderOutput.fullName) &&
         equalsNullable(this.givenName, itsmeProviderOutput.givenName) &&
@@ -810,7 +847,7 @@ public class ItsmeProviderOutput {
 
   @Override
   public int hashCode() {
-    return Objects.hash(hashCodeNullable(dateOfBirth), hashCodeNullable(email), hashCodeNullable(phoneNumber), hashCodeNullable(sub), hashCodeNullable(fullName), hashCodeNullable(givenName), hashCodeNullable(familyName), hashCodeNullable(dateOfBirthAsString), hashCodeNullable(gender), hashCodeNullable(locale), hashCodeNullable(pictureUrl), hashCodeNullable(emailVerified), hashCodeNullable(phoneNumberVerified), hashCodeNullable(address), hashCodeNullable(citizenship), hashCodeNullable(belgianNationalNumber), hashCodeNullable(belgianIdentityCard), hashCodeNullable(identityDocument), hashCodeNullable(placeOfBirth), hashCodeNullable(device));
+    return Objects.hash(hashCodeNullable(dateOfBirth), hashCodeNullable(email), hashCodeNullable(phoneNumber), hashCodeNullable(documentExpirationDate), hashCodeNullable(sub), hashCodeNullable(fullName), hashCodeNullable(givenName), hashCodeNullable(familyName), hashCodeNullable(dateOfBirthAsString), hashCodeNullable(gender), hashCodeNullable(locale), hashCodeNullable(pictureUrl), hashCodeNullable(emailVerified), hashCodeNullable(phoneNumberVerified), hashCodeNullable(address), hashCodeNullable(citizenship), hashCodeNullable(belgianNationalNumber), hashCodeNullable(belgianIdentityCard), hashCodeNullable(identityDocument), hashCodeNullable(placeOfBirth), hashCodeNullable(device));
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -827,6 +864,7 @@ public class ItsmeProviderOutput {
     sb.append("    dateOfBirth: ").append(toIndentedString(dateOfBirth)).append("\n");
     sb.append("    email: ").append(toIndentedString(email)).append("\n");
     sb.append("    phoneNumber: ").append(toIndentedString(phoneNumber)).append("\n");
+    sb.append("    documentExpirationDate: ").append(toIndentedString(documentExpirationDate)).append("\n");
     sb.append("    sub: ").append(toIndentedString(sub)).append("\n");
     sb.append("    fullName: ").append(toIndentedString(fullName)).append("\n");
     sb.append("    givenName: ").append(toIndentedString(givenName)).append("\n");
@@ -901,6 +939,11 @@ public class ItsmeProviderOutput {
     // add `phoneNumber` to the URL query string
     if (getPhoneNumber() != null) {
       joiner.add(String.format(java.util.Locale.ROOT, "%sphoneNumber%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getPhoneNumber()))));
+    }
+
+    // add `documentExpirationDate` to the URL query string
+    if (getDocumentExpirationDate() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%sdocumentExpirationDate%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getDocumentExpirationDate()))));
     }
 
     // add `sub` to the URL query string

@@ -11,6 +11,7 @@ Exposed properties for the `itsme` Provider which do not directly map to the nor
 |**dateOfBirth** | **LocalDate** | The date of birth of the verified individual.              Availability by ID document issuing country: always returned for supported issuing countries except Belgium, where it is best effort. |  [optional] |
 |**email** | **String** | The email address of the verified individual.              Availability by ID document issuing country: best effort for all supported issuing countries. |  [optional] |
 |**phoneNumber** | **String** | The phone number of the verified individual, with a leading + country calling code.              Availability by ID document issuing country: always returned for all supported issuing countries. |  [optional] |
+|**documentExpirationDate** | **LocalDate** | Document expiration date in YYYY-MM-DD format, preserving the source date interpretation. |  [optional] |
 |**sub** | **String** | The stable OpenID Connect (OIDC) subject (sub) identifier.              This should be a stable identifier, however, if a user deletes and recreates an account, this identifier will change. |  [optional] |
 |**fullName** | **String** | The full name of the verified individual.              Availability by ID document issuing country: always returned for all supported issuing countries. |  [optional] |
 |**givenName** | **String** | The given name of the verified individual.              Availability by ID document issuing country: best effort for all supported issuing countries. |  [optional] |

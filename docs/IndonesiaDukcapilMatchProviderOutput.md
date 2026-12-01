@@ -8,6 +8,9 @@ Exposed properties for the `indonesia-dukcapil-match` Provider which do not dire
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
+|**liveness** | **Double** | Liveness probability, from 0 to 1; omitted when biometrics were not performed. |  [optional] |
+|**faceMatch** | **Double** | Face match probability, from 0 to 1; omitted when biometrics were not performed. |  [optional] |
+|**imageAuthenticity** | **Double** | Image authenticity probability, from 0 to 1; omitted when biometrics were not performed. |  [optional] |
 |**nationalIdNumber** | [**IndonesiaDukcapilMatchNationalIdNumberField**](IndonesiaDukcapilMatchNationalIdNumberField.md) | NIK submitted for this Dukcapil match and the assessment result returned for that value. |  [optional] |
 |**fullName** | [**IndonesiaDukcapilMatchFullNameField**](IndonesiaDukcapilMatchFullNameField.md) | Full name submitted for this Dukcapil match and the assessment result returned for that value. |  [optional] |
 |**dateOfBirth** | [**IndonesiaDukcapilMatchDateOfBirthField**](IndonesiaDukcapilMatchDateOfBirthField.md) | Date of birth submitted for this Dukcapil match and the assessment result returned for that value. |  [optional] |

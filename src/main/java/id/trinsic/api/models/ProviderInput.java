@@ -48,20 +48,16 @@ import id.trinsic.api.models.IndiaPanLookupInput;
 import id.trinsic.api.models.IndonesiaDukcapilMatchInput;
 import id.trinsic.api.models.IndonesiaNikInput;
 import id.trinsic.api.models.JordanSanadInput;
-import id.trinsic.api.models.KenyaNidInput;
 import id.trinsic.api.models.KenyaNidLookup2Input;
 import id.trinsic.api.models.KenyaNidLookup3Input;
-import id.trinsic.api.models.KenyaNidMatch2Input;
 import id.trinsic.api.models.KoreaTelcoMatchInput;
 import id.trinsic.api.models.MexicoCurpInput;
 import id.trinsic.api.models.MobileIdInput;
 import id.trinsic.api.models.MockOutputProviderInput;
 import id.trinsic.api.models.MoldovaEvoWalletInput;
 import id.trinsic.api.models.NetherlandsEudiSandboxInput;
-import id.trinsic.api.models.NigeriaNinInput;
 import id.trinsic.api.models.NigeriaNinLookup2Input;
 import id.trinsic.api.models.NigeriaNinLookup3Input;
-import id.trinsic.api.models.NigeriaNinMatch2Input;
 import id.trinsic.api.models.PanamaCedulaLookupInput;
 import id.trinsic.api.models.PeruDniLookupInput;
 import id.trinsic.api.models.PhilippineMatchInput;
@@ -69,9 +65,7 @@ import id.trinsic.api.models.PhilippineQRInput;
 import id.trinsic.api.models.PolandMobywatelMatchInput;
 import id.trinsic.api.models.SamsungWalletInput;
 import id.trinsic.api.models.SmartIdInput;
-import id.trinsic.api.models.SouthAfricaNidInput;
 import id.trinsic.api.models.SouthAfricaNidLookup2Input;
-import id.trinsic.api.models.SouthAfricaNidMatch2Input;
 import id.trinsic.api.models.SpidInput;
 import id.trinsic.api.models.TrinsicTestDatabaseLookupInput;
 import id.trinsic.api.models.TrinsicTestSubProvidersInput;
@@ -99,20 +93,14 @@ import id.trinsic.ApiClient;
   ProviderInput.JSON_PROPERTY_EVROTRUST,
   ProviderInput.JSON_PROPERTY_INDONESIA_DUKCAPIL_MATCH,
   ProviderInput.JSON_PROPERTY_MEXICO_CURP_LOOKUP,
-  ProviderInput.JSON_PROPERTY_SOUTH_AFRICA_NID_LOOKUP,
-  ProviderInput.JSON_PROPERTY_KENYA_NID_LOOKUP,
-  ProviderInput.JSON_PROPERTY_KENYA_NID_MATCH2,
   ProviderInput.JSON_PROPERTY_KENYA_NID_LOOKUP2,
   ProviderInput.JSON_PROPERTY_SOUTH_AFRICA_NID_LOOKUP2,
-  ProviderInput.JSON_PROPERTY_SOUTH_AFRICA_NID_MATCH2,
   ProviderInput.JSON_PROPERTY_NIGERIA_NIN_LOOKUP2,
   ProviderInput.JSON_PROPERTY_NIGERIA_NIN_LOOKUP3,
   ProviderInput.JSON_PROPERTY_KENYA_NID_LOOKUP3,
   ProviderInput.JSON_PROPERTY_COTE_DIVOIRE_NID_LOOKUP2,
   ProviderInput.JSON_PROPERTY_ZIMBABWE_NID_LOOKUP2,
-  ProviderInput.JSON_PROPERTY_NIGERIA_NIN_MATCH2,
   ProviderInput.JSON_PROPERTY_UGANDA_NID_MATCH2,
-  ProviderInput.JSON_PROPERTY_NIGERIA_NIN_LOOKUP,
   ProviderInput.JSON_PROPERTY_INDIA_DIGILOCKER_AADHAAR_MATCH,
   ProviderInput.JSON_PROPERTY_INDIA_PAN_LOOKUP,
   ProviderInput.JSON_PROPERTY_KOREA_TELCO_MATCH,
@@ -151,7 +139,7 @@ import id.trinsic.ApiClient;
   ProviderInput.JSON_PROPERTY_TRINSIC_TEST_DATABASE_LOOKUP,
   ProviderInput.JSON_PROPERTY_TRINSIC_TEST_SUB_PROVIDERS
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class ProviderInput {
   public static final String JSON_PROPERTY_TRINSIC_MOCK_OUTPUT = "trinsic-mock-output";
   private JsonNullable<MockOutputProviderInput> trinsicMockOutput = JsonNullable.<MockOutputProviderInput>undefined();
@@ -171,23 +159,11 @@ public class ProviderInput {
   public static final String JSON_PROPERTY_MEXICO_CURP_LOOKUP = "mexico-curp-lookup";
   private JsonNullable<MexicoCurpInput> mexicoCurpLookup = JsonNullable.<MexicoCurpInput>undefined();
 
-  public static final String JSON_PROPERTY_SOUTH_AFRICA_NID_LOOKUP = "south-africa-nid-lookup";
-  private JsonNullable<SouthAfricaNidInput> southAfricaNidLookup = JsonNullable.<SouthAfricaNidInput>undefined();
-
-  public static final String JSON_PROPERTY_KENYA_NID_LOOKUP = "kenya-nid-lookup";
-  private JsonNullable<KenyaNidInput> kenyaNidLookup = JsonNullable.<KenyaNidInput>undefined();
-
-  public static final String JSON_PROPERTY_KENYA_NID_MATCH2 = "kenya-nid-match-2";
-  private JsonNullable<KenyaNidMatch2Input> kenyaNidMatch2 = JsonNullable.<KenyaNidMatch2Input>undefined();
-
   public static final String JSON_PROPERTY_KENYA_NID_LOOKUP2 = "kenya-nid-lookup-2";
   private JsonNullable<KenyaNidLookup2Input> kenyaNidLookup2 = JsonNullable.<KenyaNidLookup2Input>undefined();
 
   public static final String JSON_PROPERTY_SOUTH_AFRICA_NID_LOOKUP2 = "south-africa-nid-lookup-2";
   private JsonNullable<SouthAfricaNidLookup2Input> southAfricaNidLookup2 = JsonNullable.<SouthAfricaNidLookup2Input>undefined();
-
-  public static final String JSON_PROPERTY_SOUTH_AFRICA_NID_MATCH2 = "south-africa-nid-match-2";
-  private JsonNullable<SouthAfricaNidMatch2Input> southAfricaNidMatch2 = JsonNullable.<SouthAfricaNidMatch2Input>undefined();
 
   public static final String JSON_PROPERTY_NIGERIA_NIN_LOOKUP2 = "nigeria-nin-lookup-2";
   private JsonNullable<NigeriaNinLookup2Input> nigeriaNinLookup2 = JsonNullable.<NigeriaNinLookup2Input>undefined();
@@ -204,14 +180,8 @@ public class ProviderInput {
   public static final String JSON_PROPERTY_ZIMBABWE_NID_LOOKUP2 = "zimbabwe-nid-lookup-2";
   private JsonNullable<ZimbabweNidLookup2Input> zimbabweNidLookup2 = JsonNullable.<ZimbabweNidLookup2Input>undefined();
 
-  public static final String JSON_PROPERTY_NIGERIA_NIN_MATCH2 = "nigeria-nin-match-2";
-  private JsonNullable<NigeriaNinMatch2Input> nigeriaNinMatch2 = JsonNullable.<NigeriaNinMatch2Input>undefined();
-
   public static final String JSON_PROPERTY_UGANDA_NID_MATCH2 = "uganda-nid-match-2";
   private JsonNullable<UgandaNidMatch2Input> ugandaNidMatch2 = JsonNullable.<UgandaNidMatch2Input>undefined();
-
-  public static final String JSON_PROPERTY_NIGERIA_NIN_LOOKUP = "nigeria-nin-lookup";
-  private JsonNullable<NigeriaNinInput> nigeriaNinLookup = JsonNullable.<NigeriaNinInput>undefined();
 
   public static final String JSON_PROPERTY_INDIA_DIGILOCKER_AADHAAR_MATCH = "india-digilocker-aadhaar-match";
   private JsonNullable<AadhaarInput> indiaDigilockerAadhaarMatch = JsonNullable.<AadhaarInput>undefined();
@@ -519,102 +489,6 @@ public class ProviderInput {
   }
 
 
-  public ProviderInput southAfricaNidLookup(@javax.annotation.Nullable SouthAfricaNidInput southAfricaNidLookup) {
-    this.southAfricaNidLookup = JsonNullable.<SouthAfricaNidInput>of(southAfricaNidLookup);
-    return this;
-  }
-
-  /**
-   * Input for the &#x60;south-africa-nid-lookup&#x60; provider
-   * @return southAfricaNidLookup
-   */
-  @javax.annotation.Nullable
-  @JsonIgnore
-  public SouthAfricaNidInput getSouthAfricaNidLookup() {
-        return southAfricaNidLookup.orElse(null);
-  }
-
-  @JsonProperty(value = JSON_PROPERTY_SOUTH_AFRICA_NID_LOOKUP, required = false)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public JsonNullable<SouthAfricaNidInput> getSouthAfricaNidLookup_JsonNullable() {
-    return southAfricaNidLookup;
-  }
-  
-  @JsonProperty(JSON_PROPERTY_SOUTH_AFRICA_NID_LOOKUP)
-  public void setSouthAfricaNidLookup_JsonNullable(JsonNullable<SouthAfricaNidInput> southAfricaNidLookup) {
-    this.southAfricaNidLookup = southAfricaNidLookup;
-  }
-
-  public void setSouthAfricaNidLookup(@javax.annotation.Nullable SouthAfricaNidInput southAfricaNidLookup) {
-    this.southAfricaNidLookup = JsonNullable.<SouthAfricaNidInput>of(southAfricaNidLookup);
-  }
-
-
-  public ProviderInput kenyaNidLookup(@javax.annotation.Nullable KenyaNidInput kenyaNidLookup) {
-    this.kenyaNidLookup = JsonNullable.<KenyaNidInput>of(kenyaNidLookup);
-    return this;
-  }
-
-  /**
-   * Input for the &#x60;kenya-nid-lookup&#x60; provider
-   * @return kenyaNidLookup
-   */
-  @javax.annotation.Nullable
-  @JsonIgnore
-  public KenyaNidInput getKenyaNidLookup() {
-        return kenyaNidLookup.orElse(null);
-  }
-
-  @JsonProperty(value = JSON_PROPERTY_KENYA_NID_LOOKUP, required = false)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public JsonNullable<KenyaNidInput> getKenyaNidLookup_JsonNullable() {
-    return kenyaNidLookup;
-  }
-  
-  @JsonProperty(JSON_PROPERTY_KENYA_NID_LOOKUP)
-  public void setKenyaNidLookup_JsonNullable(JsonNullable<KenyaNidInput> kenyaNidLookup) {
-    this.kenyaNidLookup = kenyaNidLookup;
-  }
-
-  public void setKenyaNidLookup(@javax.annotation.Nullable KenyaNidInput kenyaNidLookup) {
-    this.kenyaNidLookup = JsonNullable.<KenyaNidInput>of(kenyaNidLookup);
-  }
-
-
-  public ProviderInput kenyaNidMatch2(@javax.annotation.Nullable KenyaNidMatch2Input kenyaNidMatch2) {
-    this.kenyaNidMatch2 = JsonNullable.<KenyaNidMatch2Input>of(kenyaNidMatch2);
-    return this;
-  }
-
-  /**
-   * Input for the &#x60;kenya-nid-match-2&#x60; provider
-   * @return kenyaNidMatch2
-   */
-  @javax.annotation.Nullable
-  @JsonIgnore
-  public KenyaNidMatch2Input getKenyaNidMatch2() {
-        return kenyaNidMatch2.orElse(null);
-  }
-
-  @JsonProperty(value = JSON_PROPERTY_KENYA_NID_MATCH2, required = false)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public JsonNullable<KenyaNidMatch2Input> getKenyaNidMatch2_JsonNullable() {
-    return kenyaNidMatch2;
-  }
-  
-  @JsonProperty(JSON_PROPERTY_KENYA_NID_MATCH2)
-  public void setKenyaNidMatch2_JsonNullable(JsonNullable<KenyaNidMatch2Input> kenyaNidMatch2) {
-    this.kenyaNidMatch2 = kenyaNidMatch2;
-  }
-
-  public void setKenyaNidMatch2(@javax.annotation.Nullable KenyaNidMatch2Input kenyaNidMatch2) {
-    this.kenyaNidMatch2 = JsonNullable.<KenyaNidMatch2Input>of(kenyaNidMatch2);
-  }
-
-
   public ProviderInput kenyaNidLookup2(@javax.annotation.Nullable KenyaNidLookup2Input kenyaNidLookup2) {
     this.kenyaNidLookup2 = JsonNullable.<KenyaNidLookup2Input>of(kenyaNidLookup2);
     return this;
@@ -676,38 +550,6 @@ public class ProviderInput {
 
   public void setSouthAfricaNidLookup2(@javax.annotation.Nullable SouthAfricaNidLookup2Input southAfricaNidLookup2) {
     this.southAfricaNidLookup2 = JsonNullable.<SouthAfricaNidLookup2Input>of(southAfricaNidLookup2);
-  }
-
-
-  public ProviderInput southAfricaNidMatch2(@javax.annotation.Nullable SouthAfricaNidMatch2Input southAfricaNidMatch2) {
-    this.southAfricaNidMatch2 = JsonNullable.<SouthAfricaNidMatch2Input>of(southAfricaNidMatch2);
-    return this;
-  }
-
-  /**
-   * Input for the &#x60;south-africa-nid-match-2&#x60; provider
-   * @return southAfricaNidMatch2
-   */
-  @javax.annotation.Nullable
-  @JsonIgnore
-  public SouthAfricaNidMatch2Input getSouthAfricaNidMatch2() {
-        return southAfricaNidMatch2.orElse(null);
-  }
-
-  @JsonProperty(value = JSON_PROPERTY_SOUTH_AFRICA_NID_MATCH2, required = false)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public JsonNullable<SouthAfricaNidMatch2Input> getSouthAfricaNidMatch2_JsonNullable() {
-    return southAfricaNidMatch2;
-  }
-  
-  @JsonProperty(JSON_PROPERTY_SOUTH_AFRICA_NID_MATCH2)
-  public void setSouthAfricaNidMatch2_JsonNullable(JsonNullable<SouthAfricaNidMatch2Input> southAfricaNidMatch2) {
-    this.southAfricaNidMatch2 = southAfricaNidMatch2;
-  }
-
-  public void setSouthAfricaNidMatch2(@javax.annotation.Nullable SouthAfricaNidMatch2Input southAfricaNidMatch2) {
-    this.southAfricaNidMatch2 = JsonNullable.<SouthAfricaNidMatch2Input>of(southAfricaNidMatch2);
   }
 
 
@@ -871,38 +713,6 @@ public class ProviderInput {
   }
 
 
-  public ProviderInput nigeriaNinMatch2(@javax.annotation.Nullable NigeriaNinMatch2Input nigeriaNinMatch2) {
-    this.nigeriaNinMatch2 = JsonNullable.<NigeriaNinMatch2Input>of(nigeriaNinMatch2);
-    return this;
-  }
-
-  /**
-   * Input for the &#x60;nigeria-nin-match-2&#x60; provider
-   * @return nigeriaNinMatch2
-   */
-  @javax.annotation.Nullable
-  @JsonIgnore
-  public NigeriaNinMatch2Input getNigeriaNinMatch2() {
-        return nigeriaNinMatch2.orElse(null);
-  }
-
-  @JsonProperty(value = JSON_PROPERTY_NIGERIA_NIN_MATCH2, required = false)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public JsonNullable<NigeriaNinMatch2Input> getNigeriaNinMatch2_JsonNullable() {
-    return nigeriaNinMatch2;
-  }
-  
-  @JsonProperty(JSON_PROPERTY_NIGERIA_NIN_MATCH2)
-  public void setNigeriaNinMatch2_JsonNullable(JsonNullable<NigeriaNinMatch2Input> nigeriaNinMatch2) {
-    this.nigeriaNinMatch2 = nigeriaNinMatch2;
-  }
-
-  public void setNigeriaNinMatch2(@javax.annotation.Nullable NigeriaNinMatch2Input nigeriaNinMatch2) {
-    this.nigeriaNinMatch2 = JsonNullable.<NigeriaNinMatch2Input>of(nigeriaNinMatch2);
-  }
-
-
   public ProviderInput ugandaNidMatch2(@javax.annotation.Nullable UgandaNidMatch2Input ugandaNidMatch2) {
     this.ugandaNidMatch2 = JsonNullable.<UgandaNidMatch2Input>of(ugandaNidMatch2);
     return this;
@@ -932,38 +742,6 @@ public class ProviderInput {
 
   public void setUgandaNidMatch2(@javax.annotation.Nullable UgandaNidMatch2Input ugandaNidMatch2) {
     this.ugandaNidMatch2 = JsonNullable.<UgandaNidMatch2Input>of(ugandaNidMatch2);
-  }
-
-
-  public ProviderInput nigeriaNinLookup(@javax.annotation.Nullable NigeriaNinInput nigeriaNinLookup) {
-    this.nigeriaNinLookup = JsonNullable.<NigeriaNinInput>of(nigeriaNinLookup);
-    return this;
-  }
-
-  /**
-   * Input for the &#x60;nigeria-nin-lookup&#x60; provider
-   * @return nigeriaNinLookup
-   */
-  @javax.annotation.Nullable
-  @JsonIgnore
-  public NigeriaNinInput getNigeriaNinLookup() {
-        return nigeriaNinLookup.orElse(null);
-  }
-
-  @JsonProperty(value = JSON_PROPERTY_NIGERIA_NIN_LOOKUP, required = false)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public JsonNullable<NigeriaNinInput> getNigeriaNinLookup_JsonNullable() {
-    return nigeriaNinLookup;
-  }
-  
-  @JsonProperty(JSON_PROPERTY_NIGERIA_NIN_LOOKUP)
-  public void setNigeriaNinLookup_JsonNullable(JsonNullable<NigeriaNinInput> nigeriaNinLookup) {
-    this.nigeriaNinLookup = nigeriaNinLookup;
-  }
-
-  public void setNigeriaNinLookup(@javax.annotation.Nullable NigeriaNinInput nigeriaNinLookup) {
-    this.nigeriaNinLookup = JsonNullable.<NigeriaNinInput>of(nigeriaNinLookup);
   }
 
 
@@ -2169,20 +1947,14 @@ public class ProviderInput {
         equalsNullable(this.evrotrust, providerInput.evrotrust) &&
         equalsNullable(this.indonesiaDukcapilMatch, providerInput.indonesiaDukcapilMatch) &&
         equalsNullable(this.mexicoCurpLookup, providerInput.mexicoCurpLookup) &&
-        equalsNullable(this.southAfricaNidLookup, providerInput.southAfricaNidLookup) &&
-        equalsNullable(this.kenyaNidLookup, providerInput.kenyaNidLookup) &&
-        equalsNullable(this.kenyaNidMatch2, providerInput.kenyaNidMatch2) &&
         equalsNullable(this.kenyaNidLookup2, providerInput.kenyaNidLookup2) &&
         equalsNullable(this.southAfricaNidLookup2, providerInput.southAfricaNidLookup2) &&
-        equalsNullable(this.southAfricaNidMatch2, providerInput.southAfricaNidMatch2) &&
         equalsNullable(this.nigeriaNinLookup2, providerInput.nigeriaNinLookup2) &&
         equalsNullable(this.nigeriaNinLookup3, providerInput.nigeriaNinLookup3) &&
         equalsNullable(this.kenyaNidLookup3, providerInput.kenyaNidLookup3) &&
         equalsNullable(this.coteDivoireNidLookup2, providerInput.coteDivoireNidLookup2) &&
         equalsNullable(this.zimbabweNidLookup2, providerInput.zimbabweNidLookup2) &&
-        equalsNullable(this.nigeriaNinMatch2, providerInput.nigeriaNinMatch2) &&
         equalsNullable(this.ugandaNidMatch2, providerInput.ugandaNidMatch2) &&
-        equalsNullable(this.nigeriaNinLookup, providerInput.nigeriaNinLookup) &&
         equalsNullable(this.indiaDigilockerAadhaarMatch, providerInput.indiaDigilockerAadhaarMatch) &&
         equalsNullable(this.indiaPanLookup, providerInput.indiaPanLookup) &&
         equalsNullable(this.koreaTelcoMatch, providerInput.koreaTelcoMatch) &&
@@ -2228,7 +2000,7 @@ public class ProviderInput {
 
   @Override
   public int hashCode() {
-    return Objects.hash(hashCodeNullable(trinsicMockOutput), hashCodeNullable(indonesiaNikLookup), hashCodeNullable(chinaResidentIdMatch), hashCodeNullable(evrotrust), hashCodeNullable(indonesiaDukcapilMatch), hashCodeNullable(mexicoCurpLookup), hashCodeNullable(southAfricaNidLookup), hashCodeNullable(kenyaNidLookup), hashCodeNullable(kenyaNidMatch2), hashCodeNullable(kenyaNidLookup2), hashCodeNullable(southAfricaNidLookup2), hashCodeNullable(southAfricaNidMatch2), hashCodeNullable(nigeriaNinLookup2), hashCodeNullable(nigeriaNinLookup3), hashCodeNullable(kenyaNidLookup3), hashCodeNullable(coteDivoireNidLookup2), hashCodeNullable(zimbabweNidLookup2), hashCodeNullable(nigeriaNinMatch2), hashCodeNullable(ugandaNidMatch2), hashCodeNullable(nigeriaNinLookup), hashCodeNullable(indiaDigilockerAadhaarMatch), hashCodeNullable(indiaPanLookup), hashCodeNullable(koreaTelcoMatch), hashCodeNullable(brazilCpfLookup), hashCodeNullable(brazilDigitalCnh), hashCodeNullable(jordanSanad), hashCodeNullable(philippinesPhilsysMatch), hashCodeNullable(philippinesPhysicalNationalIdQr), hashCodeNullable(philippinesDigitalNationalIdQr), hashCodeNullable(smartId), hashCodeNullable(mobileId), hashCodeNullable(netherlandsIdin), hashCodeNullable(finnishTrustNetwork), hashCodeNullable(czechBankId), hashCodeNullable(australiaConnectId), hashCodeNullable(italySpid), hashCodeNullable(googleWallet), hashCodeNullable(appleWallet), hashCodeNullable(samsungWallet), hashCodeNullable(franceIdentite), hashCodeNullable(moldovaEvoWallet), hashCodeNullable(germanyEudiSandbox), hashCodeNullable(denmarkAltid), hashCodeNullable(austriaValeraEudiSandbox), hashCodeNullable(netherlandsEudiSandbox), hashCodeNullable(polandMobywatelMatch), hashCodeNullable(boliviaCiLookup), hashCodeNullable(colombiaCcLookup), hashCodeNullable(elSalvadorDuiLookup), hashCodeNullable(guatemalaCuiLookup), hashCodeNullable(panamaCedulaLookup), hashCodeNullable(peruDniLookup), hashCodeNullable(ukEvisaLookup), hashCodeNullable(usaArizonaWallet), hashCodeNullable(usaCaliforniaDmv), hashCodeNullable(trinsicTestDatabaseLookup), hashCodeNullable(trinsicTestSubProviders));
+    return Objects.hash(hashCodeNullable(trinsicMockOutput), hashCodeNullable(indonesiaNikLookup), hashCodeNullable(chinaResidentIdMatch), hashCodeNullable(evrotrust), hashCodeNullable(indonesiaDukcapilMatch), hashCodeNullable(mexicoCurpLookup), hashCodeNullable(kenyaNidLookup2), hashCodeNullable(southAfricaNidLookup2), hashCodeNullable(nigeriaNinLookup2), hashCodeNullable(nigeriaNinLookup3), hashCodeNullable(kenyaNidLookup3), hashCodeNullable(coteDivoireNidLookup2), hashCodeNullable(zimbabweNidLookup2), hashCodeNullable(ugandaNidMatch2), hashCodeNullable(indiaDigilockerAadhaarMatch), hashCodeNullable(indiaPanLookup), hashCodeNullable(koreaTelcoMatch), hashCodeNullable(brazilCpfLookup), hashCodeNullable(brazilDigitalCnh), hashCodeNullable(jordanSanad), hashCodeNullable(philippinesPhilsysMatch), hashCodeNullable(philippinesPhysicalNationalIdQr), hashCodeNullable(philippinesDigitalNationalIdQr), hashCodeNullable(smartId), hashCodeNullable(mobileId), hashCodeNullable(netherlandsIdin), hashCodeNullable(finnishTrustNetwork), hashCodeNullable(czechBankId), hashCodeNullable(australiaConnectId), hashCodeNullable(italySpid), hashCodeNullable(googleWallet), hashCodeNullable(appleWallet), hashCodeNullable(samsungWallet), hashCodeNullable(franceIdentite), hashCodeNullable(moldovaEvoWallet), hashCodeNullable(germanyEudiSandbox), hashCodeNullable(denmarkAltid), hashCodeNullable(austriaValeraEudiSandbox), hashCodeNullable(netherlandsEudiSandbox), hashCodeNullable(polandMobywatelMatch), hashCodeNullable(boliviaCiLookup), hashCodeNullable(colombiaCcLookup), hashCodeNullable(elSalvadorDuiLookup), hashCodeNullable(guatemalaCuiLookup), hashCodeNullable(panamaCedulaLookup), hashCodeNullable(peruDniLookup), hashCodeNullable(ukEvisaLookup), hashCodeNullable(usaArizonaWallet), hashCodeNullable(usaCaliforniaDmv), hashCodeNullable(trinsicTestDatabaseLookup), hashCodeNullable(trinsicTestSubProviders));
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -2248,20 +2020,14 @@ public class ProviderInput {
     sb.append("    evrotrust: ").append(toIndentedString(evrotrust)).append("\n");
     sb.append("    indonesiaDukcapilMatch: ").append(toIndentedString(indonesiaDukcapilMatch)).append("\n");
     sb.append("    mexicoCurpLookup: ").append(toIndentedString(mexicoCurpLookup)).append("\n");
-    sb.append("    southAfricaNidLookup: ").append(toIndentedString(southAfricaNidLookup)).append("\n");
-    sb.append("    kenyaNidLookup: ").append(toIndentedString(kenyaNidLookup)).append("\n");
-    sb.append("    kenyaNidMatch2: ").append(toIndentedString(kenyaNidMatch2)).append("\n");
     sb.append("    kenyaNidLookup2: ").append(toIndentedString(kenyaNidLookup2)).append("\n");
     sb.append("    southAfricaNidLookup2: ").append(toIndentedString(southAfricaNidLookup2)).append("\n");
-    sb.append("    southAfricaNidMatch2: ").append(toIndentedString(southAfricaNidMatch2)).append("\n");
     sb.append("    nigeriaNinLookup2: ").append(toIndentedString(nigeriaNinLookup2)).append("\n");
     sb.append("    nigeriaNinLookup3: ").append(toIndentedString(nigeriaNinLookup3)).append("\n");
     sb.append("    kenyaNidLookup3: ").append(toIndentedString(kenyaNidLookup3)).append("\n");
     sb.append("    coteDivoireNidLookup2: ").append(toIndentedString(coteDivoireNidLookup2)).append("\n");
     sb.append("    zimbabweNidLookup2: ").append(toIndentedString(zimbabweNidLookup2)).append("\n");
-    sb.append("    nigeriaNinMatch2: ").append(toIndentedString(nigeriaNinMatch2)).append("\n");
     sb.append("    ugandaNidMatch2: ").append(toIndentedString(ugandaNidMatch2)).append("\n");
-    sb.append("    nigeriaNinLookup: ").append(toIndentedString(nigeriaNinLookup)).append("\n");
     sb.append("    indiaDigilockerAadhaarMatch: ").append(toIndentedString(indiaDigilockerAadhaarMatch)).append("\n");
     sb.append("    indiaPanLookup: ").append(toIndentedString(indiaPanLookup)).append("\n");
     sb.append("    koreaTelcoMatch: ").append(toIndentedString(koreaTelcoMatch)).append("\n");
@@ -2373,21 +2139,6 @@ public class ProviderInput {
       joiner.add(getMexicoCurpLookup().toUrlQueryString(prefix + "mexico-curp-lookup" + suffix));
     }
 
-    // add `south-africa-nid-lookup` to the URL query string
-    if (getSouthAfricaNidLookup() != null) {
-      joiner.add(getSouthAfricaNidLookup().toUrlQueryString(prefix + "south-africa-nid-lookup" + suffix));
-    }
-
-    // add `kenya-nid-lookup` to the URL query string
-    if (getKenyaNidLookup() != null) {
-      joiner.add(getKenyaNidLookup().toUrlQueryString(prefix + "kenya-nid-lookup" + suffix));
-    }
-
-    // add `kenya-nid-match-2` to the URL query string
-    if (getKenyaNidMatch2() != null) {
-      joiner.add(getKenyaNidMatch2().toUrlQueryString(prefix + "kenya-nid-match-2" + suffix));
-    }
-
     // add `kenya-nid-lookup-2` to the URL query string
     if (getKenyaNidLookup2() != null) {
       joiner.add(getKenyaNidLookup2().toUrlQueryString(prefix + "kenya-nid-lookup-2" + suffix));
@@ -2396,11 +2147,6 @@ public class ProviderInput {
     // add `south-africa-nid-lookup-2` to the URL query string
     if (getSouthAfricaNidLookup2() != null) {
       joiner.add(getSouthAfricaNidLookup2().toUrlQueryString(prefix + "south-africa-nid-lookup-2" + suffix));
-    }
-
-    // add `south-africa-nid-match-2` to the URL query string
-    if (getSouthAfricaNidMatch2() != null) {
-      joiner.add(getSouthAfricaNidMatch2().toUrlQueryString(prefix + "south-africa-nid-match-2" + suffix));
     }
 
     // add `nigeria-nin-lookup-2` to the URL query string
@@ -2428,19 +2174,9 @@ public class ProviderInput {
       joiner.add(getZimbabweNidLookup2().toUrlQueryString(prefix + "zimbabwe-nid-lookup-2" + suffix));
     }
 
-    // add `nigeria-nin-match-2` to the URL query string
-    if (getNigeriaNinMatch2() != null) {
-      joiner.add(getNigeriaNinMatch2().toUrlQueryString(prefix + "nigeria-nin-match-2" + suffix));
-    }
-
     // add `uganda-nid-match-2` to the URL query string
     if (getUgandaNidMatch2() != null) {
       joiner.add(getUgandaNidMatch2().toUrlQueryString(prefix + "uganda-nid-match-2" + suffix));
-    }
-
-    // add `nigeria-nin-lookup` to the URL query string
-    if (getNigeriaNinLookup() != null) {
-      joiner.add(getNigeriaNinLookup().toUrlQueryString(prefix + "nigeria-nin-lookup" + suffix));
     }
 
     // add `india-digilocker-aadhaar-match` to the URL query string

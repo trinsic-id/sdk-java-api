@@ -36,7 +36,7 @@ import id.trinsic.ApiClient;
   SubmitNativeChallengeResponseRequest.JSON_PROPERTY_RESULTS_ACCESS_KEY,
   SubmitNativeChallengeResponseRequest.JSON_PROPERTY_RESPONSE_TOKEN
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class SubmitNativeChallengeResponseRequest {
   public static final String JSON_PROPERTY_RESULTS_ACCESS_KEY = "resultsAccessKey";
   @javax.annotation.Nonnull
@@ -79,7 +79,7 @@ public class SubmitNativeChallengeResponseRequest {
   }
 
   /**
-   * The response token retrieved from a Trinsic UI SDK&#39;s performMdlExchange() call.
+   * The response token retrieved from a Trinsic UI SDK&#39;s performNativeChallenge() call.
    * @return responseToken
    */
   @javax.annotation.Nonnull

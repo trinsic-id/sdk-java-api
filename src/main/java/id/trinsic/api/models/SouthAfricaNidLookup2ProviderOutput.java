@@ -38,6 +38,7 @@ import id.trinsic.ApiClient;
  * Exposed properties for the &#x60;south-africa-nid-lookup-2&#x60; Provider which do not directly map to the normalized IdentityData model.
  */
 @JsonPropertyOrder({
+  SouthAfricaNidLookup2ProviderOutput.JSON_PROPERTY_ISSUING_COUNTRY,
   SouthAfricaNidLookup2ProviderOutput.JSON_PROPERTY_NATIONAL_ID_NUMBER,
   SouthAfricaNidLookup2ProviderOutput.JSON_PROPERTY_CITIZENSHIP_STATUS,
   SouthAfricaNidLookup2ProviderOutput.JSON_PROPERTY_FIRST_NAME,
@@ -49,8 +50,11 @@ import id.trinsic.ApiClient;
   SouthAfricaNidLookup2ProviderOutput.JSON_PROPERTY_DATE_OF_DEATH,
   SouthAfricaNidLookup2ProviderOutput.JSON_PROPERTY_BIRTH_COUNTRY
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class SouthAfricaNidLookup2ProviderOutput {
+  public static final String JSON_PROPERTY_ISSUING_COUNTRY = "issuingCountry";
+  private JsonNullable<String> issuingCountry = JsonNullable.<String>undefined();
+
   public static final String JSON_PROPERTY_NATIONAL_ID_NUMBER = "nationalIdNumber";
   private JsonNullable<String> nationalIdNumber = JsonNullable.<String>undefined();
 
@@ -83,6 +87,38 @@ public class SouthAfricaNidLookup2ProviderOutput {
 
   public SouthAfricaNidLookup2ProviderOutput() { 
   }
+
+  public SouthAfricaNidLookup2ProviderOutput issuingCountry(@javax.annotation.Nullable String issuingCountry) {
+    this.issuingCountry = JsonNullable.<String>of(issuingCountry);
+    return this;
+  }
+
+  /**
+   * Country of the identity registry, as an ISO 3166-1 alpha-2 code.
+   * @return issuingCountry
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public String getIssuingCountry() {
+        return issuingCountry.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_ISSUING_COUNTRY, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<String> getIssuingCountry_JsonNullable() {
+    return issuingCountry;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_ISSUING_COUNTRY)
+  public void setIssuingCountry_JsonNullable(JsonNullable<String> issuingCountry) {
+    this.issuingCountry = issuingCountry;
+  }
+
+  public void setIssuingCountry(@javax.annotation.Nullable String issuingCountry) {
+    this.issuingCountry = JsonNullable.<String>of(issuingCountry);
+  }
+
 
   public SouthAfricaNidLookup2ProviderOutput nationalIdNumber(@javax.annotation.Nullable String nationalIdNumber) {
     this.nationalIdNumber = JsonNullable.<String>of(nationalIdNumber);
@@ -416,7 +452,8 @@ public class SouthAfricaNidLookup2ProviderOutput {
       return false;
     }
     SouthAfricaNidLookup2ProviderOutput southAfricaNidLookup2ProviderOutput = (SouthAfricaNidLookup2ProviderOutput) o;
-    return equalsNullable(this.nationalIdNumber, southAfricaNidLookup2ProviderOutput.nationalIdNumber) &&
+    return equalsNullable(this.issuingCountry, southAfricaNidLookup2ProviderOutput.issuingCountry) &&
+        equalsNullable(this.nationalIdNumber, southAfricaNidLookup2ProviderOutput.nationalIdNumber) &&
         equalsNullable(this.citizenshipStatus, southAfricaNidLookup2ProviderOutput.citizenshipStatus) &&
         equalsNullable(this.firstName, southAfricaNidLookup2ProviderOutput.firstName) &&
         equalsNullable(this.familyName, southAfricaNidLookup2ProviderOutput.familyName) &&
@@ -434,7 +471,7 @@ public class SouthAfricaNidLookup2ProviderOutput {
 
   @Override
   public int hashCode() {
-    return Objects.hash(hashCodeNullable(nationalIdNumber), hashCodeNullable(citizenshipStatus), hashCodeNullable(firstName), hashCodeNullable(familyName), hashCodeNullable(fullName), hashCodeNullable(sex), hashCodeNullable(dateOfBirth), hashCodeNullable(nationality), hashCodeNullable(dateOfDeath), hashCodeNullable(birthCountry));
+    return Objects.hash(hashCodeNullable(issuingCountry), hashCodeNullable(nationalIdNumber), hashCodeNullable(citizenshipStatus), hashCodeNullable(firstName), hashCodeNullable(familyName), hashCodeNullable(fullName), hashCodeNullable(sex), hashCodeNullable(dateOfBirth), hashCodeNullable(nationality), hashCodeNullable(dateOfDeath), hashCodeNullable(birthCountry));
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -448,6 +485,7 @@ public class SouthAfricaNidLookup2ProviderOutput {
   public String toString() {
     StringBuilder sb = new StringBuilder();
     sb.append("class SouthAfricaNidLookup2ProviderOutput {\n");
+    sb.append("    issuingCountry: ").append(toIndentedString(issuingCountry)).append("\n");
     sb.append("    nationalIdNumber: ").append(toIndentedString(nationalIdNumber)).append("\n");
     sb.append("    citizenshipStatus: ").append(toIndentedString(citizenshipStatus)).append("\n");
     sb.append("    firstName: ").append(toIndentedString(firstName)).append("\n");
@@ -501,6 +539,11 @@ public class SouthAfricaNidLookup2ProviderOutput {
     }
 
     StringJoiner joiner = new StringJoiner("&");
+
+    // add `issuingCountry` to the URL query string
+    if (getIssuingCountry() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%sissuingCountry%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getIssuingCountry()))));
+    }
 
     // add `nationalIdNumber` to the URL query string
     if (getNationalIdNumber() != null) {

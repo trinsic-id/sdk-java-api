@@ -23,7 +23,6 @@ import id.trinsic.api.models.AppleWalletProviderOutput;
 import id.trinsic.api.models.AudkenniProviderOutput;
 import id.trinsic.api.models.AustriaHandySignaturProviderOutput;
 import id.trinsic.api.models.AustriaValeraEudiSandboxProviderOutput;
-import id.trinsic.api.models.BelgiumIdCardProviderOutput;
 import id.trinsic.api.models.BoliviaCiProviderOutput;
 import id.trinsic.api.models.BrazilCnhProviderOutput;
 import id.trinsic.api.models.BrazilCpfProviderOutput;
@@ -34,25 +33,23 @@ import id.trinsic.api.models.ConnectIdProviderOutput;
 import id.trinsic.api.models.CoteDIvoireNidLookup2ProviderOutput;
 import id.trinsic.api.models.CzechBankIdProviderOutput;
 import id.trinsic.api.models.CzechMojeIdProviderOutput;
-import id.trinsic.api.models.CzechiaMojeIdProviderOutput;
 import id.trinsic.api.models.DenmarkAltIdProviderOutput;
+import id.trinsic.api.models.DigidentityProviderOutput;
 import id.trinsic.api.models.DigilockerAadhaarProviderOutput;
 import id.trinsic.api.models.DiiaProviderOutput;
 import id.trinsic.api.models.ElSalvadorDuiProviderOutput;
-import id.trinsic.api.models.EstoniaIdCardProviderOutput;
 import id.trinsic.api.models.EudiReferenceWalletProviderOutput;
 import id.trinsic.api.models.EvrotrustProviderOutput;
 import id.trinsic.api.models.FaydaProviderOutput;
-import id.trinsic.api.models.FinlandIdCardProviderOutput;
 import id.trinsic.api.models.FinnishTrustNetworkProviderOutput;
 import id.trinsic.api.models.FranceIdentiteProviderOutput;
-import id.trinsic.api.models.FrejaIndirectProviderOutput;
 import id.trinsic.api.models.FrejaProviderOutput;
 import id.trinsic.api.models.FrenchNumeriqueProviderOutput;
 import id.trinsic.api.models.GermanyEudiSandboxProviderOutput;
 import id.trinsic.api.models.GoogleWalletProviderOutput;
 import id.trinsic.api.models.GuatemalaCuiProviderOutput;
 import id.trinsic.api.models.IdemiaMobileIdProviderOutput;
+import id.trinsic.api.models.IndiaDigilockerAadhaarFetchProviderOutput;
 import id.trinsic.api.models.IndiaDigilockerAadhaarMatchProviderOutput;
 import id.trinsic.api.models.IndiaPanLookupProviderOutput;
 import id.trinsic.api.models.IndonesiaDukcapilMatchProviderOutput;
@@ -63,13 +60,9 @@ import id.trinsic.api.models.ItsmeProviderOutput;
 import id.trinsic.api.models.JapanMyNumberProviderOutput;
 import id.trinsic.api.models.KenyaNidLookup2ProviderOutput;
 import id.trinsic.api.models.KenyaNidLookup3ProviderOutput;
-import id.trinsic.api.models.KenyaNidMatch2ProviderOutput;
 import id.trinsic.api.models.KoreaTelcoMatchProviderOutput;
 import id.trinsic.api.models.LaWalletProviderOutput;
 import id.trinsic.api.models.LatviaEparakstsMobileProviderOutput;
-import id.trinsic.api.models.LatviaEparakstsProviderOutput;
-import id.trinsic.api.models.LithuaniaIdCardProviderOutput;
-import id.trinsic.api.models.LloydsSmartIdProviderOutput;
 import id.trinsic.api.models.MexicoCurpProviderOutput;
 import id.trinsic.api.models.MitIdProviderOutput;
 import id.trinsic.api.models.MobileIdProviderOutput;
@@ -78,7 +71,6 @@ import id.trinsic.api.models.NetherlandsEudiSandboxProviderOutput;
 import id.trinsic.api.models.NetherlandsIdinProviderOutput;
 import id.trinsic.api.models.NigeriaNinLookup2ProviderOutput;
 import id.trinsic.api.models.NigeriaNinLookup3ProviderOutput;
-import id.trinsic.api.models.NigeriaNinMatch2ProviderOutput;
 import id.trinsic.api.models.NorwegianBankIdProviderOutput;
 import id.trinsic.api.models.OneIdProviderOutput;
 import id.trinsic.api.models.PanamaCedulaProviderOutput;
@@ -89,25 +81,20 @@ import id.trinsic.api.models.PhilippinesPhysicalNidProviderOutput;
 import id.trinsic.api.models.PolandEdoAppProviderOutput;
 import id.trinsic.api.models.PolandMobywatelMatchProviderOutput;
 import id.trinsic.api.models.PolandMojeIdProviderOutput;
-import id.trinsic.api.models.PortugalIdCardProviderOutput;
 import id.trinsic.api.models.PostOfficeEasyIdProviderOutput;
 import id.trinsic.api.models.RevolutProviderOutput;
 import id.trinsic.api.models.SamsungWalletProviderOutput;
 import id.trinsic.api.models.SanadProviderOutput;
 import id.trinsic.api.models.SaudiArabiaNafathProviderOutput;
-import id.trinsic.api.models.SerbiaIdCardProviderOutput;
-import id.trinsic.api.models.SignzyIndiaAadhaarFetchProviderOutput;
 import id.trinsic.api.models.SingpassLoginProviderOutput;
 import id.trinsic.api.models.SingpassMyInfoProviderOutput;
 import id.trinsic.api.models.SmartIdProviderOutput;
 import id.trinsic.api.models.SouthAfricaNidLookup2ProviderOutput;
-import id.trinsic.api.models.SouthAfricaNidMatch2ProviderOutput;
 import id.trinsic.api.models.SpidProviderOutput;
 import id.trinsic.api.models.SwedenBankIdProviderOutput;
 import id.trinsic.api.models.UAEPassProviderOutput;
 import id.trinsic.api.models.UgandaNidMatch2ProviderOutput;
 import id.trinsic.api.models.UnitedKingdomEvisaProviderOutput;
-import id.trinsic.api.models.YotiDeeplinkProviderOutput;
 import id.trinsic.api.models.YotiProviderOutput;
 import id.trinsic.api.models.ZimbabweNidLookup2ProviderOutput;
 import java.util.Arrays;
@@ -142,43 +129,11 @@ class ProviderOutputTest {
     }
 
     /**
-     * Test the property 'aBeIdLogin'
-     */
-    @Test
-    void aBeIdLoginTest() {
-        // TODO: test aBeIdLogin
-    }
-
-    /**
      * Test the property 'aEdoappEidLogin'
      */
     @Test
     void aEdoappEidLoginTest() {
         // TODO: test aEdoappEidLogin
-    }
-
-    /**
-     * Test the property 'aEeWebEidLogin'
-     */
-    @Test
-    void aEeWebEidLoginTest() {
-        // TODO: test aEeWebEidLogin
-    }
-
-    /**
-     * Test the property 'aFiIdLogin'
-     */
-    @Test
-    void aFiIdLoginTest() {
-        // TODO: test aFiIdLogin
-    }
-
-    /**
-     * Test the property 'aFrejaEidLogin'
-     */
-    @Test
-    void aFrejaEidLoginTest() {
-        // TODO: test aFrejaEidLogin
     }
 
     /**
@@ -190,22 +145,6 @@ class ProviderOutputTest {
     }
 
     /**
-     * Test the property 'aLtIdLogin'
-     */
-    @Test
-    void aLtIdLoginTest() {
-        // TODO: test aLtIdLogin
-    }
-
-    /**
-     * Test the property 'aLvEparakstsIdLogin'
-     */
-    @Test
-    void aLvEparakstsIdLoginTest() {
-        // TODO: test aLvEparakstsIdLogin
-    }
-
-    /**
      * Test the property 'aLvEparakstsMobileLogin'
      */
     @Test
@@ -214,35 +153,11 @@ class ProviderOutputTest {
     }
 
     /**
-     * Test the property 'aMojeid'
-     */
-    @Test
-    void aMojeidTest() {
-        // TODO: test aMojeid
-    }
-
-    /**
      * Test the property 'aPlMojeidLogin'
      */
     @Test
     void aPlMojeidLoginTest() {
         // TODO: test aPlMojeidLogin
-    }
-
-    /**
-     * Test the property 'aPtIdLogin'
-     */
-    @Test
-    void aPtIdLoginTest() {
-        // TODO: test aPtIdLogin
-    }
-
-    /**
-     * Test the property 'aRsIdLogin'
-     */
-    @Test
-    void aRsIdLoginTest() {
-        // TODO: test aRsIdLogin
     }
 
     /**
@@ -339,6 +254,14 @@ class ProviderOutputTest {
     @Test
     void denmarkAltidTest() {
         // TODO: test denmarkAltid
+    }
+
+    /**
+     * Test the property 'digidentity'
+     */
+    @Test
+    void digidentityTest() {
+        // TODO: test digidentity
     }
 
     /**
@@ -566,27 +489,11 @@ class ProviderOutputTest {
     }
 
     /**
-     * Test the property 'kenyaNidMatch2'
-     */
-    @Test
-    void kenyaNidMatch2Test() {
-        // TODO: test kenyaNidMatch2
-    }
-
-    /**
      * Test the property 'koreaTelcoMatch'
      */
     @Test
     void koreaTelcoMatchTest() {
         // TODO: test koreaTelcoMatch
-    }
-
-    /**
-     * Test the property 'lloydsSmartId'
-     */
-    @Test
-    void lloydsSmartIdTest() {
-        // TODO: test lloydsSmartId
     }
 
     /**
@@ -635,14 +542,6 @@ class ProviderOutputTest {
     @Test
     void nigeriaNinLookup3Test() {
         // TODO: test nigeriaNinLookup3
-    }
-
-    /**
-     * Test the property 'nigeriaNinMatch2'
-     */
-    @Test
-    void nigeriaNinMatch2Test() {
-        // TODO: test nigeriaNinMatch2
     }
 
     /**
@@ -766,14 +665,6 @@ class ProviderOutputTest {
     }
 
     /**
-     * Test the property 'southAfricaNidMatch2'
-     */
-    @Test
-    void southAfricaNidMatch2Test() {
-        // TODO: test southAfricaNidMatch2
-    }
-
-    /**
      * Test the property 'uaePass'
      */
     @Test
@@ -822,6 +713,22 @@ class ProviderOutputTest {
     }
 
     /**
+     * Test the property 'usaArkansasMobileId'
+     */
+    @Test
+    void usaArkansasMobileIdTest() {
+        // TODO: test usaArkansasMobileId
+    }
+
+    /**
+     * Test the property 'usaKentuckyMobileId'
+     */
+    @Test
+    void usaKentuckyMobileIdTest() {
+        // TODO: test usaKentuckyMobileId
+    }
+
+    /**
      * Test the property 'usaLouisianaWallet'
      */
     @Test
@@ -838,6 +745,14 @@ class ProviderOutputTest {
     }
 
     /**
+     * Test the property 'usaWestVirginiaMobileId'
+     */
+    @Test
+    void usaWestVirginiaMobileIdTest() {
+        // TODO: test usaWestVirginiaMobileId
+    }
+
+    /**
      * Test the property 'netherlandsIdin'
      */
     @Test
@@ -851,14 +766,6 @@ class ProviderOutputTest {
     @Test
     void yotiTest() {
         // TODO: test yoti
-    }
-
-    /**
-     * Test the property 'yotiDeeplink'
-     */
-    @Test
-    void yotiDeeplinkTest() {
-        // TODO: test yotiDeeplink
     }
 
     /**

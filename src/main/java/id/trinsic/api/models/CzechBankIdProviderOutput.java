@@ -77,7 +77,7 @@ import id.trinsic.ApiClient;
   CzechBankIdProviderOutput.JSON_PROPERTY_LOCALE,
   CzechBankIdProviderOutput.JSON_PROPERTY_TITLES
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class CzechBankIdProviderOutput {
   public static final String JSON_PROPERTY_SUBJECT_IDENTIFIER = "subjectIdentifier";
   private JsonNullable<String> subjectIdentifier = JsonNullable.<String>undefined();
@@ -104,7 +104,7 @@ public class CzechBankIdProviderOutput {
   private JsonNullable<String> gender = JsonNullable.<String>undefined();
 
   public static final String JSON_PROPERTY_DATE_OF_BIRTH = "dateOfBirth";
-  private JsonNullable<String> dateOfBirth = JsonNullable.<String>undefined();
+  private JsonNullable<LocalDate> dateOfBirth = JsonNullable.<LocalDate>undefined();
 
   public static final String JSON_PROPERTY_BIRTH_NUMBER = "birthNumber";
   private JsonNullable<String> birthNumber = JsonNullable.<String>undefined();
@@ -431,35 +431,35 @@ public class CzechBankIdProviderOutput {
   }
 
 
-  public CzechBankIdProviderOutput dateOfBirth(@javax.annotation.Nullable String dateOfBirth) {
-    this.dateOfBirth = JsonNullable.<String>of(dateOfBirth);
+  public CzechBankIdProviderOutput dateOfBirth(@javax.annotation.Nullable LocalDate dateOfBirth) {
+    this.dateOfBirth = JsonNullable.<LocalDate>of(dateOfBirth);
     return this;
   }
 
   /**
-   * The individual&#39;s date of birth.              This is a string because the value may have reduced precision, such as only a year.
+   * The individual&#39;s date of birth in YYYY-MM-DD format.
    * @return dateOfBirth
    */
   @javax.annotation.Nullable
   @JsonIgnore
-  public String getDateOfBirth() {
+  public LocalDate getDateOfBirth() {
         return dateOfBirth.orElse(null);
   }
 
   @JsonProperty(value = JSON_PROPERTY_DATE_OF_BIRTH, required = false)
   @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
 
-  public JsonNullable<String> getDateOfBirth_JsonNullable() {
+  public JsonNullable<LocalDate> getDateOfBirth_JsonNullable() {
     return dateOfBirth;
   }
   
   @JsonProperty(JSON_PROPERTY_DATE_OF_BIRTH)
-  public void setDateOfBirth_JsonNullable(JsonNullable<String> dateOfBirth) {
+  public void setDateOfBirth_JsonNullable(JsonNullable<LocalDate> dateOfBirth) {
     this.dateOfBirth = dateOfBirth;
   }
 
-  public void setDateOfBirth(@javax.annotation.Nullable String dateOfBirth) {
-    this.dateOfBirth = JsonNullable.<String>of(dateOfBirth);
+  public void setDateOfBirth(@javax.annotation.Nullable LocalDate dateOfBirth) {
+    this.dateOfBirth = JsonNullable.<LocalDate>of(dateOfBirth);
   }
 
 

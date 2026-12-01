@@ -18,11 +18,8 @@ import com.fasterxml.jackson.annotation.JsonProperty;
 import com.fasterxml.jackson.annotation.JsonCreator;
 import com.fasterxml.jackson.annotation.JsonTypeName;
 import com.fasterxml.jackson.annotation.JsonValue;
+import java.net.URI;
 import java.util.Arrays;
-import org.openapitools.jackson.nullable.JsonNullable;
-import com.fasterxml.jackson.annotation.JsonIgnore;
-import org.openapitools.jackson.nullable.JsonNullable;
-import java.util.NoSuchElementException;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
@@ -66,19 +63,27 @@ class SubProviderMetadataTest {
     }
 
     /**
-     * Test the property 'logoUrl'
+     * Test the property 'appLogoUrl'
      */
     @Test
-    void logoUrlTest() {
-        // TODO: test logoUrl
+    void appLogoUrlTest() {
+        // TODO: test appLogoUrl
     }
 
     /**
-     * Test the property 'darkModeLogoUrl'
+     * Test the property 'lightLogoUrl'
      */
     @Test
-    void darkModeLogoUrlTest() {
-        // TODO: test darkModeLogoUrl
+    void lightLogoUrlTest() {
+        // TODO: test lightLogoUrl
+    }
+
+    /**
+     * Test the property 'darkLogoUrl'
+     */
+    @Test
+    void darkLogoUrlTest() {
+        // TODO: test darkLogoUrl
     }
 
 }

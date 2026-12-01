@@ -114,4 +114,20 @@ class PhilippinesPhysicalNidProviderOutputTest {
         // TODO: test documentIssueDate
     }
 
+    /**
+     * Test the property 'documentNumber'
+     */
+    @Test
+    void documentNumberTest() {
+        // TODO: test documentNumber
+    }
+
+    /**
+     * Test the property 'issuingAuthority'
+     */
+    @Test
+    void issuingAuthorityTest() {
+        // TODO: test issuingAuthority
+    }
+
 }

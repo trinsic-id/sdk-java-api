@@ -39,9 +39,10 @@ import id.trinsic.ApiClient;
 @JsonPropertyOrder({
   FinnishTrustNetworkAddressOutput.JSON_PROPERTY_LOCALITY,
   FinnishTrustNetworkAddressOutput.JSON_PROPERTY_POSTAL_CODE,
-  FinnishTrustNetworkAddressOutput.JSON_PROPERTY_STREET_ADDRESS
+  FinnishTrustNetworkAddressOutput.JSON_PROPERTY_STREET_ADDRESS,
+  FinnishTrustNetworkAddressOutput.JSON_PROPERTY_COUNTRY
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class FinnishTrustNetworkAddressOutput {
   public static final String JSON_PROPERTY_LOCALITY = "locality";
   private JsonNullable<String> locality = JsonNullable.<String>undefined();
@@ -51,6 +52,9 @@ public class FinnishTrustNetworkAddressOutput {
 
   public static final String JSON_PROPERTY_STREET_ADDRESS = "streetAddress";
   private JsonNullable<String> streetAddress = JsonNullable.<String>undefined();
+
+  public static final String JSON_PROPERTY_COUNTRY = "country";
+  private JsonNullable<String> country = JsonNullable.<String>undefined();
 
   public FinnishTrustNetworkAddressOutput() { 
   }
@@ -151,6 +155,38 @@ public class FinnishTrustNetworkAddressOutput {
   }
 
 
+  public FinnishTrustNetworkAddressOutput country(@javax.annotation.Nullable String country) {
+    this.country = JsonNullable.<String>of(country);
+    return this;
+  }
+
+  /**
+   * The ISO 3166-1 alpha-2 country code of the verified individual&#39;s address.
+   * @return country
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public String getCountry() {
+        return country.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_COUNTRY, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<String> getCountry_JsonNullable() {
+    return country;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_COUNTRY)
+  public void setCountry_JsonNullable(JsonNullable<String> country) {
+    this.country = country;
+  }
+
+  public void setCountry(@javax.annotation.Nullable String country) {
+    this.country = JsonNullable.<String>of(country);
+  }
+
+
   /**
    * Return true if this FinnishTrustNetworkAddressOutput object is equal to o.
    */
@@ -165,7 +201,8 @@ public class FinnishTrustNetworkAddressOutput {
     FinnishTrustNetworkAddressOutput finnishTrustNetworkAddressOutput = (FinnishTrustNetworkAddressOutput) o;
     return equalsNullable(this.locality, finnishTrustNetworkAddressOutput.locality) &&
         equalsNullable(this.postalCode, finnishTrustNetworkAddressOutput.postalCode) &&
-        equalsNullable(this.streetAddress, finnishTrustNetworkAddressOutput.streetAddress);
+        equalsNullable(this.streetAddress, finnishTrustNetworkAddressOutput.streetAddress) &&
+        equalsNullable(this.country, finnishTrustNetworkAddressOutput.country);
   }
 
   private static <T> boolean equalsNullable(JsonNullable<T> a, JsonNullable<T> b) {
@@ -174,7 +211,7 @@ public class FinnishTrustNetworkAddressOutput {
 
   @Override
   public int hashCode() {
-    return Objects.hash(hashCodeNullable(locality), hashCodeNullable(postalCode), hashCodeNullable(streetAddress));
+    return Objects.hash(hashCodeNullable(locality), hashCodeNullable(postalCode), hashCodeNullable(streetAddress), hashCodeNullable(country));
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -191,6 +228,7 @@ public class FinnishTrustNetworkAddressOutput {
     sb.append("    locality: ").append(toIndentedString(locality)).append("\n");
     sb.append("    postalCode: ").append(toIndentedString(postalCode)).append("\n");
     sb.append("    streetAddress: ").append(toIndentedString(streetAddress)).append("\n");
+    sb.append("    country: ").append(toIndentedString(country)).append("\n");
     sb.append("}");
     return sb.toString();
   }
@@ -248,6 +286,11 @@ public class FinnishTrustNetworkAddressOutput {
     // add `streetAddress` to the URL query string
     if (getStreetAddress() != null) {
       joiner.add(String.format(java.util.Locale.ROOT, "%sstreetAddress%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getStreetAddress()))));
+    }
+
+    // add `country` to the URL query string
+    if (getCountry() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%scountry%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getCountry()))));
     }
 
     return joiner.toString();

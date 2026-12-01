@@ -41,6 +41,9 @@ import id.trinsic.ApiClient;
  * Exposed properties for the &#x60;indonesia-dukcapil-match&#x60; Provider which do not directly map to the normalized IdentityData model.
  */
 @JsonPropertyOrder({
+  IndonesiaDukcapilMatchProviderOutput.JSON_PROPERTY_LIVENESS,
+  IndonesiaDukcapilMatchProviderOutput.JSON_PROPERTY_FACE_MATCH,
+  IndonesiaDukcapilMatchProviderOutput.JSON_PROPERTY_IMAGE_AUTHENTICITY,
   IndonesiaDukcapilMatchProviderOutput.JSON_PROPERTY_NATIONAL_ID_NUMBER,
   IndonesiaDukcapilMatchProviderOutput.JSON_PROPERTY_FULL_NAME,
   IndonesiaDukcapilMatchProviderOutput.JSON_PROPERTY_DATE_OF_BIRTH,
@@ -53,8 +56,17 @@ import id.trinsic.ApiClient;
   IndonesiaDukcapilMatchProviderOutput.JSON_PROPERTY_CONSENT_GIVEN_AT,
   IndonesiaDukcapilMatchProviderOutput.JSON_PROPERTY_EMAIL
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class IndonesiaDukcapilMatchProviderOutput {
+  public static final String JSON_PROPERTY_LIVENESS = "liveness";
+  private JsonNullable<Double> liveness = JsonNullable.<Double>undefined();
+
+  public static final String JSON_PROPERTY_FACE_MATCH = "faceMatch";
+  private JsonNullable<Double> faceMatch = JsonNullable.<Double>undefined();
+
+  public static final String JSON_PROPERTY_IMAGE_AUTHENTICITY = "imageAuthenticity";
+  private JsonNullable<Double> imageAuthenticity = JsonNullable.<Double>undefined();
+
   public static final String JSON_PROPERTY_NATIONAL_ID_NUMBER = "nationalIdNumber";
   private JsonNullable<IndonesiaDukcapilMatchNationalIdNumberField> nationalIdNumber = JsonNullable.<IndonesiaDukcapilMatchNationalIdNumberField>undefined();
 
@@ -90,6 +102,102 @@ public class IndonesiaDukcapilMatchProviderOutput {
 
   public IndonesiaDukcapilMatchProviderOutput() { 
   }
+
+  public IndonesiaDukcapilMatchProviderOutput liveness(@javax.annotation.Nullable Double liveness) {
+    this.liveness = JsonNullable.<Double>of(liveness);
+    return this;
+  }
+
+  /**
+   * Liveness probability, from 0 to 1; omitted when biometrics were not performed.
+   * @return liveness
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public Double getLiveness() {
+        return liveness.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_LIVENESS, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<Double> getLiveness_JsonNullable() {
+    return liveness;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_LIVENESS)
+  public void setLiveness_JsonNullable(JsonNullable<Double> liveness) {
+    this.liveness = liveness;
+  }
+
+  public void setLiveness(@javax.annotation.Nullable Double liveness) {
+    this.liveness = JsonNullable.<Double>of(liveness);
+  }
+
+
+  public IndonesiaDukcapilMatchProviderOutput faceMatch(@javax.annotation.Nullable Double faceMatch) {
+    this.faceMatch = JsonNullable.<Double>of(faceMatch);
+    return this;
+  }
+
+  /**
+   * Face match probability, from 0 to 1; omitted when biometrics were not performed.
+   * @return faceMatch
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public Double getFaceMatch() {
+        return faceMatch.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_FACE_MATCH, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<Double> getFaceMatch_JsonNullable() {
+    return faceMatch;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_FACE_MATCH)
+  public void setFaceMatch_JsonNullable(JsonNullable<Double> faceMatch) {
+    this.faceMatch = faceMatch;
+  }
+
+  public void setFaceMatch(@javax.annotation.Nullable Double faceMatch) {
+    this.faceMatch = JsonNullable.<Double>of(faceMatch);
+  }
+
+
+  public IndonesiaDukcapilMatchProviderOutput imageAuthenticity(@javax.annotation.Nullable Double imageAuthenticity) {
+    this.imageAuthenticity = JsonNullable.<Double>of(imageAuthenticity);
+    return this;
+  }
+
+  /**
+   * Image authenticity probability, from 0 to 1; omitted when biometrics were not performed.
+   * @return imageAuthenticity
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public Double getImageAuthenticity() {
+        return imageAuthenticity.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_IMAGE_AUTHENTICITY, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<Double> getImageAuthenticity_JsonNullable() {
+    return imageAuthenticity;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_IMAGE_AUTHENTICITY)
+  public void setImageAuthenticity_JsonNullable(JsonNullable<Double> imageAuthenticity) {
+    this.imageAuthenticity = imageAuthenticity;
+  }
+
+  public void setImageAuthenticity(@javax.annotation.Nullable Double imageAuthenticity) {
+    this.imageAuthenticity = JsonNullable.<Double>of(imageAuthenticity);
+  }
+
 
   public IndonesiaDukcapilMatchProviderOutput nationalIdNumber(@javax.annotation.Nullable IndonesiaDukcapilMatchNationalIdNumberField nationalIdNumber) {
     this.nationalIdNumber = JsonNullable.<IndonesiaDukcapilMatchNationalIdNumberField>of(nationalIdNumber);
@@ -455,7 +563,10 @@ public class IndonesiaDukcapilMatchProviderOutput {
       return false;
     }
     IndonesiaDukcapilMatchProviderOutput indonesiaDukcapilMatchProviderOutput = (IndonesiaDukcapilMatchProviderOutput) o;
-    return equalsNullable(this.nationalIdNumber, indonesiaDukcapilMatchProviderOutput.nationalIdNumber) &&
+    return equalsNullable(this.liveness, indonesiaDukcapilMatchProviderOutput.liveness) &&
+        equalsNullable(this.faceMatch, indonesiaDukcapilMatchProviderOutput.faceMatch) &&
+        equalsNullable(this.imageAuthenticity, indonesiaDukcapilMatchProviderOutput.imageAuthenticity) &&
+        equalsNullable(this.nationalIdNumber, indonesiaDukcapilMatchProviderOutput.nationalIdNumber) &&
         equalsNullable(this.fullName, indonesiaDukcapilMatchProviderOutput.fullName) &&
         equalsNullable(this.dateOfBirth, indonesiaDukcapilMatchProviderOutput.dateOfBirth) &&
         equalsNullable(this.provinceCode, indonesiaDukcapilMatchProviderOutput.provinceCode) &&
@@ -474,7 +585,7 @@ public class IndonesiaDukcapilMatchProviderOutput {
 
   @Override
   public int hashCode() {
-    return Objects.hash(hashCodeNullable(nationalIdNumber), hashCodeNullable(fullName), hashCodeNullable(dateOfBirth), hashCodeNullable(provinceCode), hashCodeNullable(regencyOrCityCode), hashCodeNullable(districtCode), hashCodeNullable(sexNationalIdNumber), hashCodeNullable(serialNumber), hashCodeNullable(phoneNumber), hashCodeNullable(consentGivenAt), hashCodeNullable(email));
+    return Objects.hash(hashCodeNullable(liveness), hashCodeNullable(faceMatch), hashCodeNullable(imageAuthenticity), hashCodeNullable(nationalIdNumber), hashCodeNullable(fullName), hashCodeNullable(dateOfBirth), hashCodeNullable(provinceCode), hashCodeNullable(regencyOrCityCode), hashCodeNullable(districtCode), hashCodeNullable(sexNationalIdNumber), hashCodeNullable(serialNumber), hashCodeNullable(phoneNumber), hashCodeNullable(consentGivenAt), hashCodeNullable(email));
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -488,6 +599,9 @@ public class IndonesiaDukcapilMatchProviderOutput {
   public String toString() {
     StringBuilder sb = new StringBuilder();
     sb.append("class IndonesiaDukcapilMatchProviderOutput {\n");
+    sb.append("    liveness: ").append(toIndentedString(liveness)).append("\n");
+    sb.append("    faceMatch: ").append(toIndentedString(faceMatch)).append("\n");
+    sb.append("    imageAuthenticity: ").append(toIndentedString(imageAuthenticity)).append("\n");
     sb.append("    nationalIdNumber: ").append(toIndentedString(nationalIdNumber)).append("\n");
     sb.append("    fullName: ").append(toIndentedString(fullName)).append("\n");
     sb.append("    dateOfBirth: ").append(toIndentedString(dateOfBirth)).append("\n");
@@ -542,6 +656,21 @@ public class IndonesiaDukcapilMatchProviderOutput {
     }
 
     StringJoiner joiner = new StringJoiner("&");
+
+    // add `liveness` to the URL query string
+    if (getLiveness() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%sliveness%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getLiveness()))));
+    }
+
+    // add `faceMatch` to the URL query string
+    if (getFaceMatch() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%sfaceMatch%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getFaceMatch()))));
+    }
+
+    // add `imageAuthenticity` to the URL query string
+    if (getImageAuthenticity() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%simageAuthenticity%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getImageAuthenticity()))));
+    }
 
     // add `nationalIdNumber` to the URL query string
     if (getNationalIdNumber() != null) {

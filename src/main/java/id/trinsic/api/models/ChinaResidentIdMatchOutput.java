@@ -39,19 +39,31 @@ import id.trinsic.ApiClient;
  */
 @JsonPropertyOrder({
   ChinaResidentIdMatchOutput.JSON_PROPERTY_FULL_NAME,
+  ChinaResidentIdMatchOutput.JSON_PROPERTY_FULL_NAME_MATCH,
   ChinaResidentIdMatchOutput.JSON_PROPERTY_DATE_OF_BIRTH,
-  ChinaResidentIdMatchOutput.JSON_PROPERTY_RESIDENT_ID_NUMBER
+  ChinaResidentIdMatchOutput.JSON_PROPERTY_DATE_OF_BIRTH_MATCH,
+  ChinaResidentIdMatchOutput.JSON_PROPERTY_RESIDENT_ID_NUMBER,
+  ChinaResidentIdMatchOutput.JSON_PROPERTY_RESIDENT_ID_NUMBER_MATCH
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class ChinaResidentIdMatchOutput {
   public static final String JSON_PROPERTY_FULL_NAME = "fullName";
   private JsonNullable<String> fullName = JsonNullable.<String>undefined();
 
+  public static final String JSON_PROPERTY_FULL_NAME_MATCH = "fullNameMatch";
+  private JsonNullable<Boolean> fullNameMatch = JsonNullable.<Boolean>undefined();
+
   public static final String JSON_PROPERTY_DATE_OF_BIRTH = "dateOfBirth";
   private JsonNullable<LocalDate> dateOfBirth = JsonNullable.<LocalDate>undefined();
 
+  public static final String JSON_PROPERTY_DATE_OF_BIRTH_MATCH = "dateOfBirthMatch";
+  private JsonNullable<Boolean> dateOfBirthMatch = JsonNullable.<Boolean>undefined();
+
   public static final String JSON_PROPERTY_RESIDENT_ID_NUMBER = "residentIdNumber";
   private JsonNullable<String> residentIdNumber = JsonNullable.<String>undefined();
+
+  public static final String JSON_PROPERTY_RESIDENT_ID_NUMBER_MATCH = "residentIdNumberMatch";
+  private JsonNullable<Boolean> residentIdNumberMatch = JsonNullable.<Boolean>undefined();
 
   public ChinaResidentIdMatchOutput() { 
   }
@@ -88,6 +100,38 @@ public class ChinaResidentIdMatchOutput {
   }
 
 
+  public ChinaResidentIdMatchOutput fullNameMatch(@javax.annotation.Nullable Boolean fullNameMatch) {
+    this.fullNameMatch = JsonNullable.<Boolean>of(fullNameMatch);
+    return this;
+  }
+
+  /**
+   * Whether the submitted full name matched the authoritative record.
+   * @return fullNameMatch
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public Boolean getFullNameMatch() {
+        return fullNameMatch.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_FULL_NAME_MATCH, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<Boolean> getFullNameMatch_JsonNullable() {
+    return fullNameMatch;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_FULL_NAME_MATCH)
+  public void setFullNameMatch_JsonNullable(JsonNullable<Boolean> fullNameMatch) {
+    this.fullNameMatch = fullNameMatch;
+  }
+
+  public void setFullNameMatch(@javax.annotation.Nullable Boolean fullNameMatch) {
+    this.fullNameMatch = JsonNullable.<Boolean>of(fullNameMatch);
+  }
+
+
   public ChinaResidentIdMatchOutput dateOfBirth(@javax.annotation.Nullable LocalDate dateOfBirth) {
     this.dateOfBirth = JsonNullable.<LocalDate>of(dateOfBirth);
     return this;
@@ -117,6 +161,38 @@ public class ChinaResidentIdMatchOutput {
 
   public void setDateOfBirth(@javax.annotation.Nullable LocalDate dateOfBirth) {
     this.dateOfBirth = JsonNullable.<LocalDate>of(dateOfBirth);
+  }
+
+
+  public ChinaResidentIdMatchOutput dateOfBirthMatch(@javax.annotation.Nullable Boolean dateOfBirthMatch) {
+    this.dateOfBirthMatch = JsonNullable.<Boolean>of(dateOfBirthMatch);
+    return this;
+  }
+
+  /**
+   * Whether the submitted date of birth matched the authoritative record.
+   * @return dateOfBirthMatch
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public Boolean getDateOfBirthMatch() {
+        return dateOfBirthMatch.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_DATE_OF_BIRTH_MATCH, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<Boolean> getDateOfBirthMatch_JsonNullable() {
+    return dateOfBirthMatch;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_DATE_OF_BIRTH_MATCH)
+  public void setDateOfBirthMatch_JsonNullable(JsonNullable<Boolean> dateOfBirthMatch) {
+    this.dateOfBirthMatch = dateOfBirthMatch;
+  }
+
+  public void setDateOfBirthMatch(@javax.annotation.Nullable Boolean dateOfBirthMatch) {
+    this.dateOfBirthMatch = JsonNullable.<Boolean>of(dateOfBirthMatch);
   }
 
 
@@ -152,6 +228,38 @@ public class ChinaResidentIdMatchOutput {
   }
 
 
+  public ChinaResidentIdMatchOutput residentIdNumberMatch(@javax.annotation.Nullable Boolean residentIdNumberMatch) {
+    this.residentIdNumberMatch = JsonNullable.<Boolean>of(residentIdNumberMatch);
+    return this;
+  }
+
+  /**
+   * Whether the submitted resident ID number matched the authoritative record.
+   * @return residentIdNumberMatch
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public Boolean getResidentIdNumberMatch() {
+        return residentIdNumberMatch.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_RESIDENT_ID_NUMBER_MATCH, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<Boolean> getResidentIdNumberMatch_JsonNullable() {
+    return residentIdNumberMatch;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_RESIDENT_ID_NUMBER_MATCH)
+  public void setResidentIdNumberMatch_JsonNullable(JsonNullable<Boolean> residentIdNumberMatch) {
+    this.residentIdNumberMatch = residentIdNumberMatch;
+  }
+
+  public void setResidentIdNumberMatch(@javax.annotation.Nullable Boolean residentIdNumberMatch) {
+    this.residentIdNumberMatch = JsonNullable.<Boolean>of(residentIdNumberMatch);
+  }
+
+
   /**
    * Return true if this ChinaResidentIdMatchOutput object is equal to o.
    */
@@ -165,8 +273,11 @@ public class ChinaResidentIdMatchOutput {
     }
     ChinaResidentIdMatchOutput chinaResidentIdMatchOutput = (ChinaResidentIdMatchOutput) o;
     return equalsNullable(this.fullName, chinaResidentIdMatchOutput.fullName) &&
+        equalsNullable(this.fullNameMatch, chinaResidentIdMatchOutput.fullNameMatch) &&
         equalsNullable(this.dateOfBirth, chinaResidentIdMatchOutput.dateOfBirth) &&
-        equalsNullable(this.residentIdNumber, chinaResidentIdMatchOutput.residentIdNumber);
+        equalsNullable(this.dateOfBirthMatch, chinaResidentIdMatchOutput.dateOfBirthMatch) &&
+        equalsNullable(this.residentIdNumber, chinaResidentIdMatchOutput.residentIdNumber) &&
+        equalsNullable(this.residentIdNumberMatch, chinaResidentIdMatchOutput.residentIdNumberMatch);
   }
 
   private static <T> boolean equalsNullable(JsonNullable<T> a, JsonNullable<T> b) {
@@ -175,7 +286,7 @@ public class ChinaResidentIdMatchOutput {
 
   @Override
   public int hashCode() {
-    return Objects.hash(hashCodeNullable(fullName), hashCodeNullable(dateOfBirth), hashCodeNullable(residentIdNumber));
+    return Objects.hash(hashCodeNullable(fullName), hashCodeNullable(fullNameMatch), hashCodeNullable(dateOfBirth), hashCodeNullable(dateOfBirthMatch), hashCodeNullable(residentIdNumber), hashCodeNullable(residentIdNumberMatch));
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -190,8 +301,11 @@ public class ChinaResidentIdMatchOutput {
     StringBuilder sb = new StringBuilder();
     sb.append("class ChinaResidentIdMatchOutput {\n");
     sb.append("    fullName: ").append(toIndentedString(fullName)).append("\n");
+    sb.append("    fullNameMatch: ").append(toIndentedString(fullNameMatch)).append("\n");
     sb.append("    dateOfBirth: ").append(toIndentedString(dateOfBirth)).append("\n");
+    sb.append("    dateOfBirthMatch: ").append(toIndentedString(dateOfBirthMatch)).append("\n");
     sb.append("    residentIdNumber: ").append(toIndentedString(residentIdNumber)).append("\n");
+    sb.append("    residentIdNumberMatch: ").append(toIndentedString(residentIdNumberMatch)).append("\n");
     sb.append("}");
     return sb.toString();
   }
@@ -241,14 +355,29 @@ public class ChinaResidentIdMatchOutput {
       joiner.add(String.format(java.util.Locale.ROOT, "%sfullName%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getFullName()))));
     }
 
+    // add `fullNameMatch` to the URL query string
+    if (getFullNameMatch() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%sfullNameMatch%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getFullNameMatch()))));
+    }
+
     // add `dateOfBirth` to the URL query string
     if (getDateOfBirth() != null) {
       joiner.add(String.format(java.util.Locale.ROOT, "%sdateOfBirth%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getDateOfBirth()))));
     }
 
+    // add `dateOfBirthMatch` to the URL query string
+    if (getDateOfBirthMatch() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%sdateOfBirthMatch%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getDateOfBirthMatch()))));
+    }
+
     // add `residentIdNumber` to the URL query string
     if (getResidentIdNumber() != null) {
       joiner.add(String.format(java.util.Locale.ROOT, "%sresidentIdNumber%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getResidentIdNumber()))));
+    }
+
+    // add `residentIdNumberMatch` to the URL query string
+    if (getResidentIdNumberMatch() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%sresidentIdNumberMatch%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getResidentIdNumberMatch()))));
     }
 
     return joiner.toString();

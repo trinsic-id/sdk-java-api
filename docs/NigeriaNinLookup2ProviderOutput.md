@@ -8,6 +8,8 @@ Exposed properties for the `nigeria-nin-lookup-2` Provider which do not directly
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
+|**issuingCountry** | **String** | Country of the identity registry, as an ISO 3166-1 alpha-2 code. |  [optional] |
+|**fullName** | **String** | Full name returned by the identity registry. |  [optional] |
 |**firstName** | **String** | The first name (given name) of the ID holder. |  [optional] |
 |**middleName** | **String** | The middle name of the ID holder. |  [optional] |
 |**surname** | **String** | The surname (family name) of the ID holder. |  [optional] |

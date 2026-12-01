@@ -17,6 +17,8 @@ Exposed properties for the `philippines-physical-national-id-qr` Provider which 
 |**sex** | **String** | The sex of the individual.              Possible values: - Male - Female |  [optional] |
 |**placeOfBirth** | **String** | The place of birth of the individual as recorded on the PhilSys credential. |  [optional] |
 |**documentIssueDate** | **LocalDate** | The date the document was issued. |  [optional] |
+|**documentNumber** | **String** | The document number of the digital National ID. |  [optional] |
+|**issuingAuthority** | **String** | The issuing authority of the document. |  [optional] |
 
 
 

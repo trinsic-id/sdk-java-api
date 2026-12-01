@@ -18,6 +18,7 @@ import com.fasterxml.jackson.annotation.JsonProperty;
 import com.fasterxml.jackson.annotation.JsonCreator;
 import com.fasterxml.jackson.annotation.JsonTypeName;
 import com.fasterxml.jackson.annotation.JsonValue;
+import java.time.LocalDate;
 import java.util.Arrays;
 import org.openapitools.jackson.nullable.JsonNullable;
 import com.fasterxml.jackson.annotation.JsonIgnore;
@@ -39,6 +40,30 @@ class KoreaTelcoMatchProviderOutputTest {
     @Test
     void testKoreaTelcoMatchProviderOutput() {
         // TODO: test KoreaTelcoMatchProviderOutput
+    }
+
+    /**
+     * Test the property 'fullName'
+     */
+    @Test
+    void fullNameTest() {
+        // TODO: test fullName
+    }
+
+    /**
+     * Test the property 'dateOfBirth'
+     */
+    @Test
+    void dateOfBirthTest() {
+        // TODO: test dateOfBirth
+    }
+
+    /**
+     * Test the property 'sex'
+     */
+    @Test
+    void sexTest() {
+        // TODO: test sex
     }
 
     /**

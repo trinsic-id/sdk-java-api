@@ -19,6 +19,7 @@ import com.fasterxml.jackson.annotation.JsonCreator;
 import com.fasterxml.jackson.annotation.JsonTypeName;
 import com.fasterxml.jackson.annotation.JsonValue;
 import id.trinsic.api.models.AadhaarClaims;
+import id.trinsic.api.models.AadhaarDocumentOutput;
 import id.trinsic.api.models.AadhaarLocalizedClaims;
 import java.time.OffsetDateTime;
 import java.util.Arrays;
@@ -42,6 +43,14 @@ class DigilockerAadhaarProviderOutputTest {
     @Test
     void testDigilockerAadhaarProviderOutput() {
         // TODO: test DigilockerAadhaarProviderOutput
+    }
+
+    /**
+     * Test the property 'document'
+     */
+    @Test
+    void documentTest() {
+        // TODO: test document
     }
 
     /**
@@ -98,6 +107,14 @@ class DigilockerAadhaarProviderOutputTest {
     @Test
     void documentSignatureValidatedTest() {
         // TODO: test documentSignatureValidated
+    }
+
+    /**
+     * Test the property 'gender'
+     */
+    @Test
+    void genderTest() {
+        // TODO: test gender
     }
 
 }

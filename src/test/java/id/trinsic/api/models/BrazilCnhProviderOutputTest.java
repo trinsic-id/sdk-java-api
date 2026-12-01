@@ -46,6 +46,22 @@ class BrazilCnhProviderOutputTest {
     }
 
     /**
+     * Test the property 'lastIssueDate'
+     */
+    @Test
+    void lastIssueDateTest() {
+        // TODO: test lastIssueDate
+    }
+
+    /**
+     * Test the property 'expirationDate'
+     */
+    @Test
+    void expirationDateTest() {
+        // TODO: test expirationDate
+    }
+
+    /**
      * Test the property 'cpfNumber'
      */
     @Test

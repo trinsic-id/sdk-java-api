@@ -43,6 +43,14 @@ class ZimbabweNidLookup2ProviderOutputTest {
     }
 
     /**
+     * Test the property 'issuingCountry'
+     */
+    @Test
+    void issuingCountryTest() {
+        // TODO: test issuingCountry
+    }
+
+    /**
      * Test the property 'nationalIdNumber'
      */
     @Test

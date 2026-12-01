@@ -25,6 +25,7 @@ import com.fasterxml.jackson.annotation.JsonCreator;
 import com.fasterxml.jackson.annotation.JsonTypeName;
 import com.fasterxml.jackson.annotation.JsonValue;
 import id.trinsic.api.models.SubProviderMetadata;
+import java.net.URI;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
@@ -45,7 +46,9 @@ import id.trinsic.ApiClient;
   RecommendProviderInformation.JSON_PROPERTY_ID,
   RecommendProviderInformation.JSON_PROPERTY_NAME,
   RecommendProviderInformation.JSON_PROPERTY_LOCALIZED_DISPLAY_NAMES,
-  RecommendProviderInformation.JSON_PROPERTY_LOGO_URL,
+  RecommendProviderInformation.JSON_PROPERTY_APP_LOGO_URL,
+  RecommendProviderInformation.JSON_PROPERTY_LIGHT_LOGO_URL,
+  RecommendProviderInformation.JSON_PROPERTY_DARK_LOGO_URL,
   RecommendProviderInformation.JSON_PROPERTY_SUBTEXT,
   RecommendProviderInformation.JSON_PROPERTY_HEALTH,
   RecommendProviderInformation.JSON_PROPERTY_SUB_PROVIDERS,
@@ -53,7 +56,7 @@ import id.trinsic.ApiClient;
   RecommendProviderInformation.JSON_PROPERTY_COUNTRIES,
   RecommendProviderInformation.JSON_PROPERTY_SUBDIVISIONS
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class RecommendProviderInformation {
   public static final String JSON_PROPERTY_ID = "id";
   @javax.annotation.Nonnull
@@ -66,9 +69,17 @@ public class RecommendProviderInformation {
   public static final String JSON_PROPERTY_LOCALIZED_DISPLAY_NAMES = "localizedDisplayNames";
   private JsonNullable<Map<String, String>> localizedDisplayNames = JsonNullable.<Map<String, String>>undefined();
 
-  public static final String JSON_PROPERTY_LOGO_URL = "logoUrl";
+  public static final String JSON_PROPERTY_APP_LOGO_URL = "appLogoUrl";
   @javax.annotation.Nonnull
-  private String logoUrl;
+  private URI appLogoUrl;
+
+  public static final String JSON_PROPERTY_LIGHT_LOGO_URL = "lightLogoUrl";
+  @javax.annotation.Nonnull
+  private URI lightLogoUrl;
+
+  public static final String JSON_PROPERTY_DARK_LOGO_URL = "darkLogoUrl";
+  @javax.annotation.Nonnull
+  private URI darkLogoUrl;
 
   public static final String JSON_PROPERTY_SUBTEXT = "subtext";
   @javax.annotation.Nonnull
@@ -102,7 +113,6 @@ public class RecommendProviderInformation {
     @JsonProperty(JSON_PROPERTY_ID) String id, 
     @JsonProperty(JSON_PROPERTY_NAME) String name, 
     @JsonProperty(JSON_PROPERTY_LOCALIZED_DISPLAY_NAMES) Map<String, String> localizedDisplayNames, 
-    @JsonProperty(JSON_PROPERTY_LOGO_URL) String logoUrl, 
     @JsonProperty(JSON_PROPERTY_SUBTEXT) String subtext, 
     @JsonProperty(JSON_PROPERTY_HEALTH) String health, 
     @JsonProperty(JSON_PROPERTY_REGIONS) List<String> regions, 
@@ -113,7 +123,6 @@ public class RecommendProviderInformation {
     this.id = id;
     this.name = name;
     this.localizedDisplayNames = localizedDisplayNames == null ? JsonNullable.<Map<String, String>>undefined() : JsonNullable.of(localizedDisplayNames);
-    this.logoUrl = logoUrl;
     this.subtext = subtext;
     this.health = health;
     this.regions = regions;
@@ -177,18 +186,76 @@ public class RecommendProviderInformation {
 
 
 
+  public RecommendProviderInformation appLogoUrl(@javax.annotation.Nonnull URI appLogoUrl) {
+    this.appLogoUrl = appLogoUrl;
+    return this;
+  }
+
   /**
-   * A URL pointing to the provider&#39;s logo
-   * @return logoUrl
+   * The URL of the provider&#39;s app logo. The filename extension identifies the image format.
+   * @return appLogoUrl
    */
   @javax.annotation.Nonnull
-  @JsonProperty(value = JSON_PROPERTY_LOGO_URL, required = true)
+  @JsonProperty(value = JSON_PROPERTY_APP_LOGO_URL, required = true)
   @JsonInclude(value = JsonInclude.Include.ALWAYS)
-  public String getLogoUrl() {
-    return logoUrl;
+  public URI getAppLogoUrl() {
+    return appLogoUrl;
   }
 
 
+  @JsonProperty(value = JSON_PROPERTY_APP_LOGO_URL, required = true)
+  @JsonInclude(value = JsonInclude.Include.ALWAYS)
+  public void setAppLogoUrl(@javax.annotation.Nonnull URI appLogoUrl) {
+    this.appLogoUrl = appLogoUrl;
+  }
+
+
+  public RecommendProviderInformation lightLogoUrl(@javax.annotation.Nonnull URI lightLogoUrl) {
+    this.lightLogoUrl = lightLogoUrl;
+    return this;
+  }
+
+  /**
+   * The URL of the provider&#39;s logo for light surfaces. The filename extension identifies the image format.
+   * @return lightLogoUrl
+   */
+  @javax.annotation.Nonnull
+  @JsonProperty(value = JSON_PROPERTY_LIGHT_LOGO_URL, required = true)
+  @JsonInclude(value = JsonInclude.Include.ALWAYS)
+  public URI getLightLogoUrl() {
+    return lightLogoUrl;
+  }
+
+
+  @JsonProperty(value = JSON_PROPERTY_LIGHT_LOGO_URL, required = true)
+  @JsonInclude(value = JsonInclude.Include.ALWAYS)
+  public void setLightLogoUrl(@javax.annotation.Nonnull URI lightLogoUrl) {
+    this.lightLogoUrl = lightLogoUrl;
+  }
+
+
+  public RecommendProviderInformation darkLogoUrl(@javax.annotation.Nonnull URI darkLogoUrl) {
+    this.darkLogoUrl = darkLogoUrl;
+    return this;
+  }
+
+  /**
+   * The URL of the provider&#39;s logo for dark surfaces. The filename extension identifies the image format.
+   * @return darkLogoUrl
+   */
+  @javax.annotation.Nonnull
+  @JsonProperty(value = JSON_PROPERTY_DARK_LOGO_URL, required = true)
+  @JsonInclude(value = JsonInclude.Include.ALWAYS)
+  public URI getDarkLogoUrl() {
+    return darkLogoUrl;
+  }
+
+
+  @JsonProperty(value = JSON_PROPERTY_DARK_LOGO_URL, required = true)
+  @JsonInclude(value = JsonInclude.Include.ALWAYS)
+  public void setDarkLogoUrl(@javax.annotation.Nonnull URI darkLogoUrl) {
+    this.darkLogoUrl = darkLogoUrl;
+  }
 
 
   /**
@@ -320,7 +387,9 @@ public class RecommendProviderInformation {
     return Objects.equals(this.id, recommendProviderInformation.id) &&
         Objects.equals(this.name, recommendProviderInformation.name) &&
         equalsNullable(this.localizedDisplayNames, recommendProviderInformation.localizedDisplayNames) &&
-        Objects.equals(this.logoUrl, recommendProviderInformation.logoUrl) &&
+        Objects.equals(this.appLogoUrl, recommendProviderInformation.appLogoUrl) &&
+        Objects.equals(this.lightLogoUrl, recommendProviderInformation.lightLogoUrl) &&
+        Objects.equals(this.darkLogoUrl, recommendProviderInformation.darkLogoUrl) &&
         Objects.equals(this.subtext, recommendProviderInformation.subtext) &&
         Objects.equals(this.health, recommendProviderInformation.health) &&
         equalsNullable(this.subProviders, recommendProviderInformation.subProviders) &&
@@ -335,7 +404,7 @@ public class RecommendProviderInformation {
 
   @Override
   public int hashCode() {
-    return Objects.hash(id, name, hashCodeNullable(localizedDisplayNames), logoUrl, subtext, health, hashCodeNullable(subProviders), regions, countries, subdivisions);
+    return Objects.hash(id, name, hashCodeNullable(localizedDisplayNames), appLogoUrl, lightLogoUrl, darkLogoUrl, subtext, health, hashCodeNullable(subProviders), regions, countries, subdivisions);
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -352,7 +421,9 @@ public class RecommendProviderInformation {
     sb.append("    id: ").append(toIndentedString(id)).append("\n");
     sb.append("    name: ").append(toIndentedString(name)).append("\n");
     sb.append("    localizedDisplayNames: ").append(toIndentedString(localizedDisplayNames)).append("\n");
-    sb.append("    logoUrl: ").append(toIndentedString(logoUrl)).append("\n");
+    sb.append("    appLogoUrl: ").append(toIndentedString(appLogoUrl)).append("\n");
+    sb.append("    lightLogoUrl: ").append(toIndentedString(lightLogoUrl)).append("\n");
+    sb.append("    darkLogoUrl: ").append(toIndentedString(darkLogoUrl)).append("\n");
     sb.append("    subtext: ").append(toIndentedString(subtext)).append("\n");
     sb.append("    health: ").append(toIndentedString(health)).append("\n");
     sb.append("    subProviders: ").append(toIndentedString(subProviders)).append("\n");
@@ -422,9 +493,19 @@ public class RecommendProviderInformation {
       }
     }
 
-    // add `logoUrl` to the URL query string
-    if (getLogoUrl() != null) {
-      joiner.add(String.format(java.util.Locale.ROOT, "%slogoUrl%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getLogoUrl()))));
+    // add `appLogoUrl` to the URL query string
+    if (getAppLogoUrl() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%sappLogoUrl%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getAppLogoUrl()))));
+    }
+
+    // add `lightLogoUrl` to the URL query string
+    if (getLightLogoUrl() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%slightLogoUrl%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getLightLogoUrl()))));
+    }
+
+    // add `darkLogoUrl` to the URL query string
+    if (getDarkLogoUrl() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%sdarkLogoUrl%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getDarkLogoUrl()))));
     }
 
     // add `subtext` to the URL query string

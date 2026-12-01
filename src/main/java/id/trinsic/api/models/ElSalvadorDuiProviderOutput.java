@@ -42,7 +42,7 @@ import id.trinsic.ApiClient;
   ElSalvadorDuiProviderOutput.JSON_PROPERTY_DOCUMENT_NUMBER,
   ElSalvadorDuiProviderOutput.JSON_PROPERTY_DATE_OF_BIRTH
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class ElSalvadorDuiProviderOutput {
   public static final String JSON_PROPERTY_FULL_NAME = "fullName";
   private JsonNullable<String> fullName = JsonNullable.<String>undefined();
@@ -62,7 +62,7 @@ public class ElSalvadorDuiProviderOutput {
   }
 
   /**
-   * Full name as it appears on the DUI (Documento Único de Identidad), as returned by Verifik from official records administered by the Registro Nacional de las Personas Naturales (RNPN).
+   * Full name as it appears on the DUI (Documento Único de Identidad), from official records administered by the Registro Nacional de las Personas Naturales (RNPN).
    * @return fullName
    */
   @javax.annotation.Nullable
@@ -94,7 +94,7 @@ public class ElSalvadorDuiProviderOutput {
   }
 
   /**
-   * The DUI (Documento Único de Identidad) document number as returned by Verifik for the matched record.              Nine numeric digits after sanitization. Commonly printed as ########-# (hyphen before the final digit). The output will be stripped of the hyphen and will preserve leading zeros.              The ninth digit is a check digit. This is not publicly documented by the Salvadoran government, but the algorithm is available in the public domain for those who seek it.
+   * The DUI (Documento Único de Identidad) document number for the matched record.              Nine numeric digits after sanitization. Commonly printed as ########-# (hyphen before the final digit). The output will be stripped of the hyphen and will preserve leading zeros.              The ninth digit is a check digit. This is not publicly documented by the Salvadoran government, but the algorithm is available in the public domain for those who seek it.
    * @return documentNumber
    */
   @javax.annotation.Nullable

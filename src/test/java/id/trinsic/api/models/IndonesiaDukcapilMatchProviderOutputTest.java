@@ -46,6 +46,30 @@ class IndonesiaDukcapilMatchProviderOutputTest {
     }
 
     /**
+     * Test the property 'liveness'
+     */
+    @Test
+    void livenessTest() {
+        // TODO: test liveness
+    }
+
+    /**
+     * Test the property 'faceMatch'
+     */
+    @Test
+    void faceMatchTest() {
+        // TODO: test faceMatch
+    }
+
+    /**
+     * Test the property 'imageAuthenticity'
+     */
+    @Test
+    void imageAuthenticityTest() {
+        // TODO: test imageAuthenticity
+    }
+
+    /**
      * Test the property 'nationalIdNumber'
      */
     @Test

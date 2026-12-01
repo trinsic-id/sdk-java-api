@@ -40,7 +40,7 @@ import id.trinsic.ApiClient;
   IndiaDigilockerAadhaarMatchFullNameField.JSON_PROPERTY_INPUT_VALUE,
   IndiaDigilockerAadhaarMatchFullNameField.JSON_PROPERTY_OUTCOME
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class IndiaDigilockerAadhaarMatchFullNameField {
   public static final String JSON_PROPERTY_INPUT_VALUE = "inputValue";
   private JsonNullable<String> inputValue = JsonNullable.<String>undefined();

@@ -73,6 +73,14 @@ class ItsmeProviderOutputTest {
     }
 
     /**
+     * Test the property 'documentExpirationDate'
+     */
+    @Test
+    void documentExpirationDateTest() {
+        // TODO: test documentExpirationDate
+    }
+
+    /**
      * Test the property 'sub'
      */
     @Test

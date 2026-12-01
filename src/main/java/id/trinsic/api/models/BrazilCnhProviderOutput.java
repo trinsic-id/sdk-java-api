@@ -41,6 +41,8 @@ import id.trinsic.ApiClient;
  * Exposed properties for the &#x60;brazil-digital-cnh&#x60; Provider which do not directly map to the normalized IdentityData model.
  */
 @JsonPropertyOrder({
+  BrazilCnhProviderOutput.JSON_PROPERTY_LAST_ISSUE_DATE,
+  BrazilCnhProviderOutput.JSON_PROPERTY_EXPIRATION_DATE,
   BrazilCnhProviderOutput.JSON_PROPERTY_CPF_NUMBER,
   BrazilCnhProviderOutput.JSON_PROPERTY_FULL_NAME,
   BrazilCnhProviderOutput.JSON_PROPERTY_FULL_NAME_SIMILARITY,
@@ -59,8 +61,14 @@ import id.trinsic.ApiClient;
   BrazilCnhProviderOutput.JSON_PROPERTY_RENACH_NUMBER,
   BrazilCnhProviderOutput.JSON_PROPERTY_FACIAL_BIOMETRY
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class BrazilCnhProviderOutput {
+  public static final String JSON_PROPERTY_LAST_ISSUE_DATE = "lastIssueDate";
+  private JsonNullable<LocalDate> lastIssueDate = JsonNullable.<LocalDate>undefined();
+
+  public static final String JSON_PROPERTY_EXPIRATION_DATE = "expirationDate";
+  private JsonNullable<LocalDate> expirationDate = JsonNullable.<LocalDate>undefined();
+
   public static final String JSON_PROPERTY_CPF_NUMBER = "cpfNumber";
   private JsonNullable<String> cpfNumber = JsonNullable.<String>undefined();
 
@@ -114,6 +122,70 @@ public class BrazilCnhProviderOutput {
 
   public BrazilCnhProviderOutput() { 
   }
+
+  public BrazilCnhProviderOutput lastIssueDate(@javax.annotation.Nullable LocalDate lastIssueDate) {
+    this.lastIssueDate = JsonNullable.<LocalDate>of(lastIssueDate);
+    return this;
+  }
+
+  /**
+   * The most recent issue date decoded from the CNH QR code, in YYYY-MM-DD format.
+   * @return lastIssueDate
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public LocalDate getLastIssueDate() {
+        return lastIssueDate.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_LAST_ISSUE_DATE, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<LocalDate> getLastIssueDate_JsonNullable() {
+    return lastIssueDate;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_LAST_ISSUE_DATE)
+  public void setLastIssueDate_JsonNullable(JsonNullable<LocalDate> lastIssueDate) {
+    this.lastIssueDate = lastIssueDate;
+  }
+
+  public void setLastIssueDate(@javax.annotation.Nullable LocalDate lastIssueDate) {
+    this.lastIssueDate = JsonNullable.<LocalDate>of(lastIssueDate);
+  }
+
+
+  public BrazilCnhProviderOutput expirationDate(@javax.annotation.Nullable LocalDate expirationDate) {
+    this.expirationDate = JsonNullable.<LocalDate>of(expirationDate);
+    return this;
+  }
+
+  /**
+   * The expiration date decoded from the CNH QR code, in YYYY-MM-DD format.
+   * @return expirationDate
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public LocalDate getExpirationDate() {
+        return expirationDate.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_EXPIRATION_DATE, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<LocalDate> getExpirationDate_JsonNullable() {
+    return expirationDate;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_EXPIRATION_DATE)
+  public void setExpirationDate_JsonNullable(JsonNullable<LocalDate> expirationDate) {
+    this.expirationDate = expirationDate;
+  }
+
+  public void setExpirationDate(@javax.annotation.Nullable LocalDate expirationDate) {
+    this.expirationDate = JsonNullable.<LocalDate>of(expirationDate);
+  }
+
 
   public BrazilCnhProviderOutput cpfNumber(@javax.annotation.Nullable String cpfNumber) {
     this.cpfNumber = JsonNullable.<String>of(cpfNumber);
@@ -671,7 +743,9 @@ public class BrazilCnhProviderOutput {
       return false;
     }
     BrazilCnhProviderOutput brazilCnhProviderOutput = (BrazilCnhProviderOutput) o;
-    return equalsNullable(this.cpfNumber, brazilCnhProviderOutput.cpfNumber) &&
+    return equalsNullable(this.lastIssueDate, brazilCnhProviderOutput.lastIssueDate) &&
+        equalsNullable(this.expirationDate, brazilCnhProviderOutput.expirationDate) &&
+        equalsNullable(this.cpfNumber, brazilCnhProviderOutput.cpfNumber) &&
         equalsNullable(this.fullName, brazilCnhProviderOutput.fullName) &&
         equalsNullable(this.fullNameSimilarity, brazilCnhProviderOutput.fullNameSimilarity) &&
         equalsNullable(this.originDocument, brazilCnhProviderOutput.originDocument) &&
@@ -696,7 +770,7 @@ public class BrazilCnhProviderOutput {
 
   @Override
   public int hashCode() {
-    return Objects.hash(hashCodeNullable(cpfNumber), hashCodeNullable(fullName), hashCodeNullable(fullNameSimilarity), hashCodeNullable(originDocument), hashCodeNullable(dateOfBirth), hashCodeNullable(motherFullName), hashCodeNullable(fatherFullName), hashCodeNullable(category), hashCodeNullable(registrationNumber), hashCodeNullable(registrationNumberCheckDigitsValid), hashCodeNullable(firstIssueDate), hashCodeNullable(observations), hashCodeNullable(issueCity), hashCodeNullable(issueState), hashCodeNullable(validationNumber), hashCodeNullable(renachNumber), hashCodeNullable(facialBiometry));
+    return Objects.hash(hashCodeNullable(lastIssueDate), hashCodeNullable(expirationDate), hashCodeNullable(cpfNumber), hashCodeNullable(fullName), hashCodeNullable(fullNameSimilarity), hashCodeNullable(originDocument), hashCodeNullable(dateOfBirth), hashCodeNullable(motherFullName), hashCodeNullable(fatherFullName), hashCodeNullable(category), hashCodeNullable(registrationNumber), hashCodeNullable(registrationNumberCheckDigitsValid), hashCodeNullable(firstIssueDate), hashCodeNullable(observations), hashCodeNullable(issueCity), hashCodeNullable(issueState), hashCodeNullable(validationNumber), hashCodeNullable(renachNumber), hashCodeNullable(facialBiometry));
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -710,6 +784,8 @@ public class BrazilCnhProviderOutput {
   public String toString() {
     StringBuilder sb = new StringBuilder();
     sb.append("class BrazilCnhProviderOutput {\n");
+    sb.append("    lastIssueDate: ").append(toIndentedString(lastIssueDate)).append("\n");
+    sb.append("    expirationDate: ").append(toIndentedString(expirationDate)).append("\n");
     sb.append("    cpfNumber: ").append(toIndentedString(cpfNumber)).append("\n");
     sb.append("    fullName: ").append(toIndentedString(fullName)).append("\n");
     sb.append("    fullNameSimilarity: ").append(toIndentedString(fullNameSimilarity)).append("\n");
@@ -770,6 +846,16 @@ public class BrazilCnhProviderOutput {
     }
 
     StringJoiner joiner = new StringJoiner("&");
+
+    // add `lastIssueDate` to the URL query string
+    if (getLastIssueDate() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%slastIssueDate%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getLastIssueDate()))));
+    }
+
+    // add `expirationDate` to the URL query string
+    if (getExpirationDate() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%sexpirationDate%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getExpirationDate()))));
+    }
 
     // add `cpfNumber` to the URL query string
     if (getCpfNumber() != null) {

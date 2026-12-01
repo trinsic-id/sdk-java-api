@@ -8,6 +8,7 @@ Exposed properties for the `czech-moje-id` Provider which do not directly map to
 
 | Name | Type | Description | Notes |
 |------------ | ------------- | ------------- | -------------|
+|**mailingAddress** | [**CzechMojeIdAddressOutput**](CzechMojeIdAddressOutput.md) | The mailing address returned in the address claim. |  [optional] |
 |**subjectIdentifier** | **String** | The subject identifier (sub) of the verified individual&#39;s MojeID account.              This is a unique identifier that represents the individual within the MojeID system. |  [optional] |
 |**name** | **String** | The individual&#39;s full name. |  [optional] |
 |**givenName** | **String** | The individual&#39;s given (first) name. |  [optional] |

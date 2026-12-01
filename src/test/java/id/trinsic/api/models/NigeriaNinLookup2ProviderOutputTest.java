@@ -43,6 +43,22 @@ class NigeriaNinLookup2ProviderOutputTest {
     }
 
     /**
+     * Test the property 'issuingCountry'
+     */
+    @Test
+    void issuingCountryTest() {
+        // TODO: test issuingCountry
+    }
+
+    /**
+     * Test the property 'fullName'
+     */
+    @Test
+    void fullNameTest() {
+        // TODO: test fullName
+    }
+
+    /**
      * Test the property 'firstName'
      */
     @Test

@@ -19,6 +19,7 @@ import com.fasterxml.jackson.annotation.JsonCreator;
 import com.fasterxml.jackson.annotation.JsonTypeName;
 import com.fasterxml.jackson.annotation.JsonValue;
 import id.trinsic.api.models.SubProviderMetadata;
+import java.net.URI;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
@@ -71,11 +72,27 @@ class RecommendProviderInformationTest {
     }
 
     /**
-     * Test the property 'logoUrl'
+     * Test the property 'appLogoUrl'
      */
     @Test
-    void logoUrlTest() {
-        // TODO: test logoUrl
+    void appLogoUrlTest() {
+        // TODO: test appLogoUrl
+    }
+
+    /**
+     * Test the property 'lightLogoUrl'
+     */
+    @Test
+    void lightLogoUrlTest() {
+        // TODO: test lightLogoUrl
+    }
+
+    /**
+     * Test the property 'darkLogoUrl'
+     */
+    @Test
+    void darkLogoUrlTest() {
+        // TODO: test darkLogoUrl
     }
 
     /**

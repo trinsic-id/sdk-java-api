@@ -46,9 +46,11 @@ import id.trinsic.ApiClient;
   PhilippinesPhysicalNidProviderOutput.JSON_PROPERTY_SUFFIX,
   PhilippinesPhysicalNidProviderOutput.JSON_PROPERTY_SEX,
   PhilippinesPhysicalNidProviderOutput.JSON_PROPERTY_PLACE_OF_BIRTH,
-  PhilippinesPhysicalNidProviderOutput.JSON_PROPERTY_DOCUMENT_ISSUE_DATE
+  PhilippinesPhysicalNidProviderOutput.JSON_PROPERTY_DOCUMENT_ISSUE_DATE,
+  PhilippinesPhysicalNidProviderOutput.JSON_PROPERTY_DOCUMENT_NUMBER,
+  PhilippinesPhysicalNidProviderOutput.JSON_PROPERTY_ISSUING_AUTHORITY
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class PhilippinesPhysicalNidProviderOutput {
   public static final String JSON_PROPERTY_PHILSYS_CARD_NUMBER = "philsysCardNumber";
   private JsonNullable<String> philsysCardNumber = JsonNullable.<String>undefined();
@@ -76,6 +78,12 @@ public class PhilippinesPhysicalNidProviderOutput {
 
   public static final String JSON_PROPERTY_DOCUMENT_ISSUE_DATE = "documentIssueDate";
   private JsonNullable<LocalDate> documentIssueDate = JsonNullable.<LocalDate>undefined();
+
+  public static final String JSON_PROPERTY_DOCUMENT_NUMBER = "documentNumber";
+  private JsonNullable<String> documentNumber = JsonNullable.<String>undefined();
+
+  public static final String JSON_PROPERTY_ISSUING_AUTHORITY = "issuingAuthority";
+  private JsonNullable<String> issuingAuthority = JsonNullable.<String>undefined();
 
   public PhilippinesPhysicalNidProviderOutput() { 
   }
@@ -368,6 +376,70 @@ public class PhilippinesPhysicalNidProviderOutput {
   }
 
 
+  public PhilippinesPhysicalNidProviderOutput documentNumber(@javax.annotation.Nullable String documentNumber) {
+    this.documentNumber = JsonNullable.<String>of(documentNumber);
+    return this;
+  }
+
+  /**
+   * The document number of the digital National ID.
+   * @return documentNumber
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public String getDocumentNumber() {
+        return documentNumber.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_DOCUMENT_NUMBER, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<String> getDocumentNumber_JsonNullable() {
+    return documentNumber;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_DOCUMENT_NUMBER)
+  public void setDocumentNumber_JsonNullable(JsonNullable<String> documentNumber) {
+    this.documentNumber = documentNumber;
+  }
+
+  public void setDocumentNumber(@javax.annotation.Nullable String documentNumber) {
+    this.documentNumber = JsonNullable.<String>of(documentNumber);
+  }
+
+
+  public PhilippinesPhysicalNidProviderOutput issuingAuthority(@javax.annotation.Nullable String issuingAuthority) {
+    this.issuingAuthority = JsonNullable.<String>of(issuingAuthority);
+    return this;
+  }
+
+  /**
+   * The issuing authority of the document.
+   * @return issuingAuthority
+   */
+  @javax.annotation.Nullable
+  @JsonIgnore
+  public String getIssuingAuthority() {
+        return issuingAuthority.orElse(null);
+  }
+
+  @JsonProperty(value = JSON_PROPERTY_ISSUING_AUTHORITY, required = false)
+  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
+
+  public JsonNullable<String> getIssuingAuthority_JsonNullable() {
+    return issuingAuthority;
+  }
+  
+  @JsonProperty(JSON_PROPERTY_ISSUING_AUTHORITY)
+  public void setIssuingAuthority_JsonNullable(JsonNullable<String> issuingAuthority) {
+    this.issuingAuthority = issuingAuthority;
+  }
+
+  public void setIssuingAuthority(@javax.annotation.Nullable String issuingAuthority) {
+    this.issuingAuthority = JsonNullable.<String>of(issuingAuthority);
+  }
+
+
   /**
    * Return true if this PhilippinesPhysicalNidProviderOutput object is equal to o.
    */
@@ -388,7 +460,9 @@ public class PhilippinesPhysicalNidProviderOutput {
         equalsNullable(this.suffix, philippinesPhysicalNidProviderOutput.suffix) &&
         equalsNullable(this.sex, philippinesPhysicalNidProviderOutput.sex) &&
         equalsNullable(this.placeOfBirth, philippinesPhysicalNidProviderOutput.placeOfBirth) &&
-        equalsNullable(this.documentIssueDate, philippinesPhysicalNidProviderOutput.documentIssueDate);
+        equalsNullable(this.documentIssueDate, philippinesPhysicalNidProviderOutput.documentIssueDate) &&
+        equalsNullable(this.documentNumber, philippinesPhysicalNidProviderOutput.documentNumber) &&
+        equalsNullable(this.issuingAuthority, philippinesPhysicalNidProviderOutput.issuingAuthority);
   }
 
   private static <T> boolean equalsNullable(JsonNullable<T> a, JsonNullable<T> b) {
@@ -397,7 +471,7 @@ public class PhilippinesPhysicalNidProviderOutput {
 
   @Override
   public int hashCode() {
-    return Objects.hash(hashCodeNullable(philsysCardNumber), hashCodeNullable(givenName), hashCodeNullable(middleName), hashCodeNullable(familyName), hashCodeNullable(dateOfBirth), hashCodeNullable(suffix), hashCodeNullable(sex), hashCodeNullable(placeOfBirth), hashCodeNullable(documentIssueDate));
+    return Objects.hash(hashCodeNullable(philsysCardNumber), hashCodeNullable(givenName), hashCodeNullable(middleName), hashCodeNullable(familyName), hashCodeNullable(dateOfBirth), hashCodeNullable(suffix), hashCodeNullable(sex), hashCodeNullable(placeOfBirth), hashCodeNullable(documentIssueDate), hashCodeNullable(documentNumber), hashCodeNullable(issuingAuthority));
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -420,6 +494,8 @@ public class PhilippinesPhysicalNidProviderOutput {
     sb.append("    sex: ").append(toIndentedString(sex)).append("\n");
     sb.append("    placeOfBirth: ").append(toIndentedString(placeOfBirth)).append("\n");
     sb.append("    documentIssueDate: ").append(toIndentedString(documentIssueDate)).append("\n");
+    sb.append("    documentNumber: ").append(toIndentedString(documentNumber)).append("\n");
+    sb.append("    issuingAuthority: ").append(toIndentedString(issuingAuthority)).append("\n");
     sb.append("}");
     return sb.toString();
   }
@@ -507,6 +583,16 @@ public class PhilippinesPhysicalNidProviderOutput {
     // add `documentIssueDate` to the URL query string
     if (getDocumentIssueDate() != null) {
       joiner.add(String.format(java.util.Locale.ROOT, "%sdocumentIssueDate%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getDocumentIssueDate()))));
+    }
+
+    // add `documentNumber` to the URL query string
+    if (getDocumentNumber() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%sdocumentNumber%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getDocumentNumber()))));
+    }
+
+    // add `issuingAuthority` to the URL query string
+    if (getIssuingAuthority() != null) {
+      joiner.add(String.format(java.util.Locale.ROOT, "%sissuingAuthority%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getIssuingAuthority()))));
     }
 
     return joiner.toString();

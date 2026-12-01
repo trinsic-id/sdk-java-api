@@ -73,7 +73,7 @@ import id.trinsic.ApiClient;
   EvrotrustProviderOutput.JSON_PROPERTY_IDENTIFICATION_REASON,
   EvrotrustProviderOutput.JSON_PROPERTY_IDENTIFICATION_BEFORE
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class EvrotrustProviderOutput {
   public static final String JSON_PROPERTY_NAMES = "names";
   private JsonNullable<String> names = JsonNullable.<String>undefined();

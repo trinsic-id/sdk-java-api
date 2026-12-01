@@ -110,14 +110,6 @@ class BrazilCpfProviderOutputTest {
     }
 
     /**
-     * Test the property 'yearOfDeath'
-     */
-    @Test
-    void yearOfDeathTest() {
-        // TODO: test yearOfDeath
-    }
-
-    /**
      * Test the property 'dateOfRegistration'
      */
     @Test

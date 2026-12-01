@@ -50,7 +50,7 @@ import id.trinsic.ApiClient;
   PhilippinesDigitalNidProviderOutput.JSON_PROPERTY_DOCUMENT_NUMBER,
   PhilippinesDigitalNidProviderOutput.JSON_PROPERTY_ISSUING_AUTHORITY
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class PhilippinesDigitalNidProviderOutput {
   public static final String JSON_PROPERTY_PHILSYS_CARD_NUMBER = "philsysCardNumber";
   private JsonNullable<String> philsysCardNumber = JsonNullable.<String>undefined();

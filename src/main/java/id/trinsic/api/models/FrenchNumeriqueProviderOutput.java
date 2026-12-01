@@ -70,7 +70,7 @@ import id.trinsic.ApiClient;
   FrenchNumeriqueProviderOutput.JSON_PROPERTY_IDENTITY_DOCUMENT_EMITTING_COUNTRY,
   FrenchNumeriqueProviderOutput.JSON_PROPERTY_IDENTITY_DOCUMENT_MRZ
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class FrenchNumeriqueProviderOutput {
   public static final String JSON_PROPERTY_SUB = "sub";
   private JsonNullable<String> sub = JsonNullable.<String>undefined();

@@ -49,11 +49,10 @@ import id.trinsic.ApiClient;
   BrazilCpfProviderOutput.JSON_PROPERTY_NAME,
   BrazilCpfProviderOutput.JSON_PROPERTY_SOCIAL_NAME,
   BrazilCpfProviderOutput.JSON_PROPERTY_DATE_OF_BIRTH,
-  BrazilCpfProviderOutput.JSON_PROPERTY_YEAR_OF_DEATH,
   BrazilCpfProviderOutput.JSON_PROPERTY_DATE_OF_REGISTRATION,
   BrazilCpfProviderOutput.JSON_PROPERTY_BIOMETRIC_VERIFICATION
 })
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-10T17:21:46.095837906Z[Etc/UTC]", comments = "Generator version: 7.26.0")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-01T20:07:14.736512957Z[Etc/UTC]", comments = "Generator version: 7.26.0")
 public class BrazilCpfProviderOutput {
   public static final String JSON_PROPERTY_PREVIEW_RAW_ERROR_CODE = "preview_raw_error_code";
   private JsonNullable<String> previewRawErrorCode = JsonNullable.<String>undefined();
@@ -78,9 +77,6 @@ public class BrazilCpfProviderOutput {
 
   public static final String JSON_PROPERTY_DATE_OF_BIRTH = "dateOfBirth";
   private JsonNullable<LocalDate> dateOfBirth = JsonNullable.<LocalDate>undefined();
-
-  public static final String JSON_PROPERTY_YEAR_OF_DEATH = "yearOfDeath";
-  private JsonNullable<String> yearOfDeath = JsonNullable.<String>undefined();
 
   public static final String JSON_PROPERTY_DATE_OF_REGISTRATION = "dateOfRegistration";
   private JsonNullable<LocalDate> dateOfRegistration = JsonNullable.<LocalDate>undefined();
@@ -359,40 +355,6 @@ public class BrazilCpfProviderOutput {
   }
 
 
-  public BrazilCpfProviderOutput yearOfDeath(@javax.annotation.Nullable String yearOfDeath) {
-    this.yearOfDeath = JsonNullable.<String>of(yearOfDeath);
-    return this;
-  }
-
-  /**
-   * Deprecated as of September 19, 2026.              The year of death of the individual, if applicable.
-   * @return yearOfDeath
-   * @deprecated
-   */
-  @Deprecated
-  @javax.annotation.Nullable
-  @JsonIgnore
-  public String getYearOfDeath() {
-        return yearOfDeath.orElse(null);
-  }
-
-  @JsonProperty(value = JSON_PROPERTY_YEAR_OF_DEATH, required = false)
-  @JsonInclude(value = JsonInclude.Include.USE_DEFAULTS)
-
-  public JsonNullable<String> getYearOfDeath_JsonNullable() {
-    return yearOfDeath;
-  }
-  
-  @JsonProperty(JSON_PROPERTY_YEAR_OF_DEATH)
-  public void setYearOfDeath_JsonNullable(JsonNullable<String> yearOfDeath) {
-    this.yearOfDeath = yearOfDeath;
-  }
-
-  public void setYearOfDeath(@javax.annotation.Nullable String yearOfDeath) {
-    this.yearOfDeath = JsonNullable.<String>of(yearOfDeath);
-  }
-
-
   public BrazilCpfProviderOutput dateOfRegistration(@javax.annotation.Nullable LocalDate dateOfRegistration) {
     this.dateOfRegistration = JsonNullable.<LocalDate>of(dateOfRegistration);
     return this;
@@ -477,7 +439,6 @@ public class BrazilCpfProviderOutput {
         equalsNullable(this.name, brazilCpfProviderOutput.name) &&
         equalsNullable(this.socialName, brazilCpfProviderOutput.socialName) &&
         equalsNullable(this.dateOfBirth, brazilCpfProviderOutput.dateOfBirth) &&
-        equalsNullable(this.yearOfDeath, brazilCpfProviderOutput.yearOfDeath) &&
         equalsNullable(this.dateOfRegistration, brazilCpfProviderOutput.dateOfRegistration) &&
         equalsNullable(this.biometricVerification, brazilCpfProviderOutput.biometricVerification);
   }
@@ -488,7 +449,7 @@ public class BrazilCpfProviderOutput {
 
   @Override
   public int hashCode() {
-    return Objects.hash(hashCodeNullable(previewRawErrorCode), hashCodeNullable(cpfNumber), hashCodeNullable(fiscalRegions), hashCodeNullable(statusCode), hashCodeNullable(statusDescription), hashCodeNullable(name), hashCodeNullable(socialName), hashCodeNullable(dateOfBirth), hashCodeNullable(yearOfDeath), hashCodeNullable(dateOfRegistration), hashCodeNullable(biometricVerification));
+    return Objects.hash(hashCodeNullable(previewRawErrorCode), hashCodeNullable(cpfNumber), hashCodeNullable(fiscalRegions), hashCodeNullable(statusCode), hashCodeNullable(statusDescription), hashCodeNullable(name), hashCodeNullable(socialName), hashCodeNullable(dateOfBirth), hashCodeNullable(dateOfRegistration), hashCodeNullable(biometricVerification));
   }
 
   private static <T> int hashCodeNullable(JsonNullable<T> a) {
@@ -510,7 +471,6 @@ public class BrazilCpfProviderOutput {
     sb.append("    name: ").append(toIndentedString(name)).append("\n");
     sb.append("    socialName: ").append(toIndentedString(socialName)).append("\n");
     sb.append("    dateOfBirth: ").append(toIndentedString(dateOfBirth)).append("\n");
-    sb.append("    yearOfDeath: ").append(toIndentedString(yearOfDeath)).append("\n");
     sb.append("    dateOfRegistration: ").append(toIndentedString(dateOfRegistration)).append("\n");
     sb.append("    biometricVerification: ").append(toIndentedString(biometricVerification)).append("\n");
     sb.append("}");
@@ -599,11 +559,6 @@ public class BrazilCpfProviderOutput {
     // add `dateOfBirth` to the URL query string
     if (getDateOfBirth() != null) {
       joiner.add(String.format(java.util.Locale.ROOT, "%sdateOfBirth%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getDateOfBirth()))));
-    }
-
-    // add `yearOfDeath` to the URL query string
-    if (getYearOfDeath() != null) {
-      joiner.add(String.format(java.util.Locale.ROOT, "%syearOfDeath%s=%s", prefix, suffix, ApiClient.urlEncode(ApiClient.valueToString(getYearOfDeath()))));
     }
 
     // add `dateOfRegistration` to the URL query string

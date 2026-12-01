@@ -25,6 +25,7 @@ import id.trinsic.api.models.ProviderHealth;
 import id.trinsic.api.models.ProviderSupportedLanguage;
 import id.trinsic.api.models.ResultCollectionMethod;
 import id.trinsic.api.models.SubProviderMetadata;
+import java.net.URI;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
@@ -77,11 +78,27 @@ class ProviderTest {
     }
 
     /**
-     * Test the property 'logoUrl'
+     * Test the property 'appLogoUrl'
      */
     @Test
-    void logoUrlTest() {
-        // TODO: test logoUrl
+    void appLogoUrlTest() {
+        // TODO: test appLogoUrl
+    }
+
+    /**
+     * Test the property 'lightLogoUrl'
+     */
+    @Test
+    void lightLogoUrlTest() {
+        // TODO: test lightLogoUrl
+    }
+
+    /**
+     * Test the property 'darkLogoUrl'
+     */
+    @Test
+    void darkLogoUrlTest() {
+        // TODO: test darkLogoUrl
     }
 
     /**

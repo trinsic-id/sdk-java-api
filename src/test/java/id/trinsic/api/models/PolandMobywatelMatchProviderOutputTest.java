@@ -43,6 +43,22 @@ class PolandMobywatelMatchProviderOutputTest {
     }
 
     /**
+     * Test the property 'isMatchForUploadedSelfie'
+     */
+    @Test
+    void isMatchForUploadedSelfieTest() {
+        // TODO: test isMatchForUploadedSelfie
+    }
+
+    /**
+     * Test the property 'imageAuthenticity'
+     */
+    @Test
+    void imageAuthenticityTest() {
+        // TODO: test imageAuthenticity
+    }
+
+    /**
      * Test the property 'givenName'
      */
     @Test

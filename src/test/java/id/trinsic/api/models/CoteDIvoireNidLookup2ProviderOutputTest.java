@@ -43,6 +43,22 @@ class CoteDIvoireNidLookup2ProviderOutputTest {
     }
 
     /**
+     * Test the property 'issuingCountry'
+     */
+    @Test
+    void issuingCountryTest() {
+        // TODO: test issuingCountry
+    }
+
+    /**
+     * Test the property 'lookupIdNumber'
+     */
+    @Test
+    void lookupIdNumberTest() {
+        // TODO: test lookupIdNumber
+    }
+
+    /**
      * Test the property 'fullName'
      */
     @Test
